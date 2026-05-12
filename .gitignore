@@ -1,0 +1,12 @@
+# VS Code settings
+.vscode/
+
+# Python cache (all levels)
+__pycache__/
+**/__pycache__/
+
+# Your data folder
+data/invoices/
+
+# Specific file (only if you REALLY want this exact one)
+invoice_Aaron Bergman_36258.pdf

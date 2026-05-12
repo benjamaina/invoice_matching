@@ -1,0 +1,5954 @@
+[
+  {
+    "bill_to": "Aimee Bixby 10701, Yonkers, New",
+    "amount_due": 39.15,
+    "invoice_number": "39795",
+    "_source_file": "invoice_Aimee Bixby_39795.pdf"
+  },
+  {
+    "bill_to": "Greg Matthias Tunis, Tunis, Tunisia",
+    "amount_due": 430.77,
+    "invoice_number": "41353",
+    "_source_file": "invoice_Greg Matthias_41353.pdf"
+  },
+  {
+    "bill_to": "Jasper Cacioppo Bristol, England,",
+    "amount_due": 3003.37,
+    "invoice_number": "18509",
+    "_source_file": "invoice_Jasper Cacioppo_18509.pdf"
+  },
+  {
+    "bill_to": "Mitch Willingham Santo Domingo,",
+    "amount_due": 1874.99,
+    "invoice_number": "6812",
+    "_source_file": "invoice_Mitch Willingham_6812.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 29730, Rock Hill,",
+    "amount_due": 40.61,
+    "invoice_number": "35041",
+    "_source_file": "invoice_Arthur Prichep_35041.pdf"
+  },
+  {
+    "bill_to": "Lena Radford Ajmer, Rajasthan,",
+    "amount_due": 4303.47,
+    "invoice_number": "23952",
+    "_source_file": "invoice_Lena Radford_23952.pdf"
+  },
+  {
+    "bill_to": "Natalie Fritzler Lusaka, Lusaka,",
+    "amount_due": 1415.36,
+    "invoice_number": "41793",
+    "_source_file": "invoice_Natalie Fritzler_41793.pdf"
+  },
+  {
+    "bill_to": "Mathew Reese Reggio nell'Emilia,",
+    "amount_due": 6109.12,
+    "invoice_number": "16091",
+    "_source_file": "invoice_Mathew Reese_16091.pdf"
+  },
+  {
+    "bill_to": "Sarah Bern Gold Coast,",
+    "amount_due": 652.46,
+    "invoice_number": "24394",
+    "_source_file": "invoice_Sarah Bern_24394.pdf"
+  },
+  {
+    "bill_to": "Alan Schoenberger 36116, Montgomery,",
+    "amount_due": 7114.85,
+    "invoice_number": "33273",
+    "_source_file": "invoice_Alan Schoenberger_33273.pdf"
+  },
+  {
+    "bill_to": "Neoma Murray Monterrey, Nuevo",
+    "amount_due": 6526.34,
+    "invoice_number": "4597",
+    "_source_file": "invoice_Neoma Murray_4597.pdf"
+  },
+  {
+    "bill_to": "Susan Vittorini Helsinki, Uusimaa,",
+    "amount_due": 1527.4,
+    "invoice_number": "15103",
+    "_source_file": "invoice_Susan Vittorini_15103.pdf"
+  },
+  {
+    "bill_to": "Yana Sorensen Matagalpa,",
+    "amount_due": 1031.66,
+    "invoice_number": "5434",
+    "_source_file": "invoice_Yana Sorensen_5434.pdf"
+  },
+  {
+    "bill_to": "Erica Hackney Manila, National",
+    "amount_due": 2247.14,
+    "invoice_number": "29142",
+    "_source_file": "invoice_Erica Hackney_29142.pdf"
+  },
+  {
+    "bill_to": "Corey-Lock Carora, Lara,",
+    "amount_due": 1553.05,
+    "invoice_number": "4723",
+    "_source_file": "invoice_Corey-Lock_4723.pdf"
+  },
+  {
+    "bill_to": "Patrick Gardner Chipata, Eastern,",
+    "amount_due": 5994.27,
+    "invoice_number": "48020",
+    "_source_file": "invoice_Patrick Gardner_48020.pdf"
+  },
+  {
+    "bill_to": "Jason Klamczynski Jiangyou, Sichuan,",
+    "amount_due": 7274.75,
+    "invoice_number": "24689",
+    "_source_file": "invoice_Jason Klamczynski_24689.pdf"
+  },
+  {
+    "bill_to": "Frank Merwin Spanish Town, Saint",
+    "amount_due": 7165.76,
+    "invoice_number": "8859",
+    "_source_file": "invoice_Frank Merwin_8859.pdf"
+  },
+  {
+    "bill_to": "Marc Harrigan Leuven, Flemish",
+    "amount_due": 3403.27,
+    "invoice_number": "18843",
+    "_source_file": "invoice_Marc Harrigan_18843.pdf"
+  },
+  {
+    "bill_to": "Lori Olson Stockholm,",
+    "amount_due": 700.01,
+    "invoice_number": "11244",
+    "_source_file": "invoice_Lori Olson_11244.pdf"
+  },
+  {
+    "bill_to": "Rob Dowd Murcia, Murcia, Spain",
+    "amount_due": 4977.84,
+    "invoice_number": "15190",
+    "_source_file": "invoice_Rob Dowd_15190.pdf"
+  },
+  {
+    "bill_to": "Barry Weirich Limeira, S\u00e3o Paulo,",
+    "amount_due": 5416.86,
+    "invoice_number": "9907",
+    "_source_file": "invoice_Barry Weirich_9907.pdf"
+  },
+  {
+    "bill_to": "Liz Preis Bogot\u00e1, Bogota,",
+    "amount_due": 3635.65,
+    "invoice_number": "2293",
+    "_source_file": "invoice_Liz Preis_2293.pdf"
+  },
+  {
+    "bill_to": "Alice McCarthy Harrogate, England,",
+    "amount_due": 31604.76,
+    "invoice_number": "10670",
+    "_source_file": "invoice_Alice McCarthy_10670.pdf"
+  },
+  {
+    "bill_to": "Brendan Sweed Sannois, Ile-de-",
+    "amount_due": 2856.29,
+    "invoice_number": "15587",
+    "_source_file": "invoice_Brendan Sweed_15587.pdf"
+  },
+  {
+    "bill_to": "Tamara Willingham Carcassonne,",
+    "amount_due": 508.34,
+    "invoice_number": "13221",
+    "_source_file": "invoice_Tamara Willingham_13221.pdf"
+  },
+  {
+    "bill_to": "Emily Phan Guangshui, Hubei,",
+    "amount_due": 4381.84,
+    "invoice_number": "26054",
+    "_source_file": "invoice_Emily Phan_26054.pdf"
+  },
+  {
+    "bill_to": "Anna Andreadi 19013, Chester,",
+    "amount_due": 3077.05,
+    "invoice_number": "35319",
+    "_source_file": "invoice_Anna Andreadi_35319.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 90008, Los Angeles,",
+    "amount_due": 95.46,
+    "invoice_number": "37075",
+    "_source_file": "invoice_Arthur Prichep_37075.pdf"
+  },
+  {
+    "bill_to": "Allen Rosenblatt 90036, Los Angeles,",
+    "amount_due": 302.92,
+    "invoice_number": "33572",
+    "_source_file": "invoice_Allen Rosenblatt_33572.pdf"
+  },
+  {
+    "bill_to": "Arthur Gainer 85705, Tucson,",
+    "amount_due": 6637.09,
+    "invoice_number": "31670",
+    "_source_file": "invoice_Arthur Gainer_31670.pdf"
+  },
+  {
+    "bill_to": "Craig Reiter Singapore,",
+    "amount_due": 3837.99,
+    "invoice_number": "29681",
+    "_source_file": "invoice_Craig Reiter_29681.pdf"
+  },
+  {
+    "bill_to": "Valerie Dominguez Northampton,",
+    "amount_due": 718.64,
+    "invoice_number": "19175",
+    "_source_file": "invoice_Valerie Dominguez_19175.pdf"
+  },
+  {
+    "bill_to": "Ben Wallace Dieppe, Normandy,",
+    "amount_due": 1486.1,
+    "invoice_number": "12333",
+    "_source_file": "invoice_Ben Wallace_12333.pdf"
+  },
+  {
+    "bill_to": "Rose O'Brian Kollam, Kerala, India",
+    "amount_due": 2815.42,
+    "invoice_number": "28018",
+    "_source_file": "invoice_Rose O'Brian_28018.pdf"
+  },
+  {
+    "bill_to": "Cindy Chapman Manila, National",
+    "amount_due": 4689.55,
+    "invoice_number": "29381",
+    "_source_file": "invoice_Cindy Chapman_29381.pdf"
+  },
+  {
+    "bill_to": "Angele Hood Ghent, East Flanders,",
+    "amount_due": 11655.8,
+    "invoice_number": "12988",
+    "_source_file": "invoice_Angele Hood_12988.pdf"
+  },
+  {
+    "bill_to": "Andrew Gjertsen 22304, Alexandria,",
+    "amount_due": 2711.23,
+    "invoice_number": "36943",
+    "_source_file": "invoice_Andrew Gjertsen_36943.pdf"
+  },
+  {
+    "bill_to": "Mike Pelletier Yuci, Shanxi, China",
+    "amount_due": 8093.04,
+    "invoice_number": "25451",
+    "_source_file": "invoice_Mike Pelletier_25451.pdf"
+  },
+  {
+    "bill_to": "Ellis Ballard Rosenheim, Bavaria,",
+    "amount_due": 450.38,
+    "invoice_number": "13511",
+    "_source_file": "invoice_Ellis Ballard_13511.pdf"
+  },
+  {
+    "bill_to": "Muhammed Yedwab Innsbruck, Tyrol,",
+    "amount_due": 8036.56,
+    "invoice_number": "20102",
+    "_source_file": "invoice_Muhammed Yedwab_20102.pdf"
+  },
+  {
+    "bill_to": "Rob Lucas Nova Serrana, Minas",
+    "amount_due": 7754.23,
+    "invoice_number": "3151",
+    "_source_file": "invoice_Rob Lucas_3151.pdf"
+  },
+  {
+    "bill_to": "Angele Hood 98105, Seattle,",
+    "amount_due": 1581.63,
+    "invoice_number": "35602",
+    "_source_file": "invoice_Angele Hood_35602.pdf"
+  },
+  {
+    "bill_to": "Theone Pippenger Tamworth, England,",
+    "amount_due": 3448.54,
+    "invoice_number": "13171",
+    "_source_file": "invoice_Theone Pippenger_13171.pdf"
+  },
+  {
+    "bill_to": "Christina Anderson Littlehampton,",
+    "amount_due": 9616.19,
+    "invoice_number": "10338",
+    "_source_file": "invoice_Christina Anderson_10338.pdf"
+  },
+  {
+    "bill_to": "Alan Shonely 33614, Tampa,",
+    "amount_due": 8.07,
+    "invoice_number": "31901",
+    "_source_file": "invoice_Alan Shonely_31901.pdf"
+  },
+  {
+    "bill_to": "Astrea Jones Paris, Ile-de-France,",
+    "amount_due": 4002.41,
+    "invoice_number": "12655",
+    "_source_file": "invoice_Astrea Jones_12655.pdf"
+  },
+  {
+    "bill_to": "Mike Vittorini Tongi, Dhaka,",
+    "amount_due": 6674.61,
+    "invoice_number": "29281",
+    "_source_file": "invoice_Mike Vittorini_29281.pdf"
+  },
+  {
+    "bill_to": "Dianna Vittorini Mejicanos, San",
+    "amount_due": 18950.06,
+    "invoice_number": "581",
+    "_source_file": "invoice_Dianna Vittorini_581.pdf"
+  },
+  {
+    "bill_to": "Jim Sink Worcester, England,",
+    "amount_due": 1600.26,
+    "invoice_number": "11713",
+    "_source_file": "invoice_Jim Sink_11713.pdf"
+  },
+  {
+    "bill_to": "Dave Brooks Bochum, North",
+    "amount_due": 36636.92,
+    "invoice_number": "18899",
+    "_source_file": "invoice_Dave Brooks_18899.pdf"
+  },
+  {
+    "bill_to": "Eugene Barchas Leipzig, Saxony,",
+    "amount_due": 17301.93,
+    "invoice_number": "11645",
+    "_source_file": "invoice_Eugene Barchas_11645.pdf"
+  },
+  {
+    "bill_to": "Jeremy Ellison Kawagoe, Saitama,",
+    "amount_due": 7157.45,
+    "invoice_number": "28784",
+    "_source_file": "invoice_Jeremy Ellison_28784.pdf"
+  },
+  {
+    "bill_to": "Lisa Ryan Agra, Uttar Pradesh,",
+    "amount_due": 15368.68,
+    "invoice_number": "26843",
+    "_source_file": "invoice_Lisa Ryan_26843.pdf"
+  },
+  {
+    "bill_to": "Giulietta Dortch Miguel Hidalgo,",
+    "amount_due": 1958.45,
+    "invoice_number": "7539",
+    "_source_file": "invoice_Giulietta Dortch_7539.pdf"
+  },
+  {
+    "bill_to": "Ross Baird Valinhos, S\u00e3o Paulo,",
+    "amount_due": 4873.22,
+    "invoice_number": "9595",
+    "_source_file": "invoice_Ross Baird_9595.pdf"
+  },
+  {
+    "bill_to": "Heather Kirkland Drancy, Ile-de-",
+    "amount_due": 5825.4,
+    "invoice_number": "11633",
+    "_source_file": "invoice_Heather Kirkland_11633.pdf"
+  },
+  {
+    "bill_to": "Cynthia Voltz Istanbul, Istanbul,",
+    "amount_due": 2982.05,
+    "invoice_number": "43619",
+    "_source_file": "invoice_Cynthia Voltz_43619.pdf"
+  },
+  {
+    "bill_to": "Maribeth Dona Cuernavaca, Morelos,",
+    "amount_due": 5381.04,
+    "invoice_number": "1259",
+    "_source_file": "invoice_Maribeth Dona_1259.pdf"
+  },
+  {
+    "bill_to": "Steven Ward Matagalpa,",
+    "amount_due": 9184.5,
+    "invoice_number": "9240",
+    "_source_file": "invoice_Steven Ward_9240.pdf"
+  },
+  {
+    "bill_to": "Joel Jenkins Montreuil, Ile-de-",
+    "amount_due": 4527.82,
+    "invoice_number": "19982",
+    "_source_file": "invoice_Joel Jenkins_19982.pdf"
+  },
+  {
+    "bill_to": "Anthony Jacobs 22153, Springfield,",
+    "amount_due": 4.11,
+    "invoice_number": "32162",
+    "_source_file": "invoice_Anthony Jacobs_32162.pdf"
+  },
+  {
+    "bill_to": "Bill Donatelli Pontoise, Ile-de-",
+    "amount_due": 6352.52,
+    "invoice_number": "11631",
+    "_source_file": "invoice_Bill Donatelli_11631.pdf"
+  },
+  {
+    "bill_to": "Cari Sayre Luoyang, Fujian,",
+    "amount_due": 9861.13,
+    "invoice_number": "21621",
+    "_source_file": "invoice_Cari Sayre_21621.pdf"
+  },
+  {
+    "bill_to": "Aimee Bixby 10701, Yonkers, New",
+    "amount_due": 205.77,
+    "invoice_number": "39797",
+    "_source_file": "invoice_Aimee Bixby_39797.pdf"
+  },
+  {
+    "bill_to": "Annie Zypern 75217, Dallas, Texas,",
+    "amount_due": 5.94,
+    "invoice_number": "36398",
+    "_source_file": "invoice_Annie Zypern_36398.pdf"
+  },
+  {
+    "bill_to": "Denise Leinenbach Lowestoft, England,",
+    "amount_due": 3542.49,
+    "invoice_number": "15824",
+    "_source_file": "invoice_Denise Leinenbach_15824.pdf"
+  },
+  {
+    "bill_to": "Georgia Rosenberg Oslo, Oslo, Norway",
+    "amount_due": 3105.0,
+    "invoice_number": "15270",
+    "_source_file": "invoice_Georgia Rosenberg_15270.pdf"
+  },
+  {
+    "bill_to": "Nora Preis Fuengirola,",
+    "amount_due": 6596.55,
+    "invoice_number": "13789",
+    "_source_file": "invoice_Nora Preis_13789.pdf"
+  },
+  {
+    "bill_to": "Meg Tillman Shanghai, Shanghai,",
+    "amount_due": 7130.4,
+    "invoice_number": "22530",
+    "_source_file": "invoice_Meg Tillman_22530.pdf"
+  },
+  {
+    "bill_to": "Dianna Arnett Sancti Sp\u00edritus,",
+    "amount_due": 2495.31,
+    "invoice_number": "6773",
+    "_source_file": "invoice_Dianna Arnett_6773.pdf"
+  },
+  {
+    "bill_to": "Michelle Ellison Coslada, Madrid,",
+    "amount_due": 1710.99,
+    "invoice_number": "19153",
+    "_source_file": "invoice_Michelle Ellison_19153.pdf"
+  },
+  {
+    "bill_to": "Carlos Daly Shanghai, Shanghai,",
+    "amount_due": 23161.7,
+    "invoice_number": "25242",
+    "_source_file": "invoice_Carlos Daly_25242.pdf"
+  },
+  {
+    "bill_to": "Alex Avila 10011, New York City,",
+    "amount_due": 46.81,
+    "invoice_number": "38765",
+    "_source_file": "invoice_Alex Avila_38765.pdf"
+  },
+  {
+    "bill_to": "Alejandro Grove 10011, New York City,",
+    "amount_due": 222.89,
+    "invoice_number": "38707",
+    "_source_file": "invoice_Alejandro Grove_38707.pdf"
+  },
+  {
+    "bill_to": "Alan Hwang 94122, San",
+    "amount_due": 939.35,
+    "invoice_number": "35712",
+    "_source_file": "invoice_Alan Hwang_35712.pdf"
+  },
+  {
+    "bill_to": "Amy Hunt 75217, Dallas, Texas,",
+    "amount_due": 8396.39,
+    "invoice_number": "36352",
+    "_source_file": "invoice_Amy Hunt_36352.pdf"
+  },
+  {
+    "bill_to": "Bill Stewart Oyonnax, Auvergne-",
+    "amount_due": 2161.6,
+    "invoice_number": "18470",
+    "_source_file": "invoice_Bill Stewart_18470.pdf"
+  },
+  {
+    "bill_to": "Deanra Eno Perth, Western",
+    "amount_due": 3516.18,
+    "invoice_number": "23088",
+    "_source_file": "invoice_Deanra Eno_23088.pdf"
+  },
+  {
+    "bill_to": "Dianna Vittorini Mejicanos, San",
+    "amount_due": 1508.83,
+    "invoice_number": "579",
+    "_source_file": "invoice_Dianna Vittorini_579.pdf"
+  },
+  {
+    "bill_to": "Anthony Johnson 94110, San",
+    "amount_due": 126.56,
+    "invoice_number": "35334",
+    "_source_file": "invoice_Anthony Johnson_35334.pdf"
+  },
+  {
+    "bill_to": "Denise Leinenbach The Hague, South",
+    "amount_due": 684.31,
+    "invoice_number": "14983",
+    "_source_file": "invoice_Denise Leinenbach_14983.pdf"
+  },
+  {
+    "bill_to": "Andy Yotov 90049, Los Angeles,",
+    "amount_due": 57.76,
+    "invoice_number": "37315",
+    "_source_file": "invoice_Andy Yotov_37315.pdf"
+  },
+  {
+    "bill_to": "Ralph Ritter Gold Coast,",
+    "amount_due": 9524.18,
+    "invoice_number": "23360",
+    "_source_file": "invoice_Ralph Ritter_23360.pdf"
+  },
+  {
+    "bill_to": "John Lee Manzanillo, Granma,",
+    "amount_due": 1312.23,
+    "invoice_number": "5954",
+    "_source_file": "invoice_John Lee_5954.pdf"
+  },
+  {
+    "bill_to": "Sanjit Jacobs Cairo, Al Qahirah,",
+    "amount_due": 2016.09,
+    "invoice_number": "48589",
+    "_source_file": "invoice_Sanjit Jacobs_48589.pdf"
+  },
+  {
+    "bill_to": "Yoseph Carroll Manukau City,",
+    "amount_due": 2921.43,
+    "invoice_number": "31061",
+    "_source_file": "invoice_Yoseph Carroll_31061.pdf"
+  },
+  {
+    "bill_to": "Dave Hallsten San Salvador, San",
+    "amount_due": 2280.47,
+    "invoice_number": "4659",
+    "_source_file": "invoice_Dave Hallsten_4659.pdf"
+  },
+  {
+    "bill_to": "Phillip Breyer Coventry, England,",
+    "amount_due": 2993.59,
+    "invoice_number": "11502",
+    "_source_file": "invoice_Phillip Breyer_11502.pdf"
+  },
+  {
+    "bill_to": "Art Ferguson Santa Clara, Villa",
+    "amount_due": 17614.49,
+    "invoice_number": "911",
+    "_source_file": "invoice_Art Ferguson_911.pdf"
+  },
+  {
+    "bill_to": "Art Ferguson Santa Clara, Villa",
+    "amount_due": 3987.8,
+    "invoice_number": "910",
+    "_source_file": "invoice_Art Ferguson_910.pdf"
+  },
+  {
+    "bill_to": "Rose O'Brian Kollam, Kerala, India",
+    "amount_due": 13311.96,
+    "invoice_number": "28019",
+    "_source_file": "invoice_Rose O'Brian_28019.pdf"
+  },
+  {
+    "bill_to": "Rose O'Brian Algiers, Alger,",
+    "amount_due": 898.52,
+    "invoice_number": "50119",
+    "_source_file": "invoice_Rose O'Brian_50119.pdf"
+  },
+  {
+    "bill_to": "Gary Zandusky Hardenberg,",
+    "amount_due": 1827.54,
+    "invoice_number": "18927",
+    "_source_file": "invoice_Gary Zandusky_18927.pdf"
+  },
+  {
+    "bill_to": "Trudy Brown Vienna, Vienna,",
+    "amount_due": 1146.48,
+    "invoice_number": "17042",
+    "_source_file": "invoice_Trudy Brown_17042.pdf"
+  },
+  {
+    "bill_to": "Hallie Redmond Kinshasa, Kinshasa,",
+    "amount_due": 5106.51,
+    "invoice_number": "50661",
+    "_source_file": "invoice_Hallie Redmond_50661.pdf"
+  },
+  {
+    "bill_to": "Tamara Willingham Chengdu, Sichuan,",
+    "amount_due": 2870.97,
+    "invoice_number": "28948",
+    "_source_file": "invoice_Tamara Willingham_28948.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins 10035, New York City,",
+    "amount_due": 58.0,
+    "invoice_number": "40101",
+    "_source_file": "invoice_Aaron Hawkins_40101.pdf"
+  },
+  {
+    "bill_to": "Dave Poirier Gold Coast,",
+    "amount_due": 12060.98,
+    "invoice_number": "21286",
+    "_source_file": "invoice_Dave Poirier_21286.pdf"
+  },
+  {
+    "bill_to": "Steve Chapman Vienna, Vienna,",
+    "amount_due": 4280.48,
+    "invoice_number": "13707",
+    "_source_file": "invoice_Steve Chapman_13707.pdf"
+  },
+  {
+    "bill_to": "Rick Reed Bom Jesus da Lapa,",
+    "amount_due": 1814.8,
+    "invoice_number": "10214",
+    "_source_file": "invoice_Rick Reed_10214.pdf"
+  },
+  {
+    "bill_to": "Dean Braden S\u00e3o Paulo, S\u00e3o",
+    "amount_due": 1637.37,
+    "invoice_number": "1601",
+    "_source_file": "invoice_Dean Braden_1601.pdf"
+  },
+  {
+    "bill_to": "Jim Kriz Santo Domingo,",
+    "amount_due": 4411.21,
+    "invoice_number": "9873",
+    "_source_file": "invoice_Jim Kriz_9873.pdf"
+  },
+  {
+    "bill_to": "Craig Molinari Galati, Galati,",
+    "amount_due": 16946.59,
+    "invoice_number": "49797",
+    "_source_file": "invoice_Craig Molinari_49797.pdf"
+  },
+  {
+    "bill_to": "Jesus Ocampo Tijuana, Baja",
+    "amount_due": 881.63,
+    "invoice_number": "8768",
+    "_source_file": "invoice_Jesus Ocampo_8768.pdf"
+  },
+  {
+    "bill_to": "Aaron Smayling 10035, New York City,",
+    "amount_due": 727.94,
+    "invoice_number": "35876",
+    "_source_file": "invoice_Aaron Smayling_35876.pdf"
+  },
+  {
+    "bill_to": "Brian Stugart Cluj-Napoca, Cluj,",
+    "amount_due": 1546.16,
+    "invoice_number": "42321",
+    "_source_file": "invoice_Brian Stugart_42321.pdf"
+  },
+  {
+    "bill_to": "Alejandro Savely Kanpur, Uttar",
+    "amount_due": 7115.53,
+    "invoice_number": "20583",
+    "_source_file": "invoice_Alejandro Savely_20583.pdf"
+  },
+  {
+    "bill_to": "Ken Brennan Lucknow, Uttar",
+    "amount_due": 29817.26,
+    "invoice_number": "20869",
+    "_source_file": "invoice_Ken Brennan_20869.pdf"
+  },
+  {
+    "bill_to": "Sarah Bern Gold Coast,",
+    "amount_due": 727.89,
+    "invoice_number": "24395",
+    "_source_file": "invoice_Sarah Bern_24395.pdf"
+  },
+  {
+    "bill_to": "John Huston Port Elizabeth,",
+    "amount_due": 5885.79,
+    "invoice_number": "50394",
+    "_source_file": "invoice_John Huston_50394.pdf"
+  },
+  {
+    "bill_to": "Richard Bierner Sumy, Sumy, Ukraine",
+    "amount_due": 694.31,
+    "invoice_number": "42502",
+    "_source_file": "invoice_Richard Bierner_42502.pdf"
+  },
+  {
+    "bill_to": "Randy Bradley Pamplona, Navarra,",
+    "amount_due": 9345.88,
+    "invoice_number": "16678",
+    "_source_file": "invoice_Randy Bradley_16678.pdf"
+  },
+  {
+    "bill_to": "Christina Anderson Severodvinsk,",
+    "amount_due": 374.13,
+    "invoice_number": "48914",
+    "_source_file": "invoice_Christina Anderson_48914.pdf"
+  },
+  {
+    "bill_to": "Craig Leslie Kulti, West Bengal,",
+    "amount_due": 31815.56,
+    "invoice_number": "20974",
+    "_source_file": "invoice_Craig Leslie_20974.pdf"
+  },
+  {
+    "bill_to": "Arianne Irving 98031, Kent,",
+    "amount_due": 485.04,
+    "invoice_number": "10",
+    "_source_file": "invoice_Arianne Irving_36493.pdf"
+  },
+  {
+    "bill_to": "Beth Thompson L\u00e1zaro C\u00e1rdenas,",
+    "amount_due": 1482.63,
+    "invoice_number": "1286",
+    "_source_file": "invoice_Beth Thompson_1286.pdf"
+  },
+  {
+    "bill_to": "Denny Joy Athens, Attica,",
+    "amount_due": 3316.99,
+    "invoice_number": "18210",
+    "_source_file": "invoice_Denny Joy_18210.pdf"
+  },
+  {
+    "bill_to": "Theone Pippenger Ho Chi Minh City, Ho",
+    "amount_due": 6084.97,
+    "invoice_number": "23250",
+    "_source_file": "invoice_Theone Pippenger_23250.pdf"
+  },
+  {
+    "bill_to": "Jill Stevenson Medan, Sumatera",
+    "amount_due": 14353.42,
+    "invoice_number": "29626",
+    "_source_file": "invoice_Jill Stevenson_29626.pdf"
+  },
+  {
+    "bill_to": "Rose O'Brian Gaoyou, Jiangsu,",
+    "amount_due": 26206.32,
+    "invoice_number": "25868",
+    "_source_file": "invoice_Rose O'Brian_25868.pdf"
+  },
+  {
+    "bill_to": "Barry Gonzalez Juiz de Fora, Minas",
+    "amount_due": 4512.3,
+    "invoice_number": "2765",
+    "_source_file": "invoice_Barry Gonzalez_2765.pdf"
+  },
+  {
+    "bill_to": "Corinna Mitchell Laval, Pays de la",
+    "amount_due": 6000.23,
+    "invoice_number": "17848",
+    "_source_file": "invoice_Corinna Mitchell_17848.pdf"
+  },
+  {
+    "bill_to": "Chris Selesnick Troisdorf, North",
+    "amount_due": 3377.1,
+    "invoice_number": "15521",
+    "_source_file": "invoice_Chris Selesnick_15521.pdf"
+  },
+  {
+    "bill_to": "Deanra Eno Shumen, Shumen,",
+    "amount_due": 2668.23,
+    "invoice_number": "46162",
+    "_source_file": "invoice_Deanra Eno_46162.pdf"
+  },
+  {
+    "bill_to": "Ted Trevino Padang, Sumatera",
+    "amount_due": 3772.76,
+    "invoice_number": "28293",
+    "_source_file": "invoice_Ted Trevino_28293.pdf"
+  },
+  {
+    "bill_to": "Anthony Witt Amsterdam, North",
+    "amount_due": 6130.71,
+    "invoice_number": "16997",
+    "_source_file": "invoice_Anthony Witt_16997.pdf"
+  },
+  {
+    "bill_to": "Corey Catlett Iserlohn, North",
+    "amount_due": 18835.16,
+    "invoice_number": "17534",
+    "_source_file": "invoice_Corey Catlett_17534.pdf"
+  },
+  {
+    "bill_to": "Bruce Stewart Cairns, Queensland,",
+    "amount_due": 6607.39,
+    "invoice_number": "25045",
+    "_source_file": "invoice_Bruce Stewart_25045.pdf"
+  },
+  {
+    "bill_to": "Adam Shillingsburg 92037, San Diego,",
+    "amount_due": 16.13,
+    "invoice_number": "40245",
+    "_source_file": "invoice_Adam Shillingsburg_40245.pdf"
+  },
+  {
+    "bill_to": "Paul Stevenson Sibiu, Sibiu, Romania",
+    "amount_due": 7123.77,
+    "invoice_number": "45753",
+    "_source_file": "invoice_Paul Stevenson_45753.pdf"
+  },
+  {
+    "bill_to": "Magdelene Morse Jizan, Jizan, Saudi",
+    "amount_due": 11300.25,
+    "invoice_number": "45794",
+    "_source_file": "invoice_Magdelene Morse_45794.pdf"
+  },
+  {
+    "bill_to": "Ann Blume 90004, Los Angeles,",
+    "amount_due": 29.42,
+    "invoice_number": "35513",
+    "_source_file": "invoice_Ann Blume_35513.pdf"
+  },
+  {
+    "bill_to": "Astrea Jones 10035, New York City,",
+    "amount_due": 382.11,
+    "invoice_number": "39561",
+    "_source_file": "invoice_Astrea Jones_39561.pdf"
+  },
+  {
+    "bill_to": "Ann Steele 19120, Philadelphia,",
+    "amount_due": 10.86,
+    "invoice_number": "33707",
+    "_source_file": "invoice_Ann Steele_33707.pdf"
+  },
+  {
+    "bill_to": "John Huston Crewe, England,",
+    "amount_due": 1337.97,
+    "invoice_number": "16892",
+    "_source_file": "invoice_John Huston_16892.pdf"
+  },
+  {
+    "bill_to": "Christopher Martinez Manila, National",
+    "amount_due": 6347.29,
+    "invoice_number": "22701",
+    "_source_file": "invoice_Christopher Martinez_22701.pdf"
+  },
+  {
+    "bill_to": "Ashley Jarboe 28403, Wilmington,",
+    "amount_due": 64.31,
+    "invoice_number": "31852",
+    "_source_file": "invoice_Ashley Jarboe_31852.pdf"
+  },
+  {
+    "bill_to": "Joy Smith Jakarta, Jakarta,",
+    "amount_due": 3960.79,
+    "invoice_number": "27563",
+    "_source_file": "invoice_Joy Smith_27563.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 90045, Los Angeles,",
+    "amount_due": 7.8,
+    "invoice_number": "32440",
+    "_source_file": "invoice_Arthur Prichep_32440.pdf"
+  },
+  {
+    "bill_to": "Denny Joy Athens, Attica,",
+    "amount_due": 1347.04,
+    "invoice_number": "18208",
+    "_source_file": "invoice_Denny Joy_18208.pdf"
+  },
+  {
+    "bill_to": "Alex Russell Ho Chi Minh City, Ho",
+    "amount_due": 706.92,
+    "invoice_number": "28157",
+    "_source_file": "invoice_Alex Russell_28157.pdf"
+  },
+  {
+    "bill_to": "Ann Steele 98103, Seattle,",
+    "amount_due": 1909.2,
+    "invoice_number": "39387",
+    "_source_file": "invoice_Ann Steele_39387.pdf"
+  },
+  {
+    "bill_to": "Ruben Dartt Vinnytsya, Vinnytsya,",
+    "amount_due": 8971.23,
+    "invoice_number": "48599",
+    "_source_file": "invoice_Ruben Dartt_48599.pdf"
+  },
+  {
+    "bill_to": "Ritsa Hightower Riyadh, Ar Riyad,",
+    "amount_due": 4480.38,
+    "invoice_number": "50731",
+    "_source_file": "invoice_Ritsa Hightower_50731.pdf"
+  },
+  {
+    "bill_to": "Liz Thompson Nanterre, Ile-de-",
+    "amount_due": 6890.46,
+    "invoice_number": "14130",
+    "_source_file": "invoice_Liz Thompson_14130.pdf"
+  },
+  {
+    "bill_to": "Barbara Fisher 28205, Charlotte,",
+    "amount_due": 132.38,
+    "invoice_number": "33137",
+    "_source_file": "invoice_Barbara Fisher_33137.pdf"
+  },
+  {
+    "bill_to": "Greg Hansen Singapore,",
+    "amount_due": 3284.25,
+    "invoice_number": "28184",
+    "_source_file": "invoice_Greg Hansen_28184.pdf"
+  },
+  {
+    "bill_to": "Natalie Webber Abidjan, Lagunes,",
+    "amount_due": 40885.22,
+    "invoice_number": "49997",
+    "_source_file": "invoice_Natalie Webber_49997.pdf"
+  },
+  {
+    "bill_to": "Alex Avila 94122, San",
+    "amount_due": 1132.67,
+    "invoice_number": "33526",
+    "_source_file": "invoice_Alex Avila_33526.pdf"
+  },
+  {
+    "bill_to": "Tamara Chand Baku, Baki,",
+    "amount_due": 601.95,
+    "invoice_number": "41648",
+    "_source_file": "invoice_Tamara Chand_41648.pdf"
+  },
+  {
+    "bill_to": "Cindy Schnelling Ad Diwaniyah, Al",
+    "amount_due": 2316.0,
+    "invoice_number": "49559",
+    "_source_file": "invoice_Cindy Schnelling_49559.pdf"
+  },
+  {
+    "bill_to": "Adam Shillingsburg 10035, New York City,",
+    "amount_due": 53.32,
+    "invoice_number": "40954",
+    "_source_file": "invoice_Adam Shillingsburg_40954.pdf"
+  },
+  {
+    "bill_to": "Sheri Gordon Managua, Managua,",
+    "amount_due": 1944.26,
+    "invoice_number": "1260",
+    "_source_file": "invoice_Sheri Gordon_1260.pdf"
+  },
+  {
+    "bill_to": "Don Weiss San Salvador, San",
+    "amount_due": 3813.52,
+    "invoice_number": "6149",
+    "_source_file": "invoice_Don Weiss_6149.pdf"
+  },
+  {
+    "bill_to": "Sarah Bern Huaibei, Anhui,",
+    "amount_due": 12115.13,
+    "invoice_number": "23277",
+    "_source_file": "invoice_Sarah Bern_23277.pdf"
+  },
+  {
+    "bill_to": "Ralph Ritter Kanpur, Uttar",
+    "amount_due": 2388.62,
+    "invoice_number": "25048",
+    "_source_file": "invoice_Ralph Ritter_25048.pdf"
+  },
+  {
+    "bill_to": "Roy Collins Paris, Ile-de-France,",
+    "amount_due": 6491.78,
+    "invoice_number": "14643",
+    "_source_file": "invoice_Roy Collins_14643.pdf"
+  },
+  {
+    "bill_to": "Joni Wasserman Kollam, Kerala, India",
+    "amount_due": 752.18,
+    "invoice_number": "23832",
+    "_source_file": "invoice_Joni Wasserman_23832.pdf"
+  },
+  {
+    "bill_to": "Matt Hagelstein Cork, Cork, Ireland",
+    "amount_due": 2714.94,
+    "invoice_number": "15780",
+    "_source_file": "invoice_Matt Hagelstein_15780.pdf"
+  },
+  {
+    "bill_to": "Michelle Lonsdale Stockholm,",
+    "amount_due": 1900.3,
+    "invoice_number": "15665",
+    "_source_file": "invoice_Michelle Lonsdale_15665.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins 90004, Los Angeles,",
+    "amount_due": 17.15,
+    "invoice_number": "36652",
+    "_source_file": "invoice_Aaron Hawkins_36652.pdf"
+  },
+  {
+    "bill_to": "Dianna Arnett Guwahati, Assam,",
+    "amount_due": 2357.9,
+    "invoice_number": "25096",
+    "_source_file": "invoice_Dianna Arnett_25096.pdf"
+  },
+  {
+    "bill_to": "Christopher Martinez Monterrey, Nuevo",
+    "amount_due": 10773.98,
+    "invoice_number": "8015",
+    "_source_file": "invoice_Christopher Martinez_8015.pdf"
+  },
+  {
+    "bill_to": "Dionis Lloyd Faridabad, Haryana,",
+    "amount_due": 4887.72,
+    "invoice_number": "23397",
+    "_source_file": "invoice_Dionis Lloyd_23397.pdf"
+  },
+  {
+    "bill_to": "Lela Donovan Morelia, Michoac\u00e1n,",
+    "amount_due": 2454.31,
+    "invoice_number": "5057",
+    "_source_file": "invoice_Lela Donovan_5057.pdf"
+  },
+  {
+    "bill_to": "Shui Tom Chinandega,",
+    "amount_due": 2384.15,
+    "invoice_number": "4958",
+    "_source_file": "invoice_Shui Tom_4958.pdf"
+  },
+  {
+    "bill_to": "Corey-Lock Worcester, England,",
+    "amount_due": 3885.15,
+    "invoice_number": "11877",
+    "_source_file": "invoice_Corey-Lock_11877.pdf"
+  },
+  {
+    "bill_to": "Dennis Kane The Hague, South",
+    "amount_due": 4268.83,
+    "invoice_number": "15239",
+    "_source_file": "invoice_Dennis Kane_15239.pdf"
+  },
+  {
+    "bill_to": "Barbara Fisher 28205, Charlotte,",
+    "amount_due": 145.52,
+    "invoice_number": "33135",
+    "_source_file": "invoice_Barbara Fisher_33135.pdf"
+  },
+  {
+    "bill_to": "Sample Company A La Plata, Provincia de",
+    "amount_due": 2329.23,
+    "invoice_number": "8884",
+    "_source_file": "invoice_Sample Company A_8884.pdf"
+  },
+  {
+    "bill_to": "Christina Anderson Littlehampton,",
+    "amount_due": 3536.2,
+    "invoice_number": "10340",
+    "_source_file": "invoice_Christina Anderson_10340.pdf"
+  },
+  {
+    "bill_to": "Justin Deggeller Riyadh, Ar Riyad,",
+    "amount_due": 3152.71,
+    "invoice_number": "45011",
+    "_source_file": "invoice_Justin Deggeller_45011.pdf"
+  },
+  {
+    "bill_to": "Henia Zydlo Benguela, Benguela,",
+    "amount_due": 15221.47,
+    "invoice_number": "50724",
+    "_source_file": "invoice_Henia Zydlo_50724.pdf"
+  },
+  {
+    "bill_to": "Chuck Magee Jerusalem,",
+    "amount_due": 1891.97,
+    "invoice_number": "45227",
+    "_source_file": "invoice_Chuck Magee_45227.pdf"
+  },
+  {
+    "bill_to": "Michelle Moray Herford, North Rhine-",
+    "amount_due": 5937.48,
+    "invoice_number": "19839",
+    "_source_file": "invoice_Michelle Moray_19839.pdf"
+  },
+  {
+    "bill_to": "Ben Peterman London, England,",
+    "amount_due": 620.26,
+    "invoice_number": "17220",
+    "_source_file": "invoice_Ben Peterman_17220.pdf"
+  },
+  {
+    "bill_to": "Patrick O'Donnell Manila, National",
+    "amount_due": 4237.49,
+    "invoice_number": "26021",
+    "_source_file": "invoice_Patrick O'Donnell_26021.pdf"
+  },
+  {
+    "bill_to": "Jamie Kunitz Porto-Novo, Ou\u00e9m\u00e9,",
+    "amount_due": 1336.38,
+    "invoice_number": "47569",
+    "_source_file": "invoice_Jamie Kunitz_47569.pdf"
+  },
+  {
+    "bill_to": "Phillip Breyer Coventry, England,",
+    "amount_due": 1159.25,
+    "invoice_number": "11501",
+    "_source_file": "invoice_Phillip Breyer_11501.pdf"
+  },
+  {
+    "bill_to": "Bryan Mills Tiruchchirappalli,",
+    "amount_due": 3940.7,
+    "invoice_number": "28646",
+    "_source_file": "invoice_Bryan Mills_28646.pdf"
+  },
+  {
+    "bill_to": "Fred McMath Xinshi, Hubei, China",
+    "amount_due": 13916.4,
+    "invoice_number": "23089",
+    "_source_file": "invoice_Fred McMath_23089.pdf"
+  },
+  {
+    "bill_to": "Thomas Boland Taverny, Ile-de-",
+    "amount_due": 985.06,
+    "invoice_number": "10342",
+    "_source_file": "invoice_Thomas Boland_10342.pdf"
+  },
+  {
+    "bill_to": "Christine Phan Rabat, Rabat-Sal\u00e9-",
+    "amount_due": 6195.56,
+    "invoice_number": "50073",
+    "_source_file": "invoice_Christine Phan_50073.pdf"
+  },
+  {
+    "bill_to": "Phillip Breyer Taipei, Taipei City,",
+    "amount_due": 4527.06,
+    "invoice_number": "30187",
+    "_source_file": "invoice_Phillip Breyer_30187.pdf"
+  },
+  {
+    "bill_to": "Khloe Miller Augsburg, Bavaria,",
+    "amount_due": 7874.12,
+    "invoice_number": "16948",
+    "_source_file": "invoice_Khloe Miller_16948.pdf"
+  },
+  {
+    "bill_to": "Suzanne McNair Chilpancingo,",
+    "amount_due": 827.23,
+    "invoice_number": "4902",
+    "_source_file": "invoice_Suzanne McNair_4902.pdf"
+  },
+  {
+    "bill_to": "Paul MacIntyre Wolverhampton,",
+    "amount_due": 6306.19,
+    "invoice_number": "16411",
+    "_source_file": "invoice_Paul MacIntyre_16411.pdf"
+  },
+  {
+    "bill_to": "Bruce Degenhardt Mixco, Guatemala,",
+    "amount_due": 6031.16,
+    "invoice_number": "2535",
+    "_source_file": "invoice_Bruce Degenhardt_2535.pdf"
+  },
+  {
+    "bill_to": "Mark Cousins Durango, Durango,",
+    "amount_due": 4462.94,
+    "invoice_number": "8050",
+    "_source_file": "invoice_Mark Cousins_8050.pdf"
+  },
+  {
+    "bill_to": "Vivek Grady Surat, Gujarat, India",
+    "amount_due": 1906.05,
+    "invoice_number": "20703",
+    "_source_file": "invoice_Vivek Grady_20703.pdf"
+  },
+  {
+    "bill_to": "Paul Lucas Xinyi, Guangdong,",
+    "amount_due": 4386.58,
+    "invoice_number": "25629",
+    "_source_file": "invoice_Paul Lucas_25629.pdf"
+  },
+  {
+    "bill_to": "Michael Chen Jakarta, Jakarta,",
+    "amount_due": 2383.33,
+    "invoice_number": "21912",
+    "_source_file": "invoice_Michael Chen_21912.pdf"
+  },
+  {
+    "bill_to": "Harold Engle Cuernavaca, Morelos,",
+    "amount_due": 1876.54,
+    "invoice_number": "3942",
+    "_source_file": "invoice_Harold Engle_3942.pdf"
+  },
+  {
+    "bill_to": "Dave Brooks Yangzhou, Jiangsu,",
+    "amount_due": 2731.18,
+    "invoice_number": "21194",
+    "_source_file": "invoice_Dave Brooks_21194.pdf"
+  },
+  {
+    "bill_to": "Matthew Grinstein Lunel, Languedoc-",
+    "amount_due": 551.35,
+    "invoice_number": "13684",
+    "_source_file": "invoice_Matthew Grinstein_13684.pdf"
+  },
+  {
+    "bill_to": "Anna Andreadi 1852, Lowell,",
+    "amount_due": 20.91,
+    "invoice_number": "39302",
+    "_source_file": "invoice_Anna Andreadi_39302.pdf"
+  },
+  {
+    "bill_to": "Dianna Arnett Kinshasa, Kinshasa,",
+    "amount_due": 2748.44,
+    "invoice_number": "49553",
+    "_source_file": "invoice_Dianna Arnett_49553.pdf"
+  },
+  {
+    "bill_to": "Anne McFarland 2920, Cranston,",
+    "amount_due": 248.51,
+    "invoice_number": "35500",
+    "_source_file": "invoice_Anne McFarland_35500.pdf"
+  },
+  {
+    "bill_to": "Troy Staebel Paraparaumu,",
+    "amount_due": 7773.25,
+    "invoice_number": "30585",
+    "_source_file": "invoice_Troy Staebel_30585.pdf"
+  },
+  {
+    "bill_to": "Kunst Miller Kota Kinabalu,",
+    "amount_due": 10322.21,
+    "invoice_number": "22587",
+    "_source_file": "invoice_Kunst Miller_22587.pdf"
+  },
+  {
+    "bill_to": "Clay Ludtke Yaounde, Centre,",
+    "amount_due": 808.08,
+    "invoice_number": "48974",
+    "_source_file": "invoice_Clay Ludtke_48974.pdf"
+  },
+  {
+    "bill_to": "John Stevenson Vadodara, Gujarat,",
+    "amount_due": 6781.92,
+    "invoice_number": "27551",
+    "_source_file": "invoice_John Stevenson_27551.pdf"
+  },
+  {
+    "bill_to": "Charlotte Melton Gujranwala, Punjab,",
+    "amount_due": 6234.32,
+    "invoice_number": "27583",
+    "_source_file": "invoice_Charlotte Melton_27583.pdf"
+  },
+  {
+    "bill_to": "Patrick O'Donnell Nice, Provence-",
+    "amount_due": 30779.91,
+    "invoice_number": "11611",
+    "_source_file": "invoice_Patrick O'Donnell_11611.pdf"
+  },
+  {
+    "bill_to": "Erin Smith Yunyang, Henan,",
+    "amount_due": 1231.06,
+    "invoice_number": "21663",
+    "_source_file": "invoice_Erin Smith_21663.pdf"
+  },
+  {
+    "bill_to": "David Philippe Thane, Maharashtra,",
+    "amount_due": 2838.51,
+    "invoice_number": "27262",
+    "_source_file": "invoice_David Philippe_27262.pdf"
+  },
+  {
+    "bill_to": "Shui Tom Soyapango, San",
+    "amount_due": 5420.24,
+    "invoice_number": "9960",
+    "_source_file": "invoice_Shui Tom_9960.pdf"
+  },
+  {
+    "bill_to": "Frank Carlisle Juba, Central",
+    "amount_due": 2739.28,
+    "invoice_number": "49474",
+    "_source_file": "invoice_Frank Carlisle_49474.pdf"
+  },
+  {
+    "bill_to": "Troy Staebel Paraparaumu,",
+    "amount_due": 10413.48,
+    "invoice_number": "30584",
+    "_source_file": "invoice_Troy Staebel_30584.pdf"
+  },
+  {
+    "bill_to": "Jack O'Briant Thonon-les-Bains,",
+    "amount_due": 1644.15,
+    "invoice_number": "15772",
+    "_source_file": "invoice_Jack O'Briant_15772.pdf"
+  },
+  {
+    "bill_to": "Ann Blume Tallinn, Harjumaa,",
+    "amount_due": 2840.29,
+    "invoice_number": "49367",
+    "_source_file": "invoice_Ann Blume_49367.pdf"
+  },
+  {
+    "bill_to": "Caroline Jumper Lucca, Tuscany, Italy",
+    "amount_due": 288.6,
+    "invoice_number": "19288",
+    "_source_file": "invoice_Caroline Jumper_19288.pdf"
+  },
+  {
+    "bill_to": "Allen Rosenblatt 90036, Los Angeles,",
+    "amount_due": 129.65,
+    "invoice_number": "33571",
+    "_source_file": "invoice_Allen Rosenblatt_33571.pdf"
+  },
+  {
+    "bill_to": "Sean Miller San Juan de la",
+    "amount_due": 6582.29,
+    "invoice_number": "500",
+    "_source_file": "invoice_Sean Miller_500.pdf"
+  },
+  {
+    "bill_to": "Caroline Jumper Hermosillo, Sonora,",
+    "amount_due": 1309.64,
+    "invoice_number": "7640",
+    "_source_file": "invoice_Caroline Jumper_7640.pdf"
+  },
+  {
+    "bill_to": "Scot Coram Avadi, Tamil Nadu,",
+    "amount_due": 16022.83,
+    "invoice_number": "29686",
+    "_source_file": "invoice_Scot Coram_29686.pdf"
+  },
+  {
+    "bill_to": "Matthew Grinstein Lunel, Languedoc-",
+    "amount_due": 574.75,
+    "invoice_number": "13682",
+    "_source_file": "invoice_Matthew Grinstein_13682.pdf"
+  },
+  {
+    "bill_to": "Mitch Gastineau Thane, Maharashtra,",
+    "amount_due": 6425.61,
+    "invoice_number": "26889",
+    "_source_file": "invoice_Mitch Gastineau_26889.pdf"
+  },
+  {
+    "bill_to": "Erin Smith Yunyang, Henan,",
+    "amount_due": 1040.2,
+    "invoice_number": "21665",
+    "_source_file": "invoice_Erin Smith_21665.pdf"
+  },
+  {
+    "bill_to": "Phillip Breyer Taipei, Taipei City,",
+    "amount_due": 11614.77,
+    "invoice_number": "30190",
+    "_source_file": "invoice_Phillip Breyer_30190.pdf"
+  },
+  {
+    "bill_to": "Mike Pelletier Yuci, Shanxi, China",
+    "amount_due": 963.18,
+    "invoice_number": "25452",
+    "_source_file": "invoice_Mike Pelletier_25452.pdf"
+  },
+  {
+    "bill_to": "Muhammed Ufa, Bashkortostan,",
+    "amount_due": 5403.47,
+    "invoice_number": "50544",
+    "_source_file": "invoice_Muhammed MacIntyre_50544.pdf"
+  },
+  {
+    "bill_to": "Jim Radford Menden, North",
+    "amount_due": 7605.37,
+    "invoice_number": "11765",
+    "_source_file": "invoice_Jim Radford_11765.pdf"
+  },
+  {
+    "bill_to": "Jack Garza Mexico City, Distrito",
+    "amount_due": 7254.26,
+    "invoice_number": "2365",
+    "_source_file": "invoice_Jack Garza_2365.pdf"
+  },
+  {
+    "bill_to": "Dana Kaydos Monterrey, Nuevo",
+    "amount_due": 3495.83,
+    "invoice_number": "4344",
+    "_source_file": "invoice_Dana Kaydos_4344.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins Villa Canales,",
+    "amount_due": 10672.3,
+    "invoice_number": "6817",
+    "_source_file": "invoice_Aaron Hawkins_6817.pdf"
+  },
+  {
+    "bill_to": "Tom Prescott Sancti Sp\u00edritus,",
+    "amount_due": 1344.8,
+    "invoice_number": "9480",
+    "_source_file": "invoice_Tom Prescott_9480.pdf"
+  },
+  {
+    "bill_to": "Elpida Rittenbach Budapest, Budapest,",
+    "amount_due": 2468.55,
+    "invoice_number": "48223",
+    "_source_file": "invoice_Elpida Rittenbach_48223.pdf"
+  },
+  {
+    "bill_to": "Theresa Swint Manila, National",
+    "amount_due": 4360.91,
+    "invoice_number": "21236",
+    "_source_file": "invoice_Theresa Swint_21236.pdf"
+  },
+  {
+    "bill_to": "Bruce Geld Kuala Lumpur, Kuala",
+    "amount_due": 8923.61,
+    "invoice_number": "27231",
+    "_source_file": "invoice_Bruce Geld_27231.pdf"
+  },
+  {
+    "bill_to": "John Castell Bundaberg,",
+    "amount_due": 1796.8,
+    "invoice_number": "29555",
+    "_source_file": "invoice_John Castell_29555.pdf"
+  },
+  {
+    "bill_to": "Paul Prost Castres, Languedoc-",
+    "amount_due": 1799.91,
+    "invoice_number": "12012",
+    "_source_file": "invoice_Paul Prost_12012.pdf"
+  },
+  {
+    "bill_to": "Chuck Magee Hradec Kralove,",
+    "amount_due": 7138.03,
+    "invoice_number": "48363",
+    "_source_file": "invoice_Chuck Magee_48363.pdf"
+  },
+  {
+    "bill_to": "Paul Gonzalez Jiangmen,",
+    "amount_due": 2374.78,
+    "invoice_number": "27048",
+    "_source_file": "invoice_Paul Gonzalez_27048.pdf"
+  },
+  {
+    "bill_to": "Shahid Hopkins Geraldton, Western",
+    "amount_due": 1278.93,
+    "invoice_number": "30887",
+    "_source_file": "invoice_Shahid Hopkins_30887.pdf"
+  },
+  {
+    "bill_to": "Erica Hernandez London, England,",
+    "amount_due": 3596.91,
+    "invoice_number": "15648",
+    "_source_file": "invoice_Erica Hernandez_15648.pdf"
+  },
+  {
+    "bill_to": "Joy Daniels Manila, National",
+    "amount_due": 2517.08,
+    "invoice_number": "24115",
+    "_source_file": "invoice_Joy Daniels_24115.pdf"
+  },
+  {
+    "bill_to": "Anthony O'Donnell Sydney, New South",
+    "amount_due": 4773.03,
+    "invoice_number": "25068",
+    "_source_file": "invoice_Anthony O'Donnell_25068.pdf"
+  },
+  {
+    "bill_to": "Cari Sayre Oruro, Oruro, Bolivia",
+    "amount_due": 5818.0,
+    "invoice_number": "8137",
+    "_source_file": "invoice_Cari Sayre_8137.pdf"
+  },
+  {
+    "bill_to": "Alex Grayson Aylesbury, England,",
+    "amount_due": 625.76,
+    "invoice_number": "18794",
+    "_source_file": "invoice_Alex Grayson_18794.pdf"
+  },
+  {
+    "bill_to": "Anthony Witt Bayamo, Granma,",
+    "amount_due": 9168.14,
+    "invoice_number": "6470",
+    "_source_file": "invoice_Anthony Witt_6470.pdf"
+  },
+  {
+    "bill_to": "Magdelene Morse Jizan, Jizan, Saudi",
+    "amount_due": 8650.83,
+    "invoice_number": "45797",
+    "_source_file": "invoice_Magdelene Morse_45797.pdf"
+  },
+  {
+    "bill_to": "Amy Hunt 75217, Dallas, Texas,",
+    "amount_due": 1619.18,
+    "invoice_number": "36350",
+    "_source_file": "invoice_Amy Hunt_36350.pdf"
+  },
+  {
+    "bill_to": "Max Jones Chihuahua,",
+    "amount_due": 1096.78,
+    "invoice_number": "5179",
+    "_source_file": "invoice_Max Jones_5179.pdf"
+  },
+  {
+    "bill_to": "Bradley Talbott Muzaffarpur, Bihar,",
+    "amount_due": 33028.07,
+    "invoice_number": "28557",
+    "_source_file": "invoice_Bradley Talbott_28557.pdf"
+  },
+  {
+    "bill_to": "Russell D'Ascenzo Chimaltenango,",
+    "amount_due": 4853.53,
+    "invoice_number": "7833",
+    "_source_file": "invoice_Russell D'Ascenzo_7833.pdf"
+  },
+  {
+    "bill_to": "Aleksandra 90049, Los Angeles,",
+    "amount_due": 587.09,
+    "invoice_number": "33911",
+    "_source_file": "invoice_Aleksandra Gannaway_33911.pdf"
+  },
+  {
+    "bill_to": "Clay Cheatham Kharkiv, Kharkiv,",
+    "amount_due": 1180.19,
+    "invoice_number": "48022",
+    "_source_file": "invoice_Clay Cheatham_48022.pdf"
+  },
+  {
+    "bill_to": "Sean Miller Gagnoa, Fromager,",
+    "amount_due": 5249.15,
+    "invoice_number": "50056",
+    "_source_file": "invoice_Sean Miller_50056.pdf"
+  },
+  {
+    "bill_to": "Andrew Roberts 19134, Philadelphia,",
+    "amount_due": 153.67,
+    "invoice_number": "31905",
+    "_source_file": "invoice_Andrew Roberts_31905.pdf"
+  },
+  {
+    "bill_to": "Michael Kennedy Caracas, Distrito",
+    "amount_due": 1939.1,
+    "invoice_number": "6029",
+    "_source_file": "invoice_Michael Kennedy_6029.pdf"
+  },
+  {
+    "bill_to": "Pauline Webber Orizaba, Veracruz,",
+    "amount_due": 4510.98,
+    "invoice_number": "4078",
+    "_source_file": "invoice_Pauline Webber_4078.pdf"
+  },
+  {
+    "bill_to": "Doug Bickford Offenbach, Hesse,",
+    "amount_due": 1494.58,
+    "invoice_number": "19847",
+    "_source_file": "invoice_Doug Bickford_19847.pdf"
+  },
+  {
+    "bill_to": "Alejandro Grove Shantou,",
+    "amount_due": 19782.76,
+    "invoice_number": "24518",
+    "_source_file": "invoice_Alejandro Grove_24518.pdf"
+  },
+  {
+    "bill_to": "Anthony Johnson 33710, Saint",
+    "amount_due": 518.35,
+    "invoice_number": "32065",
+    "_source_file": "invoice_Anthony Johnson_32065.pdf"
+  },
+  {
+    "bill_to": "Alex Avila 94122, San",
+    "amount_due": 109.13,
+    "invoice_number": "33527",
+    "_source_file": "invoice_Alex Avila_33527.pdf"
+  },
+  {
+    "bill_to": "Benjamin Patterson Surat, Gujarat, India",
+    "amount_due": 8218.96,
+    "invoice_number": "22999",
+    "_source_file": "invoice_Benjamin Patterson_22999.pdf"
+  },
+  {
+    "bill_to": "Harold Dahlen Remscheid, North",
+    "amount_due": 572.66,
+    "invoice_number": "17343",
+    "_source_file": "invoice_Harold Dahlen_17343.pdf"
+  },
+  {
+    "bill_to": "Brendan Murry Ningbo, Zhejiang,",
+    "amount_due": 8864.21,
+    "invoice_number": "20958",
+    "_source_file": "invoice_Brendan Murry_20958.pdf"
+  },
+  {
+    "bill_to": "Liz Thompson Hamburg, Hamburg,",
+    "amount_due": 787.41,
+    "invoice_number": "19562",
+    "_source_file": "invoice_Liz Thompson_19562.pdf"
+  },
+  {
+    "bill_to": "Allen Goldenen 10009, New York City,",
+    "amount_due": 77.37,
+    "invoice_number": "36282",
+    "_source_file": "invoice_Allen Goldenen_36282.pdf"
+  },
+  {
+    "bill_to": "Andy Yotov 90049, Los Angeles,",
+    "amount_due": 60.43,
+    "invoice_number": "37314",
+    "_source_file": "invoice_Andy Yotov_37314.pdf"
+  },
+  {
+    "bill_to": "Anthony Jacobs 1915, Beverly,",
+    "amount_due": 578.38,
+    "invoice_number": "37594",
+    "_source_file": "invoice_Anthony Jacobs_37594.pdf"
+  },
+  {
+    "bill_to": "Frank Merwin Melbourne, Victoria,",
+    "amount_due": 1128.08,
+    "invoice_number": "20666",
+    "_source_file": "invoice_Frank Merwin_20666.pdf"
+  },
+  {
+    "bill_to": "Anna H\u00e4berlin 23464, Virginia",
+    "amount_due": 366.2,
+    "invoice_number": "40216",
+    "_source_file": "invoice_Anna H\u00e4berlin_40216.pdf"
+  },
+  {
+    "bill_to": "Daniel Raglin Berlin, Berlin,",
+    "amount_due": 1128.34,
+    "invoice_number": "19346",
+    "_source_file": "invoice_Daniel Raglin_19346.pdf"
+  },
+  {
+    "bill_to": "Caroline Jumper Ho Chi Minh City, Ho",
+    "amount_due": 1405.11,
+    "invoice_number": "24158",
+    "_source_file": "invoice_Caroline Jumper_24158.pdf"
+  },
+  {
+    "bill_to": "Ann Blume Tallinn, Harjumaa,",
+    "amount_due": 694.54,
+    "invoice_number": "49366",
+    "_source_file": "invoice_Ann Blume_49366.pdf"
+  },
+  {
+    "bill_to": "Emily Grady Annaba, Annaba,",
+    "amount_due": 4608.91,
+    "invoice_number": "46335",
+    "_source_file": "invoice_Emily Grady_46335.pdf"
+  },
+  {
+    "bill_to": "Jamie Frazer Beykoz, Istanbul,",
+    "amount_due": 4938.15,
+    "invoice_number": "44795",
+    "_source_file": "invoice_Jamie Frazer_44795.pdf"
+  },
+  {
+    "bill_to": "Dave Kipp Tieling, Liaoning,",
+    "amount_due": 3492.27,
+    "invoice_number": "22444",
+    "_source_file": "invoice_Dave Kipp_22444.pdf"
+  },
+  {
+    "bill_to": "Michael Nguyen Hefei, Anhui, China",
+    "amount_due": 10197.71,
+    "invoice_number": "27369",
+    "_source_file": "invoice_Michael Nguyen_27369.pdf"
+  },
+  {
+    "bill_to": "Mike Gockenbach Arica, Arica y",
+    "amount_due": 2464.18,
+    "invoice_number": "1398",
+    "_source_file": "invoice_Mike Gockenbach_1398.pdf"
+  },
+  {
+    "bill_to": "Alan Haines Waterloo, Ontario,",
+    "amount_due": 535.01,
+    "invoice_number": "42998",
+    "_source_file": "invoice_Alan Haines_42998.pdf"
+  },
+  {
+    "bill_to": "Maris LaWare Guilin, Guangxi,",
+    "amount_due": 5066.63,
+    "invoice_number": "25420",
+    "_source_file": "invoice_Maris LaWare_25420.pdf"
+  },
+  {
+    "bill_to": "Barbara Fisher Guangzhou,",
+    "amount_due": 5307.27,
+    "invoice_number": "23962",
+    "_source_file": "invoice_Barbara Fisher_23962.pdf"
+  },
+  {
+    "bill_to": "Natalie Webber Coacalco, M\u00e9xico,",
+    "amount_due": 3618.43,
+    "invoice_number": "1235",
+    "_source_file": "invoice_Natalie Webber_1235.pdf"
+  },
+  {
+    "bill_to": "Phillina Ober Jining, Shandong,",
+    "amount_due": 12964.4,
+    "invoice_number": "26337",
+    "_source_file": "invoice_Phillina Ober_26337.pdf"
+  },
+  {
+    "bill_to": "Michelle Tran Gaziantep,",
+    "amount_due": 3347.61,
+    "invoice_number": "49461",
+    "_source_file": "invoice_Michelle Tran_49461.pdf"
+  },
+  {
+    "bill_to": "Alex Russell 19143, Philadelphia,",
+    "amount_due": 935.63,
+    "invoice_number": "38655",
+    "_source_file": "invoice_Alex Russell_38655.pdf"
+  },
+  {
+    "bill_to": "Katrina Edelman Ilopango, San",
+    "amount_due": 8014.33,
+    "invoice_number": "6501",
+    "_source_file": "invoice_Katrina Edelman_6501.pdf"
+  },
+  {
+    "bill_to": "Liz Preis Bogot\u00e1, Bogota,",
+    "amount_due": 3230.87,
+    "invoice_number": "2291",
+    "_source_file": "invoice_Liz Preis_2291.pdf"
+  },
+  {
+    "bill_to": "Rick Reed Shanghai, Shanghai,",
+    "amount_due": 1515.39,
+    "invoice_number": "22483",
+    "_source_file": "invoice_Rick Reed_22483.pdf"
+  },
+  {
+    "bill_to": "Damala Kotsonis Santo Domingo,",
+    "amount_due": 10555.55,
+    "invoice_number": "2034",
+    "_source_file": "invoice_Damala Kotsonis_2034.pdf"
+  },
+  {
+    "bill_to": "Steve Nguyen Geelong, Victoria,",
+    "amount_due": 7904.28,
+    "invoice_number": "27922",
+    "_source_file": "invoice_Steve Nguyen_27922.pdf"
+  },
+  {
+    "bill_to": "Denny Joy Ulm, Baden-",
+    "amount_due": 3174.4,
+    "invoice_number": "18696",
+    "_source_file": "invoice_Denny Joy_18696.pdf"
+  },
+  {
+    "bill_to": "Mike Caudle Warrington, England,",
+    "amount_due": 11357.96,
+    "invoice_number": "16113",
+    "_source_file": "invoice_Mike Caudle_16113.pdf"
+  },
+  {
+    "bill_to": "Paul Gonzalez Yaroslavl', Yaroslavl',",
+    "amount_due": 1311.75,
+    "invoice_number": "46228",
+    "_source_file": "invoice_Paul Gonzalez_46228.pdf"
+  },
+  {
+    "bill_to": "Justin Hirsh Buenos Aires,",
+    "amount_due": 12809.32,
+    "invoice_number": "4817",
+    "_source_file": "invoice_Justin Hirsh_4817.pdf"
+  },
+  {
+    "bill_to": "Andy Yotov 90049, Los Angeles,",
+    "amount_due": 186.69,
+    "invoice_number": "37312",
+    "_source_file": "invoice_Andy Yotov_37312.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 80219, Denver,",
+    "amount_due": 152.25,
+    "invoice_number": "38320",
+    "_source_file": "invoice_Arthur Prichep_38320.pdf"
+  },
+  {
+    "bill_to": "Paul Stevenson Seoul, Seoul, South",
+    "amount_due": 1452.24,
+    "invoice_number": "25322",
+    "_source_file": "invoice_Paul Stevenson_25322.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 80219, Denver,",
+    "amount_due": 1624.53,
+    "invoice_number": "38321",
+    "_source_file": "invoice_Arthur Prichep_38321.pdf"
+  },
+  {
+    "bill_to": "Natalie DeCherney London, England,",
+    "amount_due": 6349.58,
+    "invoice_number": "14653",
+    "_source_file": "invoice_Natalie DeCherney_14653.pdf"
+  },
+  {
+    "bill_to": "Alan Shonely 33614, Tampa,",
+    "amount_due": 114.24,
+    "invoice_number": "31900",
+    "_source_file": "invoice_Alan Shonely_31900.pdf"
+  },
+  {
+    "bill_to": "Sara Luxemburg Bouake, Vallee Du",
+    "amount_due": 6057.53,
+    "invoice_number": "51080",
+    "_source_file": "invoice_Sara Luxemburg_51080.pdf"
+  },
+  {
+    "bill_to": "Doug Jacobs Madrid, Madrid,",
+    "amount_due": 5328.95,
+    "invoice_number": "14228",
+    "_source_file": "invoice_Doug Jacobs_14228.pdf"
+  },
+  {
+    "bill_to": "Barbara Fisher 10009, New York City,",
+    "amount_due": 55.63,
+    "invoice_number": "39349",
+    "_source_file": "invoice_Barbara Fisher_39349.pdf"
+  },
+  {
+    "bill_to": "Alex Russell 19143, Philadelphia,",
+    "amount_due": 971.5,
+    "invoice_number": "38656",
+    "_source_file": "invoice_Alex Russell_38656.pdf"
+  },
+  {
+    "bill_to": "Russell Applegate Hautmont, Nord-Pas-",
+    "amount_due": 1818.76,
+    "invoice_number": "12698",
+    "_source_file": "invoice_Russell Applegate_12698.pdf"
+  },
+  {
+    "bill_to": "Adam Hart Nottingham, England,",
+    "amount_due": 6208.84,
+    "invoice_number": "16384",
+    "_source_file": "invoice_Adam Hart_16384.pdf"
+  },
+  {
+    "bill_to": "Denny Ordway Porto-Novo, Ou\u00e9m\u00e9,",
+    "amount_due": 13993.97,
+    "invoice_number": "50607",
+    "_source_file": "invoice_Denny Ordway_50607.pdf"
+  },
+  {
+    "bill_to": "Chad Cunningham Rouen, Normandy,",
+    "amount_due": 3504.34,
+    "invoice_number": "11753",
+    "_source_file": "invoice_Chad Cunningham_11753.pdf"
+  },
+  {
+    "bill_to": "Anthony Johnson 94110, San",
+    "amount_due": 486.11,
+    "invoice_number": "35338",
+    "_source_file": "invoice_Anthony Johnson_35338.pdf"
+  },
+  {
+    "bill_to": "Nona Balk Hamburg, Hamburg,",
+    "amount_due": 6186.05,
+    "invoice_number": "17907",
+    "_source_file": "invoice_Nona Balk_17907.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 80219, Denver,",
+    "amount_due": 11.47,
+    "invoice_number": "38318",
+    "_source_file": "invoice_Arthur Prichep_38318.pdf"
+  },
+  {
+    "bill_to": "Aaron Bergman 76017, Arlington,",
+    "amount_due": 22.17,
+    "invoice_number": "39519",
+    "_source_file": "invoice_Aaron Bergman_39519.pdf"
+  },
+  {
+    "bill_to": "Erin Smith Yunyang, Henan,",
+    "amount_due": 7520.57,
+    "invoice_number": "21664",
+    "_source_file": "invoice_Erin Smith_21664.pdf"
+  },
+  {
+    "bill_to": "Victoria Brennan Paris, Ile-de-France,",
+    "amount_due": 6922.52,
+    "invoice_number": "17080",
+    "_source_file": "invoice_Victoria Brennan_17080.pdf"
+  },
+  {
+    "bill_to": "Michael Grace Genk, Limburg,",
+    "amount_due": 12726.05,
+    "invoice_number": "15743",
+    "_source_file": "invoice_Michael Grace_15743.pdf"
+  },
+  {
+    "bill_to": "Brad Eason Chengdu, Sichuan,",
+    "amount_due": 1747.5,
+    "invoice_number": "21858",
+    "_source_file": "invoice_Brad Eason_21858.pdf"
+  },
+  {
+    "bill_to": "Adam Hart Bunbury, Western",
+    "amount_due": 6637.37,
+    "invoice_number": "30118",
+    "_source_file": "invoice_Adam Hart_30118.pdf"
+  },
+  {
+    "bill_to": "Bruce Stewart Tecom\u00e1n, Colima,",
+    "amount_due": 1116.56,
+    "invoice_number": "9354",
+    "_source_file": "invoice_Bruce Stewart_9354.pdf"
+  },
+  {
+    "bill_to": "Larry Hughes Santo Domingo,",
+    "amount_due": 10233.03,
+    "invoice_number": "2641",
+    "_source_file": "invoice_Larry Hughes_2641.pdf"
+  },
+  {
+    "bill_to": "Bill Stewart Matagalpa,",
+    "amount_due": 5039.19,
+    "invoice_number": "3526",
+    "_source_file": "invoice_Bill Stewart_3526.pdf"
+  },
+  {
+    "bill_to": "John Murray Givors, Auvergne-",
+    "amount_due": 1342.79,
+    "invoice_number": "18705",
+    "_source_file": "invoice_John Murray_18705.pdf"
+  },
+  {
+    "bill_to": "Roy Phan Santo Domingo,",
+    "amount_due": 593.0,
+    "invoice_number": "6342",
+    "_source_file": "invoice_Roy Phan_6342.pdf"
+  },
+  {
+    "bill_to": "Odella Nelson Muret, Languedoc-",
+    "amount_due": 45492.86,
+    "invoice_number": "14070",
+    "_source_file": "invoice_Odella Nelson_14070.pdf"
+  },
+  {
+    "bill_to": "Darrin Martin Cagliari, Sardinia,",
+    "amount_due": 645.27,
+    "invoice_number": "18306",
+    "_source_file": "invoice_Darrin Martin_18306.pdf"
+  },
+  {
+    "bill_to": "Arthur Gainer 85705, Tucson,",
+    "amount_due": 13.39,
+    "invoice_number": "31669",
+    "_source_file": "invoice_Arthur Gainer_31669.pdf"
+  },
+  {
+    "bill_to": "Darren Koutras Mejicanos, San",
+    "amount_due": 9758.79,
+    "invoice_number": "6459",
+    "_source_file": "invoice_Darren Koutras_6459.pdf"
+  },
+  {
+    "bill_to": "Dorris liebe Bangkok, Bangkok,",
+    "amount_due": 9990.42,
+    "invoice_number": "29263",
+    "_source_file": "invoice_Dorris liebe_29263.pdf"
+  },
+  {
+    "bill_to": "Rick Reed Santo Domingo,",
+    "amount_due": 7490.62,
+    "invoice_number": "220",
+    "_source_file": "invoice_Rick Reed_220.pdf"
+  },
+  {
+    "bill_to": "Mark Van Huff Singapore,",
+    "amount_due": 2388.58,
+    "invoice_number": "23849",
+    "_source_file": "invoice_Mark Van Huff_23849.pdf"
+  },
+  {
+    "bill_to": "Hallie Redmond Jeddah, Makkah,",
+    "amount_due": 9412.51,
+    "invoice_number": "48319",
+    "_source_file": "invoice_Hallie Redmond_48319.pdf"
+  },
+  {
+    "bill_to": "Erica Hackney Pune, Maharashtra,",
+    "amount_due": 1323.03,
+    "invoice_number": "27070",
+    "_source_file": "invoice_Erica Hackney_27070.pdf"
+  },
+  {
+    "bill_to": "Tom Stivers Brindisi, Apulia, Italy",
+    "amount_due": 1303.38,
+    "invoice_number": "16794",
+    "_source_file": "invoice_Tom Stivers_16794.pdf"
+  },
+  {
+    "bill_to": "Carol Adams Fuji, Shizuoka, Japan",
+    "amount_due": 77398.84,
+    "invoice_number": "27720",
+    "_source_file": "invoice_Carol Adams_27720.pdf"
+  },
+  {
+    "bill_to": "Theresa Coyne Melbourne, Victoria,",
+    "amount_due": 11645.39,
+    "invoice_number": "22197",
+    "_source_file": "invoice_Theresa Coyne_22197.pdf"
+  },
+  {
+    "bill_to": "Marc Crier Lille, Nord-Pas-de-",
+    "amount_due": 2462.58,
+    "invoice_number": "17047",
+    "_source_file": "invoice_Marc Crier_17047.pdf"
+  },
+  {
+    "bill_to": "Nicole Hansen Wellington,",
+    "amount_due": 1778.72,
+    "invoice_number": "30938",
+    "_source_file": "invoice_Nicole Hansen_30938.pdf"
+  },
+  {
+    "bill_to": "Lisa Ryan Hamburg, Hamburg,",
+    "amount_due": 16383.17,
+    "invoice_number": "10408",
+    "_source_file": "invoice_Lisa Ryan_10408.pdf"
+  },
+  {
+    "bill_to": "Frank Olsen Noisy-le-Grand, Ile-",
+    "amount_due": 4231.39,
+    "invoice_number": "14079",
+    "_source_file": "invoice_Frank Olsen_14079.pdf"
+  },
+  {
+    "bill_to": "Nathan Gelder Chennai, Tamil Nadu,",
+    "amount_due": 2301.24,
+    "invoice_number": "23980",
+    "_source_file": "invoice_Nathan Gelder_23980.pdf"
+  },
+  {
+    "bill_to": "Greg Tran Barcelona, Catalonia,",
+    "amount_due": 1576.32,
+    "invoice_number": "10403",
+    "_source_file": "invoice_Greg Tran_10403.pdf"
+  },
+  {
+    "bill_to": "Mick Hernandez Turin, Piedmont, Italy",
+    "amount_due": 3849.19,
+    "invoice_number": "12932",
+    "_source_file": "invoice_Mick Hernandez_12932.pdf"
+  },
+  {
+    "bill_to": "Evan Henry Reims, Alsace-",
+    "amount_due": 1251.69,
+    "invoice_number": "16552",
+    "_source_file": "invoice_Evan Henry_16552.pdf"
+  },
+  {
+    "bill_to": "Damala Kotsonis Saida, Saida, Algeria",
+    "amount_due": 9638.47,
+    "invoice_number": "50470",
+    "_source_file": "invoice_Damala Kotsonis_50470.pdf"
+  },
+  {
+    "bill_to": "Ellis Ballard Matagalpa,",
+    "amount_due": 1867.78,
+    "invoice_number": "5436",
+    "_source_file": "invoice_Ellis Ballard_5436.pdf"
+  },
+  {
+    "bill_to": "Frank Merwin Qingdao, Shandong,",
+    "amount_due": 9853.36,
+    "invoice_number": "24600",
+    "_source_file": "invoice_Frank Merwin_24600.pdf"
+  },
+  {
+    "bill_to": "Greg Tran Vadodara, Gujarat,",
+    "amount_due": 2245.57,
+    "invoice_number": "22023",
+    "_source_file": "invoice_Greg Tran_22023.pdf"
+  },
+  {
+    "bill_to": "Liz Preis Petapa, Guatemala,",
+    "amount_due": 8882.46,
+    "invoice_number": "6880",
+    "_source_file": "invoice_Liz Preis_6880.pdf"
+  },
+  {
+    "bill_to": "Odella Nelson Paris, Ile-de-France,",
+    "amount_due": 3736.67,
+    "invoice_number": "11581",
+    "_source_file": "invoice_Odella Nelson_11581.pdf"
+  },
+  {
+    "bill_to": "Tim Taslimi Lublin, Lublin,",
+    "amount_due": 7196.23,
+    "invoice_number": "43958",
+    "_source_file": "invoice_Tim Taslimi_43958.pdf"
+  },
+  {
+    "bill_to": "Rick Wilson Allauch, Provence-",
+    "amount_due": 8710.58,
+    "invoice_number": "18428",
+    "_source_file": "invoice_Rick Wilson_18428.pdf"
+  },
+  {
+    "bill_to": "Art Foster 45014, Fairfield,",
+    "amount_due": 140.49,
+    "invoice_number": "34581",
+    "_source_file": "invoice_Art Foster_34581.pdf"
+  },
+  {
+    "bill_to": "Kristina Nunn Licheng, Jiangsu,",
+    "amount_due": 2211.91,
+    "invoice_number": "22335",
+    "_source_file": "invoice_Kristina Nunn_22335.pdf"
+  },
+  {
+    "bill_to": "Anthony Rawles Messina, Sicily, Italy",
+    "amount_due": 4198.62,
+    "invoice_number": "11116",
+    "_source_file": "invoice_Anthony Rawles_11116.pdf"
+  },
+  {
+    "bill_to": "Dario Medina Bhavnagar, Gujarat,",
+    "amount_due": 5916.24,
+    "invoice_number": "29912",
+    "_source_file": "invoice_Dario Medina_29912.pdf"
+  },
+  {
+    "bill_to": "Toby Ritter Dar es Salaam, Dar",
+    "amount_due": 1491.18,
+    "invoice_number": "48962",
+    "_source_file": "invoice_Toby Ritter_48962.pdf"
+  },
+  {
+    "bill_to": "Anthony Rawles 90004, Los Angeles,",
+    "amount_due": 163.53,
+    "invoice_number": "34444",
+    "_source_file": "invoice_Anthony Rawles_34444.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins 94109, San",
+    "amount_due": 160.94,
+    "invoice_number": "37425",
+    "_source_file": "invoice_Aaron Hawkins_37425.pdf"
+  },
+  {
+    "bill_to": "Greg Hansen Cangzhou, Hebei,",
+    "amount_due": 10728.77,
+    "invoice_number": "23791",
+    "_source_file": "invoice_Greg Hansen_23791.pdf"
+  },
+  {
+    "bill_to": "Brendan Dodson Cambridge, England,",
+    "amount_due": 11783.56,
+    "invoice_number": "20145",
+    "_source_file": "invoice_Brendan Dodson_20145.pdf"
+  },
+  {
+    "bill_to": "Ken Heidel Dresden, Saxony,",
+    "amount_due": 2444.82,
+    "invoice_number": "10716",
+    "_source_file": "invoice_Ken Heidel_10716.pdf"
+  },
+  {
+    "bill_to": "Cathy Hwang Jining, Shandong,",
+    "amount_due": 5938.42,
+    "invoice_number": "27988",
+    "_source_file": "invoice_Cathy Hwang_27988.pdf"
+  },
+  {
+    "bill_to": "Jill Fjeld Aprilia, Lazio, Italy",
+    "amount_due": 1279.38,
+    "invoice_number": "11601",
+    "_source_file": "invoice_Jill Fjeld_11601.pdf"
+  },
+  {
+    "bill_to": "Adam Bellavance Denpasar, Bali,",
+    "amount_due": 6263.17,
+    "invoice_number": "21617",
+    "_source_file": "invoice_Adam Bellavance_21617.pdf"
+  },
+  {
+    "bill_to": "Allen Armold 91730, Rancho",
+    "amount_due": 84.32,
+    "invoice_number": "34304",
+    "_source_file": "invoice_Allen Armold_34304.pdf"
+  },
+  {
+    "bill_to": "Sonia Cooley Palma Soriano,",
+    "amount_due": 6127.63,
+    "invoice_number": "3832",
+    "_source_file": "invoice_Sonia Cooley_3832.pdf"
+  },
+  {
+    "bill_to": "Corey Catlett Iserlohn, North",
+    "amount_due": 1253.37,
+    "invoice_number": "17535",
+    "_source_file": "invoice_Corey Catlett_17535.pdf"
+  },
+  {
+    "bill_to": "Pamela Coakley San Pedro de",
+    "amount_due": 1006.43,
+    "invoice_number": "4173",
+    "_source_file": "invoice_Pamela Coakley_4173.pdf"
+  },
+  {
+    "bill_to": "Alan Barnes 62521, Decatur,",
+    "amount_due": 56.61,
+    "invoice_number": "36600",
+    "_source_file": "invoice_Alan Barnes_36600.pdf"
+  },
+  {
+    "bill_to": "Anthony Johnson 94110, San",
+    "amount_due": 2474.13,
+    "invoice_number": "35339",
+    "_source_file": "invoice_Anthony Johnson_35339.pdf"
+  },
+  {
+    "bill_to": "Ann Steele Lagos, Lagos,",
+    "amount_due": 946.86,
+    "invoice_number": "51179",
+    "_source_file": "invoice_Ann Steele_51179.pdf"
+  },
+  {
+    "bill_to": "Lena Radford San Salvador, San",
+    "amount_due": 9857.26,
+    "invoice_number": "6752",
+    "_source_file": "invoice_Lena Radford_6752.pdf"
+  },
+  {
+    "bill_to": "Natalie Fritzler Halmstad, Halland,",
+    "amount_due": 2408.7,
+    "invoice_number": "13689",
+    "_source_file": "invoice_Natalie Fritzler_13689.pdf"
+  },
+  {
+    "bill_to": "Angele Hood 98105, Seattle,",
+    "amount_due": 259.18,
+    "invoice_number": "35601",
+    "_source_file": "invoice_Angele Hood_35601.pdf"
+  },
+  {
+    "bill_to": "Delfina Latchford Makhachkala,",
+    "amount_due": 3466.69,
+    "invoice_number": "43035",
+    "_source_file": "invoice_Delfina Latchford_43035.pdf"
+  },
+  {
+    "bill_to": "Sean Wendt Depok, Jawa Barat,",
+    "amount_due": 7426.59,
+    "invoice_number": "24939",
+    "_source_file": "invoice_Sean Wendt_24939.pdf"
+  },
+  {
+    "bill_to": "David Smith Tongchuan, Shaanxi,",
+    "amount_due": 1620.2,
+    "invoice_number": "24591",
+    "_source_file": "invoice_David Smith_24591.pdf"
+  },
+  {
+    "bill_to": "Michelle Arnett Medan, Sumatera",
+    "amount_due": 2459.4,
+    "invoice_number": "22563",
+    "_source_file": "invoice_Michelle Arnett_22563.pdf"
+  },
+  {
+    "bill_to": "Karen Carlisle Canberra, Australian",
+    "amount_due": 2438.55,
+    "invoice_number": "27059",
+    "_source_file": "invoice_Karen Carlisle_27059.pdf"
+  },
+  {
+    "bill_to": "Jim Kriz Vienna, Vienna,",
+    "amount_due": 14009.44,
+    "invoice_number": "20232",
+    "_source_file": "invoice_Jim Kriz_20232.pdf"
+  },
+  {
+    "bill_to": "Shaun Weien Manukau City,",
+    "amount_due": 1955.03,
+    "invoice_number": "31134",
+    "_source_file": "invoice_Shaun Weien_31134.pdf"
+  },
+  {
+    "bill_to": "Brad Norvell Kuala Lumpur, Kuala",
+    "amount_due": 3371.68,
+    "invoice_number": "27645",
+    "_source_file": "invoice_Brad Norvell_27645.pdf"
+  },
+  {
+    "bill_to": "Troy Staebel Sydney, New South",
+    "amount_due": 4229.8,
+    "invoice_number": "25750",
+    "_source_file": "invoice_Troy Staebel_25750.pdf"
+  },
+  {
+    "bill_to": "Neola Schneider Puebla, Puebla,",
+    "amount_due": 15707.84,
+    "invoice_number": "1815",
+    "_source_file": "invoice_Neola Schneider_1815.pdf"
+  },
+  {
+    "bill_to": "Tom Zandusky Santo Domingo,",
+    "amount_due": 5609.49,
+    "invoice_number": "2967",
+    "_source_file": "invoice_Tom Zandusky_2967.pdf"
+  },
+  {
+    "bill_to": "Bryan Mills Guelma, Guelma,",
+    "amount_due": 1828.06,
+    "invoice_number": "49041",
+    "_source_file": "invoice_Bryan Mills_49041.pdf"
+  },
+  {
+    "bill_to": "Noah Childs Dhaka, Dhaka,",
+    "amount_due": 37419.08,
+    "invoice_number": "25678",
+    "_source_file": "invoice_Noah Childs_25678.pdf"
+  },
+  {
+    "bill_to": "Peter McVee Tehran, Tehran, Iran",
+    "amount_due": 928.52,
+    "invoice_number": "42617",
+    "_source_file": "invoice_Peter McVee_42617.pdf"
+  },
+  {
+    "bill_to": "Victoria Wilson Hamilton, Waikato,",
+    "amount_due": 4416.46,
+    "invoice_number": "30489",
+    "_source_file": "invoice_Victoria Wilson_30489.pdf"
+  },
+  {
+    "bill_to": "Pamela Stobb Vienna, Vienna,",
+    "amount_due": 1146.52,
+    "invoice_number": "19569",
+    "_source_file": "invoice_Pamela Stobb_19569.pdf"
+  },
+  {
+    "bill_to": "John Castell Bonn, North Rhine-",
+    "amount_due": 4375.62,
+    "invoice_number": "19393",
+    "_source_file": "invoice_John Castell_19393.pdf"
+  },
+  {
+    "bill_to": "Jim Radford Ballarat, Victoria,",
+    "amount_due": 5565.83,
+    "invoice_number": "29146",
+    "_source_file": "invoice_Jim Radford_29146.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins 12180, Troy, New",
+    "amount_due": 2037.92,
+    "invoice_number": "38460",
+    "_source_file": "invoice_Aaron Hawkins_38460.pdf"
+  },
+  {
+    "bill_to": "Michael Stewart Baruta, Miranda,",
+    "amount_due": 3922.53,
+    "invoice_number": "8367",
+    "_source_file": "invoice_Michael Stewart_8367.pdf"
+  },
+  {
+    "bill_to": "Bart Watters Christchurch,",
+    "amount_due": 2614.4,
+    "invoice_number": "30764",
+    "_source_file": "invoice_Bart Watters_30764.pdf"
+  },
+  {
+    "bill_to": "Katherine Nockton Semarang, Jawa",
+    "amount_due": 2534.14,
+    "invoice_number": "24476",
+    "_source_file": "invoice_Katherine Nockton_24476.pdf"
+  },
+  {
+    "bill_to": "Pamela Stobb Madrid, Madrid,",
+    "amount_due": 1666.58,
+    "invoice_number": "14176",
+    "_source_file": "invoice_Pamela Stobb_14176.pdf"
+  },
+  {
+    "bill_to": "Andy Gerbode 33710, Saint",
+    "amount_due": 306.04,
+    "invoice_number": "31611",
+    "_source_file": "invoice_Andy Gerbode_31611.pdf"
+  },
+  {
+    "bill_to": "Anthony Johnson 94110, San",
+    "amount_due": 36.42,
+    "invoice_number": "35337",
+    "_source_file": "invoice_Anthony Johnson_35337.pdf"
+  },
+  {
+    "bill_to": "Dianna Wilson Kharkiv, Kharkiv,",
+    "amount_due": 8025.28,
+    "invoice_number": "50411",
+    "_source_file": "invoice_Dianna Wilson_50411.pdf"
+  },
+  {
+    "bill_to": "Matt Connell Perth, Western",
+    "amount_due": 3110.79,
+    "invoice_number": "28870",
+    "_source_file": "invoice_Matt Connell_28870.pdf"
+  },
+  {
+    "bill_to": "Bryan Spruell Luanda, Luanda,",
+    "amount_due": 4068.61,
+    "invoice_number": "46338",
+    "_source_file": "invoice_Bryan Spruell_46338.pdf"
+  },
+  {
+    "bill_to": "Stefania Perrino Chittagong,",
+    "amount_due": 11512.74,
+    "invoice_number": "26367",
+    "_source_file": "invoice_Stefania Perrino_26367.pdf"
+  },
+  {
+    "bill_to": "Grant Thornton Surabaya, Jawa",
+    "amount_due": 3168.61,
+    "invoice_number": "27755",
+    "_source_file": "invoice_Grant Thornton_27755.pdf"
+  },
+  {
+    "bill_to": "Allen Goldenen 22204, Arlington,",
+    "amount_due": 182.15,
+    "invoice_number": "39139",
+    "_source_file": "invoice_Allen Goldenen_39139.pdf"
+  },
+  {
+    "bill_to": "Tonja Turnell Pforzheim, Baden-",
+    "amount_due": 1650.25,
+    "invoice_number": "18457",
+    "_source_file": "invoice_Tonja Turnell_18457.pdf"
+  },
+  {
+    "bill_to": "Sylvia Foulston Newcastle, New",
+    "amount_due": 3576.76,
+    "invoice_number": "26496",
+    "_source_file": "invoice_Sylvia Foulston_26496.pdf"
+  },
+  {
+    "bill_to": "Steven Roelle Derby, England,",
+    "amount_due": 4928.68,
+    "invoice_number": "14184",
+    "_source_file": "invoice_Steven Roelle_14184.pdf"
+  },
+  {
+    "bill_to": "Muhammed Lee Bundaberg,",
+    "amount_due": 6570.99,
+    "invoice_number": "22493",
+    "_source_file": "invoice_Muhammed Lee_22493.pdf"
+  },
+  {
+    "bill_to": "Trudy Brown Bayonne, Aquitaine-",
+    "amount_due": 2637.43,
+    "invoice_number": "15210",
+    "_source_file": "invoice_Trudy Brown_15210.pdf"
+  },
+  {
+    "bill_to": "Saphhira Shifley Guangzhou,",
+    "amount_due": 1338.36,
+    "invoice_number": "25995",
+    "_source_file": "invoice_Saphhira Shifley_25995.pdf"
+  },
+  {
+    "bill_to": "Thomas Thornton Poissy, Ile-de-France,",
+    "amount_due": 1476.32,
+    "invoice_number": "18758",
+    "_source_file": "invoice_Thomas Thornton_18758.pdf"
+  },
+  {
+    "bill_to": "Ionia McGrath Loubomo, Niari,",
+    "amount_due": 6887.27,
+    "invoice_number": "41965",
+    "_source_file": "invoice_Ionia McGrath_41965.pdf"
+  },
+  {
+    "bill_to": "Roger Demir Bry-sur-Marne, Ile-de-",
+    "amount_due": 5612.3,
+    "invoice_number": "17346",
+    "_source_file": "invoice_Roger Demir_17346.pdf"
+  },
+  {
+    "bill_to": "Becky Pak Holgu\u00edn, Holgu\u00edn,",
+    "amount_due": 2314.77,
+    "invoice_number": "3801",
+    "_source_file": "invoice_Becky Pak_3801.pdf"
+  },
+  {
+    "bill_to": "Shirley Schmidt Groningen,",
+    "amount_due": 4012.61,
+    "invoice_number": "14495",
+    "_source_file": "invoice_Shirley Schmidt_14495.pdf"
+  },
+  {
+    "bill_to": "Rick Reed Shanghai, Shanghai,",
+    "amount_due": 1425.19,
+    "invoice_number": "22482",
+    "_source_file": "invoice_Rick Reed_22482.pdf"
+  },
+  {
+    "bill_to": "Justin Hirsh Chinautla,",
+    "amount_due": 3615.21,
+    "invoice_number": "9575",
+    "_source_file": "invoice_Justin Hirsh_9575.pdf"
+  },
+  {
+    "bill_to": "Kean Nguyen Sydney, New South",
+    "amount_due": 373.81,
+    "invoice_number": "20303",
+    "_source_file": "invoice_Kean Nguyen_20303.pdf"
+  },
+  {
+    "bill_to": "Becky Martin Jakarta, Jakarta,",
+    "amount_due": 2193.2,
+    "invoice_number": "30241",
+    "_source_file": "invoice_Becky Martin_30241.pdf"
+  },
+  {
+    "bill_to": "Janet Molinari Rawalpindi, Punjab,",
+    "amount_due": 1938.61,
+    "invoice_number": "29407",
+    "_source_file": "invoice_Janet Molinari_29407.pdf"
+  },
+  {
+    "bill_to": "Maureen Gnade Mecca, Makkah,",
+    "amount_due": 10256.14,
+    "invoice_number": "47346",
+    "_source_file": "invoice_Maureen Gnade_47346.pdf"
+  },
+  {
+    "bill_to": "Todd Sumrall Augsburg, Bavaria,",
+    "amount_due": 3558.03,
+    "invoice_number": "11844",
+    "_source_file": "invoice_Todd Sumrall_11844.pdf"
+  },
+  {
+    "bill_to": "Laura Armstrong S\u00e3o Gon\u00e7alo, Rio de",
+    "amount_due": 2371.0,
+    "invoice_number": "9187",
+    "_source_file": "invoice_Laura Armstrong_9187.pdf"
+  },
+  {
+    "bill_to": "Michelle Ellison Yantai, Shandong,",
+    "amount_due": 1938.06,
+    "invoice_number": "28863",
+    "_source_file": "invoice_Michelle Ellison_28863.pdf"
+  },
+  {
+    "bill_to": "George Zrebassa Blagoveshchensk,",
+    "amount_due": 26707.28,
+    "invoice_number": "50372",
+    "_source_file": "invoice_George Zrebassa_50372.pdf"
+  },
+  {
+    "bill_to": "Adrian Barton 46203, Indianapolis,",
+    "amount_due": 5.08,
+    "invoice_number": "35579",
+    "_source_file": "invoice_Adrian Barton_35579.pdf"
+  },
+  {
+    "bill_to": "Barry Blumstein 90036, Los Angeles,",
+    "amount_due": 584.83,
+    "invoice_number": "40184",
+    "_source_file": "invoice_Barry Blumstein_40184.pdf"
+  },
+  {
+    "bill_to": "Carol Darley Dakar, Dakar,",
+    "amount_due": 929.0,
+    "invoice_number": "42483",
+    "_source_file": "invoice_Carol Darley_42483.pdf"
+  },
+  {
+    "bill_to": "Tracy Blumstein Geelong, Victoria,",
+    "amount_due": 3365.06,
+    "invoice_number": "28215",
+    "_source_file": "invoice_Tracy Blumstein_28215.pdf"
+  },
+  {
+    "bill_to": "Arthur Gainer 85705, Tucson,",
+    "amount_due": 8.99,
+    "invoice_number": "31671",
+    "_source_file": "invoice_Arthur Gainer_31671.pdf"
+  },
+  {
+    "bill_to": "Debra Catini Lille, Nord-Pas-de-",
+    "amount_due": 25904.1,
+    "invoice_number": "18660",
+    "_source_file": "invoice_Debra Catini_18660.pdf"
+  },
+  {
+    "bill_to": "Alyssa Tate 90004, Los Angeles,",
+    "amount_due": 47.3,
+    "invoice_number": "32473",
+    "_source_file": "invoice_Alyssa Tate_32473.pdf"
+  },
+  {
+    "bill_to": "Sandra Glassco Gorakhpur, Haryana,",
+    "amount_due": 11641.02,
+    "invoice_number": "27994",
+    "_source_file": "invoice_Sandra Glassco_27994.pdf"
+  },
+  {
+    "bill_to": "Sue Ann Reed Newcastle upon",
+    "amount_due": 16103.52,
+    "invoice_number": "10365",
+    "_source_file": "invoice_Sue Ann Reed_10365.pdf"
+  },
+  {
+    "bill_to": "John Huston Hamburg, Hamburg,",
+    "amount_due": 16786.29,
+    "invoice_number": "15812",
+    "_source_file": "invoice_John Huston_15812.pdf"
+  },
+  {
+    "bill_to": "Sam Zeldin Nanchong, Sichuan,",
+    "amount_due": 29377.07,
+    "invoice_number": "24443",
+    "_source_file": "invoice_Sam Zeldin_24443.pdf"
+  },
+  {
+    "bill_to": "Magdelene Morse Jizan, Jizan, Saudi",
+    "amount_due": 5108.58,
+    "invoice_number": "45798",
+    "_source_file": "invoice_Magdelene Morse_45798.pdf"
+  },
+  {
+    "bill_to": "Bill Eplett Kingswood, England,",
+    "amount_due": 9671.51,
+    "invoice_number": "14021",
+    "_source_file": "invoice_Bill Eplett_14021.pdf"
+  },
+  {
+    "bill_to": "Sandra Glassco San Salvador, San",
+    "amount_due": 6743.49,
+    "invoice_number": "1649",
+    "_source_file": "invoice_Sandra Glassco_1649.pdf"
+  },
+  {
+    "bill_to": "Richard Eichhorn Mackay, Queensland,",
+    "amount_due": 1381.94,
+    "invoice_number": "22988",
+    "_source_file": "invoice_Richard Eichhorn_22988.pdf"
+  },
+  {
+    "bill_to": "Evan Henry Schwerin,",
+    "amount_due": 10736.19,
+    "invoice_number": "11508",
+    "_source_file": "invoice_Evan Henry_11508.pdf"
+  },
+  {
+    "bill_to": "Andrew Allen Jakarta, Jakarta,",
+    "amount_due": 4141.24,
+    "invoice_number": "27673",
+    "_source_file": "invoice_Andrew Allen_27673.pdf"
+  },
+  {
+    "bill_to": "Michael Dominguez Panama City,",
+    "amount_due": 2294.64,
+    "invoice_number": "8861",
+    "_source_file": "invoice_Michael Dominguez_8861.pdf"
+  },
+  {
+    "bill_to": "Randy Ferguson Jiangyan, Jiangsu,",
+    "amount_due": 10984.31,
+    "invoice_number": "24455",
+    "_source_file": "invoice_Randy Ferguson_24455.pdf"
+  },
+  {
+    "bill_to": "Muhammed Ufa, Bashkortostan,",
+    "amount_due": 677.42,
+    "invoice_number": "50545",
+    "_source_file": "invoice_Muhammed MacIntyre_50545.pdf"
+  },
+  {
+    "bill_to": "Mitch Webber Salavat,",
+    "amount_due": 605.11,
+    "invoice_number": "49573",
+    "_source_file": "invoice_Mitch Webber_49573.pdf"
+  },
+  {
+    "bill_to": "Tracy Blumstein Pekanbaru, Riau,",
+    "amount_due": 1551.57,
+    "invoice_number": "20584",
+    "_source_file": "invoice_Tracy Blumstein_20584.pdf"
+  },
+  {
+    "bill_to": "Alan Hwang Paris, Ile-de-France,",
+    "amount_due": 1048.42,
+    "invoice_number": "14269",
+    "_source_file": "invoice_Alan Hwang_14269.pdf"
+  },
+  {
+    "bill_to": "Craig Carreira Lismore, New South",
+    "amount_due": 8002.36,
+    "invoice_number": "28192",
+    "_source_file": "invoice_Craig Carreira_28192.pdf"
+  },
+  {
+    "bill_to": "Christopher Martinez Quelimane,",
+    "amount_due": 885.68,
+    "invoice_number": "50636",
+    "_source_file": "invoice_Christopher Martinez_50636.pdf"
+  },
+  {
+    "bill_to": "Tony Molinari Surabaya, Jawa",
+    "amount_due": 1759.82,
+    "invoice_number": "25880",
+    "_source_file": "invoice_Tony Molinari_25880.pdf"
+  },
+  {
+    "bill_to": "Raymond Messe Naihati, West Bengal,",
+    "amount_due": 1821.22,
+    "invoice_number": "30200",
+    "_source_file": "invoice_Raymond Messe_30200.pdf"
+  },
+  {
+    "bill_to": "Theone Pippenger Puebla, Puebla,",
+    "amount_due": 10809.83,
+    "invoice_number": "5732",
+    "_source_file": "invoice_Theone Pippenger_5732.pdf"
+  },
+  {
+    "bill_to": "Noah Childs Allahabad, Uttar",
+    "amount_due": 6815.18,
+    "invoice_number": "28364",
+    "_source_file": "invoice_Noah Childs_28364.pdf"
+  },
+  {
+    "bill_to": "Anthony O'Donnell Doncaster, England,",
+    "amount_due": 5927.89,
+    "invoice_number": "16013",
+    "_source_file": "invoice_Anthony O'Donnell_16013.pdf"
+  },
+  {
+    "bill_to": "Allen Armold 90008, Los Angeles,",
+    "amount_due": 68.05,
+    "invoice_number": "32469",
+    "_source_file": "invoice_Allen Armold_32469.pdf"
+  },
+  {
+    "bill_to": "David Philippe Thane, Maharashtra,",
+    "amount_due": 6012.08,
+    "invoice_number": "27261",
+    "_source_file": "invoice_David Philippe_27261.pdf"
+  },
+  {
+    "bill_to": "Allen Armold 68104, Omaha,",
+    "amount_due": 495.07,
+    "invoice_number": "32105",
+    "_source_file": "invoice_Allen Armold_32105.pdf"
+  },
+  {
+    "bill_to": "Ivan Gibson Alexandria, Al",
+    "amount_due": 1266.01,
+    "invoice_number": "50251",
+    "_source_file": "invoice_Ivan Gibson_50251.pdf"
+  },
+  {
+    "bill_to": "Andy Yotov 19140, Philadelphia,",
+    "amount_due": 20.82,
+    "invoice_number": "39986",
+    "_source_file": "invoice_Andy Yotov_39986.pdf"
+  },
+  {
+    "bill_to": "Gene Hale Portsmouth, England,",
+    "amount_due": 40102.33,
+    "invoice_number": "12378",
+    "_source_file": "invoice_Gene Hale_12378.pdf"
+  },
+  {
+    "bill_to": "Don Miller Muzaffarpur, Bihar,",
+    "amount_due": 4499.68,
+    "invoice_number": "29718",
+    "_source_file": "invoice_Don Miller_29718.pdf"
+  },
+  {
+    "bill_to": "Rick Wilson Alicante, Valenciana,",
+    "amount_due": 4989.92,
+    "invoice_number": "10786",
+    "_source_file": "invoice_Rick Wilson_10786.pdf"
+  },
+  {
+    "bill_to": "Steven Cartwright Petr\u00f3polis, Rio de",
+    "amount_due": 5301.27,
+    "invoice_number": "1702",
+    "_source_file": "invoice_Steven Cartwright_1702.pdf"
+  },
+  {
+    "bill_to": "Susan MacKendrick Cologne, North",
+    "amount_due": 2851.16,
+    "invoice_number": "11968",
+    "_source_file": "invoice_Susan MacKendrick_11968.pdf"
+  },
+  {
+    "bill_to": "Tonja Turnell Kuala Lumpur, Kuala",
+    "amount_due": 1353.77,
+    "invoice_number": "26169",
+    "_source_file": "invoice_Tonja Turnell_26169.pdf"
+  },
+  {
+    "bill_to": "Amy Cox 85323, Avondale,",
+    "amount_due": 4992.81,
+    "invoice_number": "36068",
+    "_source_file": "invoice_Amy Cox_36068.pdf"
+  },
+  {
+    "bill_to": "Alan Schoenberger 36116, Montgomery,",
+    "amount_due": 864.03,
+    "invoice_number": "33272",
+    "_source_file": "invoice_Alan Schoenberger_33272.pdf"
+  },
+  {
+    "bill_to": "Brian Derr Hastings, Hawke's",
+    "amount_due": 3069.8,
+    "invoice_number": "30860",
+    "_source_file": "invoice_Brian Derr_30860.pdf"
+  },
+  {
+    "bill_to": "Rob Lucas Riyadh, Ar Riyad,",
+    "amount_due": 2659.3,
+    "invoice_number": "41905",
+    "_source_file": "invoice_Rob Lucas_41905.pdf"
+  },
+  {
+    "bill_to": "Alex Avila 10011, New York City,",
+    "amount_due": 30.43,
+    "invoice_number": "38766",
+    "_source_file": "invoice_Alex Avila_38766.pdf"
+  },
+  {
+    "bill_to": "Becky Pak London, England,",
+    "amount_due": 43198.41,
+    "invoice_number": "12051",
+    "_source_file": "invoice_Becky Pak_12051.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 80219, Denver,",
+    "amount_due": 39.17,
+    "invoice_number": "38316",
+    "_source_file": "invoice_Arthur Prichep_38316.pdf"
+  },
+  {
+    "bill_to": "Sarah Bern Vincennes, Ile-de-",
+    "amount_due": 5975.58,
+    "invoice_number": "19933",
+    "_source_file": "invoice_Sarah Bern_19933.pdf"
+  },
+  {
+    "bill_to": "Carlos Soltero Haninge, Stockholm,",
+    "amount_due": 3508.77,
+    "invoice_number": "18994",
+    "_source_file": "invoice_Carlos Soltero_18994.pdf"
+  },
+  {
+    "bill_to": "Sample Company A Gold Coast,",
+    "amount_due": 13239.94,
+    "invoice_number": "29496",
+    "_source_file": "invoice_Sample Company A_29496.pdf"
+  },
+  {
+    "bill_to": "Denny Blanton Morelia, Michoac\u00e1n,",
+    "amount_due": 12553.23,
+    "invoice_number": "8561",
+    "_source_file": "invoice_Denny Blanton_8561.pdf"
+  },
+  {
+    "bill_to": "Alan Shonely 33614, Tampa,",
+    "amount_due": 329.01,
+    "invoice_number": "31903",
+    "_source_file": "invoice_Alan Shonely_31903.pdf"
+  },
+  {
+    "bill_to": "Pauline Chand Barcelona, Catalonia,",
+    "amount_due": 11316.19,
+    "invoice_number": "13571",
+    "_source_file": "invoice_Pauline Chand_13571.pdf"
+  },
+  {
+    "bill_to": "Laura Armstrong Varanasi, Uttar",
+    "amount_due": 7403.39,
+    "invoice_number": "27096",
+    "_source_file": "invoice_Laura Armstrong_27096.pdf"
+  },
+  {
+    "bill_to": "Dianna Wilson Brest, Brittany,",
+    "amount_due": 9454.21,
+    "invoice_number": "15501",
+    "_source_file": "invoice_Dianna Wilson_15501.pdf"
+  },
+  {
+    "bill_to": "Brooke Gillingham Culiac\u00e1n, Sinaloa,",
+    "amount_due": 16341.73,
+    "invoice_number": "4891",
+    "_source_file": "invoice_Brooke Gillingham_4891.pdf"
+  },
+  {
+    "bill_to": "Anne McFarland 2920, Cranston,",
+    "amount_due": 31.89,
+    "invoice_number": "35502",
+    "_source_file": "invoice_Anne McFarland_35502.pdf"
+  },
+  {
+    "bill_to": "Peter McVee Kendari, Sulawesi",
+    "amount_due": 662.87,
+    "invoice_number": "23159",
+    "_source_file": "invoice_Peter McVee_23159.pdf"
+  },
+  {
+    "bill_to": "Paul Stevenson Prato, Tuscany, Italy",
+    "amount_due": 3829.96,
+    "invoice_number": "18063",
+    "_source_file": "invoice_Paul Stevenson_18063.pdf"
+  },
+  {
+    "bill_to": "Benjamin Venier London, England,",
+    "amount_due": 7538.23,
+    "invoice_number": "17062",
+    "_source_file": "invoice_Benjamin Venier_17062.pdf"
+  },
+  {
+    "bill_to": "Heather Jas Samarinda,",
+    "amount_due": 938.18,
+    "invoice_number": "22216",
+    "_source_file": "invoice_Heather Jas_22216.pdf"
+  },
+  {
+    "bill_to": "Alice McCarthy 68104, Omaha,",
+    "amount_due": 36.03,
+    "invoice_number": "36714",
+    "_source_file": "invoice_Alice McCarthy_36714.pdf"
+  },
+  {
+    "bill_to": "Julie Creighton Namur, Namur,",
+    "amount_due": 10577.11,
+    "invoice_number": "10425",
+    "_source_file": "invoice_Julie Creighton_10425.pdf"
+  },
+  {
+    "bill_to": "Logan Haushalter Goyang, Gyeonggi,",
+    "amount_due": 18960.9,
+    "invoice_number": "21828",
+    "_source_file": "invoice_Logan Haushalter_21828.pdf"
+  },
+  {
+    "bill_to": "Alejandro Grove 84084, West Jordan,",
+    "amount_due": 112.82,
+    "invoice_number": "31314",
+    "_source_file": "invoice_Alejandro Grove_31314.pdf"
+  },
+  {
+    "bill_to": "Juliana Krohn Gold Coast,",
+    "amount_due": 3152.06,
+    "invoice_number": "23022",
+    "_source_file": "invoice_Juliana Krohn_23022.pdf"
+  },
+  {
+    "bill_to": "Patrick O'Brill Le Petit-Quevilly,",
+    "amount_due": 6358.34,
+    "invoice_number": "20149",
+    "_source_file": "invoice_Patrick O'Brill_20149.pdf"
+  },
+  {
+    "bill_to": "Kristina Nunn Madrid, Madrid,",
+    "amount_due": 1059.1,
+    "invoice_number": "19542",
+    "_source_file": "invoice_Kristina Nunn_19542.pdf"
+  },
+  {
+    "bill_to": "Andy Yotov 90049, Los Angeles,",
+    "amount_due": 236.12,
+    "invoice_number": "37313",
+    "_source_file": "invoice_Andy Yotov_37313.pdf"
+  },
+  {
+    "bill_to": "Zuschuss Donatelli Milan, Lombardy,",
+    "amount_due": 2078.96,
+    "invoice_number": "18672",
+    "_source_file": "invoice_Zuschuss Donatelli_18672.pdf"
+  },
+  {
+    "bill_to": "Barry Franz 80013, Aurora,",
+    "amount_due": 25.21,
+    "invoice_number": "38346",
+    "_source_file": "invoice_Barry Franz_38346.pdf"
+  },
+  {
+    "bill_to": "Adam Shillingsburg 10035, New York City,",
+    "amount_due": 4.4,
+    "invoice_number": "40953",
+    "_source_file": "invoice_Adam Shillingsburg_40953.pdf"
+  },
+  {
+    "bill_to": "Raymond Messe Naihati, West Bengal,",
+    "amount_due": 12078.27,
+    "invoice_number": "30199",
+    "_source_file": "invoice_Raymond Messe_30199.pdf"
+  },
+  {
+    "bill_to": "Tamara Willingham La Baule-Escoublac,",
+    "amount_due": 3591.43,
+    "invoice_number": "19902",
+    "_source_file": "invoice_Tamara Willingham_19902.pdf"
+  },
+  {
+    "bill_to": "Alan Haines San Salvador, San",
+    "amount_due": 15655.53,
+    "invoice_number": "5873",
+    "_source_file": "invoice_Alan Haines_5873.pdf"
+  },
+  {
+    "bill_to": "Michelle Lonsdale Brisbane,",
+    "amount_due": 3874.67,
+    "invoice_number": "21566",
+    "_source_file": "invoice_Michelle Lonsdale_21566.pdf"
+  },
+  {
+    "bill_to": "Rose O'Brian Algiers, Alger,",
+    "amount_due": 1467.85,
+    "invoice_number": "50118",
+    "_source_file": "invoice_Rose O'Brian_50118.pdf"
+  },
+  {
+    "bill_to": "Yoseph Carroll Burgos, Castile and",
+    "amount_due": 5894.12,
+    "invoice_number": "10563",
+    "_source_file": "invoice_Yoseph Carroll_10563.pdf"
+  },
+  {
+    "bill_to": "Amy Hunt 75217, Dallas, Texas,",
+    "amount_due": 18.78,
+    "invoice_number": "36351",
+    "_source_file": "invoice_Amy Hunt_36351.pdf"
+  },
+  {
+    "bill_to": "Jack Lebron Villeurbanne,",
+    "amount_due": 13513.16,
+    "invoice_number": "18295",
+    "_source_file": "invoice_Jack Lebron_18295.pdf"
+  },
+  {
+    "bill_to": "Bryan Mills Tiruchchirappalli,",
+    "amount_due": 6000.1,
+    "invoice_number": "28645",
+    "_source_file": "invoice_Bryan Mills_28645.pdf"
+  },
+  {
+    "bill_to": "Astrea Jones 14609, Rochester,",
+    "amount_due": 2264.78,
+    "invoice_number": "31788",
+    "_source_file": "invoice_Astrea Jones_31788.pdf"
+  },
+  {
+    "bill_to": "Theone Pippenger Managua, Managua,",
+    "amount_due": 1998.12,
+    "invoice_number": "6998",
+    "_source_file": "invoice_Theone Pippenger_6998.pdf"
+  },
+  {
+    "bill_to": "Scot Wooten Vienna, Vienna,",
+    "amount_due": 5338.08,
+    "invoice_number": "10963",
+    "_source_file": "invoice_Scot Wooten_10963.pdf"
+  },
+  {
+    "bill_to": "Roland Schwarz Baguio City,",
+    "amount_due": 5187.13,
+    "invoice_number": "26893",
+    "_source_file": "invoice_Roland Schwarz_26893.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 90008, Los Angeles,",
+    "amount_due": 106.14,
+    "invoice_number": "37076",
+    "_source_file": "invoice_Arthur Prichep_37076.pdf"
+  },
+  {
+    "bill_to": "Tamara Chand Kharkiv, Kharkiv,",
+    "amount_due": 2091.45,
+    "invoice_number": "49349",
+    "_source_file": "invoice_Tamara Chand_49349.pdf"
+  },
+  {
+    "bill_to": "Mitch Gastineau Guangzhou,",
+    "amount_due": 5204.46,
+    "invoice_number": "24643",
+    "_source_file": "invoice_Mitch Gastineau_24643.pdf"
+  },
+  {
+    "bill_to": "Alejandro Savely Kaliningrad,",
+    "amount_due": 9789.85,
+    "invoice_number": "41450",
+    "_source_file": "invoice_Alejandro Savely_41450.pdf"
+  },
+  {
+    "bill_to": "Annie Zypern 75217, Dallas, Texas,",
+    "amount_due": 38.66,
+    "invoice_number": "36399",
+    "_source_file": "invoice_Annie Zypern_36399.pdf"
+  },
+  {
+    "bill_to": "Logan Haushalter Amadora, Lisboa,",
+    "amount_due": 1403.34,
+    "invoice_number": "13043",
+    "_source_file": "invoice_Logan Haushalter_13043.pdf"
+  },
+  {
+    "bill_to": "Deanra Eno Paris, Ile-de-France,",
+    "amount_due": 4095.17,
+    "invoice_number": "19009",
+    "_source_file": "invoice_Deanra Eno_19009.pdf"
+  },
+  {
+    "bill_to": "Alan Shonely 33614, Tampa,",
+    "amount_due": 56.83,
+    "invoice_number": "31902",
+    "_source_file": "invoice_Alan Shonely_31902.pdf"
+  },
+  {
+    "bill_to": "Christina DeMoss Amritsar, Punjab,",
+    "amount_due": 5210.05,
+    "invoice_number": "21707",
+    "_source_file": "invoice_Christina DeMoss_21707.pdf"
+  },
+  {
+    "bill_to": "Roger Demir Singapore,",
+    "amount_due": 2157.43,
+    "invoice_number": "22101",
+    "_source_file": "invoice_Roger Demir_22101.pdf"
+  },
+  {
+    "bill_to": "Brendan Dodson Cuajimalpa, Distrito",
+    "amount_due": 1503.05,
+    "invoice_number": "7695",
+    "_source_file": "invoice_Brendan Dodson_7695.pdf"
+  },
+  {
+    "bill_to": "Andy Gerbode 33710, Saint",
+    "amount_due": 39.09,
+    "invoice_number": "31612",
+    "_source_file": "invoice_Andy Gerbode_31612.pdf"
+  },
+  {
+    "bill_to": "Jennifer Ferguson Casablanca, Grand",
+    "amount_due": 17531.14,
+    "invoice_number": "46524",
+    "_source_file": "invoice_Jennifer Ferguson_46524.pdf"
+  },
+  {
+    "bill_to": "Dorris liebe Bangkok, Bangkok,",
+    "amount_due": 4071.66,
+    "invoice_number": "29258",
+    "_source_file": "invoice_Dorris liebe_29258.pdf"
+  },
+  {
+    "bill_to": "Allen Goldenen 22204, Arlington,",
+    "amount_due": 790.88,
+    "invoice_number": "39140",
+    "_source_file": "invoice_Allen Goldenen_39140.pdf"
+  },
+  {
+    "bill_to": "David Flashing Slough, England,",
+    "amount_due": 8108.0,
+    "invoice_number": "14794",
+    "_source_file": "invoice_David Flashing_14794.pdf"
+  },
+  {
+    "bill_to": "Shahid Shariari Amravati,",
+    "amount_due": 748.36,
+    "invoice_number": "30140",
+    "_source_file": "invoice_Shahid Shariari_30140.pdf"
+  },
+  {
+    "bill_to": "Mitch Willingham Lahore, Punjab,",
+    "amount_due": 1129.69,
+    "invoice_number": "25885",
+    "_source_file": "invoice_Mitch Willingham_25885.pdf"
+  },
+  {
+    "bill_to": "Victor Preis Brisbane,",
+    "amount_due": 5314.27,
+    "invoice_number": "25463",
+    "_source_file": "invoice_Victor Preis_25463.pdf"
+  },
+  {
+    "bill_to": "Sean Miller Fes, F\u00e8s-Boulemane,",
+    "amount_due": 5265.99,
+    "invoice_number": "46910",
+    "_source_file": "invoice_Sean Miller_46910.pdf"
+  },
+  {
+    "bill_to": "Susan Vittorini Melbourne, Victoria,",
+    "amount_due": 5348.85,
+    "invoice_number": "25949",
+    "_source_file": "invoice_Susan Vittorini_25949.pdf"
+  },
+  {
+    "bill_to": "Trudy Brown Bayonne, Aquitaine-",
+    "amount_due": 1105.55,
+    "invoice_number": "15209",
+    "_source_file": "invoice_Trudy Brown_15209.pdf"
+  },
+  {
+    "bill_to": "Alan Hwang Baotou, Inner",
+    "amount_due": 4298.84,
+    "invoice_number": "28262",
+    "_source_file": "invoice_Alan Hwang_28262.pdf"
+  },
+  {
+    "bill_to": "Natalie Webber Jieshou, Anhui,",
+    "amount_due": 1173.56,
+    "invoice_number": "20418",
+    "_source_file": "invoice_Natalie Webber_20418.pdf"
+  },
+  {
+    "bill_to": "Mike Kennedy Seoul, Seoul, South",
+    "amount_due": 649.86,
+    "invoice_number": "21077",
+    "_source_file": "invoice_Mike Kennedy_21077.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins Kryvyy Rih,",
+    "amount_due": 8376.32,
+    "invoice_number": "49674",
+    "_source_file": "invoice_Aaron Hawkins_49674.pdf"
+  },
+  {
+    "bill_to": "Joy Daniels Kaduna, Kaduna,",
+    "amount_due": 942.46,
+    "invoice_number": "47713",
+    "_source_file": "invoice_Joy Daniels_47713.pdf"
+  },
+  {
+    "bill_to": "Alan Dominguez Manaus, Amazonas,",
+    "amount_due": 2815.49,
+    "invoice_number": "1626",
+    "_source_file": "invoice_Alan Dominguez_1626.pdf"
+  },
+  {
+    "bill_to": "Greg Matthias Sydney, New South",
+    "amount_due": 435.99,
+    "invoice_number": "24450",
+    "_source_file": "invoice_Greg Matthias_24450.pdf"
+  },
+  {
+    "bill_to": "Penelope Sewall Mixco, Guatemala,",
+    "amount_due": 7083.9,
+    "invoice_number": "6371",
+    "_source_file": "invoice_Penelope Sewall_6371.pdf"
+  },
+  {
+    "bill_to": "Bryan Davis Bressuire, Aquitaine-",
+    "amount_due": 4319.12,
+    "invoice_number": "16603",
+    "_source_file": "invoice_Bryan Davis_16603.pdf"
+  },
+  {
+    "bill_to": "Andrew Gjertsen Xiangtan, Hunan,",
+    "amount_due": 17915.74,
+    "invoice_number": "28750",
+    "_source_file": "invoice_Andrew Gjertsen_28750.pdf"
+  },
+  {
+    "bill_to": "Jeremy Pistek Teres\u00f3polis, Rio de",
+    "amount_due": 4534.14,
+    "invoice_number": "2910",
+    "_source_file": "invoice_Jeremy Pistek_2910.pdf"
+  },
+  {
+    "bill_to": "Russell D'Ascenzo Villa Alemana,",
+    "amount_due": 4950.75,
+    "invoice_number": "636",
+    "_source_file": "invoice_Russell D'Ascenzo_636.pdf"
+  },
+  {
+    "bill_to": "Paul Gonzalez Grosseto, Tuscany,",
+    "amount_due": 944.14,
+    "invoice_number": "12664",
+    "_source_file": "invoice_Paul Gonzalez_12664.pdf"
+  },
+  {
+    "bill_to": "Lisa DeCherney Resistencia, Chaco,",
+    "amount_due": 1536.65,
+    "invoice_number": "1306",
+    "_source_file": "invoice_Lisa DeCherney_1306.pdf"
+  },
+  {
+    "bill_to": "Jill Matthias Ponte Nova, Minas",
+    "amount_due": 1822.6,
+    "invoice_number": "10052",
+    "_source_file": "invoice_Jill Matthias_10052.pdf"
+  },
+  {
+    "bill_to": "Craig Leslie Maubeuge, Nord-Pas-",
+    "amount_due": 1262.7,
+    "invoice_number": "17327",
+    "_source_file": "invoice_Craig Leslie_17327.pdf"
+  },
+  {
+    "bill_to": "Andrew Roberts Toulon, Provence-",
+    "amount_due": 9287.99,
+    "invoice_number": "15115",
+    "_source_file": "invoice_Andrew Roberts_15115.pdf"
+  },
+  {
+    "bill_to": "Sarah Bern Huaibei, Anhui,",
+    "amount_due": 15099.29,
+    "invoice_number": "23278",
+    "_source_file": "invoice_Sarah Bern_23278.pdf"
+  },
+  {
+    "bill_to": "Anne Pryor 10035, New York City,",
+    "amount_due": 103.76,
+    "invoice_number": "32461",
+    "_source_file": "invoice_Anne Pryor_32461.pdf"
+  },
+  {
+    "bill_to": "Ben Peterman London, England,",
+    "amount_due": 1206.07,
+    "invoice_number": "17222",
+    "_source_file": "invoice_Ben Peterman_17222.pdf"
+  },
+  {
+    "bill_to": "Ken Lonsdale Papakura, Auckland,",
+    "amount_due": 2296.99,
+    "invoice_number": "30450",
+    "_source_file": "invoice_Ken Lonsdale_30450.pdf"
+  },
+  {
+    "bill_to": "Tom Stivers Qom, Qom, Iran",
+    "amount_due": 790.26,
+    "invoice_number": "43613",
+    "_source_file": "invoice_Tom Stivers_43613.pdf"
+  },
+  {
+    "bill_to": "Maria Zettner Gold Coast,",
+    "amount_due": 1770.61,
+    "invoice_number": "24429",
+    "_source_file": "invoice_Maria Zettner_24429.pdf"
+  },
+  {
+    "bill_to": "Delfina Latchford Arnhem, Gelderland,",
+    "amount_due": 6751.22,
+    "invoice_number": "18991",
+    "_source_file": "invoice_Delfina Latchford_18991.pdf"
+  },
+  {
+    "bill_to": "Edward Hooks Naples, Campania,",
+    "amount_due": 2120.07,
+    "invoice_number": "15037",
+    "_source_file": "invoice_Edward Hooks_15037.pdf"
+  },
+  {
+    "bill_to": "Alan Hwang Paris, Ile-de-France,",
+    "amount_due": 1075.62,
+    "invoice_number": "14267",
+    "_source_file": "invoice_Alan Hwang_14267.pdf"
+  },
+  {
+    "bill_to": "Elpida Rittenbach Budapest, Budapest,",
+    "amount_due": 922.07,
+    "invoice_number": "48222",
+    "_source_file": "invoice_Elpida Rittenbach_48222.pdf"
+  },
+  {
+    "bill_to": "Bryan Mills Zhenjiang, Jiangsu,",
+    "amount_due": 5345.23,
+    "invoice_number": "21030",
+    "_source_file": "invoice_Bryan Mills_21030.pdf"
+  },
+  {
+    "bill_to": "Charles Sheldon Arusha, Arusha,",
+    "amount_due": 2819.28,
+    "invoice_number": "51126",
+    "_source_file": "invoice_Charles Sheldon_51126.pdf"
+  },
+  {
+    "bill_to": "Vivek Sundaresam Perth, Western",
+    "amount_due": 7074.7,
+    "invoice_number": "22900",
+    "_source_file": "invoice_Vivek Sundaresam_22900.pdf"
+  },
+  {
+    "bill_to": "Phillip Breyer Taipei, Taipei City,",
+    "amount_due": 4614.67,
+    "invoice_number": "30193",
+    "_source_file": "invoice_Phillip Breyer_30193.pdf"
+  },
+  {
+    "bill_to": "Russell Applegate Francisco Beltr\u00e3o,",
+    "amount_due": 9999.77,
+    "invoice_number": "1971",
+    "_source_file": "invoice_Russell Applegate_1971.pdf"
+  },
+  {
+    "bill_to": "Alan Shonely 33614, Tampa,",
+    "amount_due": 126.25,
+    "invoice_number": "31899",
+    "_source_file": "invoice_Alan Shonely_31899.pdf"
+  },
+  {
+    "bill_to": "Steve Chapman Jakarta, Jakarta,",
+    "amount_due": 6361.29,
+    "invoice_number": "23545",
+    "_source_file": "invoice_Steve Chapman_23545.pdf"
+  },
+  {
+    "bill_to": "Don Jones Langen, Lower",
+    "amount_due": 1145.34,
+    "invoice_number": "16316",
+    "_source_file": "invoice_Don Jones_16316.pdf"
+  },
+  {
+    "bill_to": "Jim Kriz Vienna, Vienna,",
+    "amount_due": 4301.41,
+    "invoice_number": "20233",
+    "_source_file": "invoice_Jim Kriz_20233.pdf"
+  },
+  {
+    "bill_to": "James Lanier Carlisle, England,",
+    "amount_due": 5000.28,
+    "invoice_number": "13598",
+    "_source_file": "invoice_James Lanier_13598.pdf"
+  },
+  {
+    "bill_to": "Alyssa Tate 44312, Akron, Ohio,",
+    "amount_due": 6.27,
+    "invoice_number": "41218",
+    "_source_file": "invoice_Alyssa Tate_41218.pdf"
+  },
+  {
+    "bill_to": "Patrick Gardner Frontera, Tabasco,",
+    "amount_due": 6024.46,
+    "invoice_number": "1379",
+    "_source_file": "invoice_Patrick Gardner_1379.pdf"
+  },
+  {
+    "bill_to": "Trudy Brown Vienna, Vienna,",
+    "amount_due": 4932.08,
+    "invoice_number": "17041",
+    "_source_file": "invoice_Trudy Brown_17041.pdf"
+  },
+  {
+    "bill_to": "Arthur Wiediger 60505, Aurora,",
+    "amount_due": 45.37,
+    "invoice_number": "33503",
+    "_source_file": "invoice_Arthur Wiediger_33503.pdf"
+  },
+  {
+    "bill_to": "Troy Blackwell Vienna, Vienna,",
+    "amount_due": 1356.49,
+    "invoice_number": "18864",
+    "_source_file": "invoice_Troy Blackwell_18864.pdf"
+  },
+  {
+    "bill_to": "Stuart Calhoun Bhilai, Chhattisgarh,",
+    "amount_due": 19302.32,
+    "invoice_number": "20955",
+    "_source_file": "invoice_Stuart Calhoun_20955.pdf"
+  },
+  {
+    "bill_to": "Alejandro Ballentine 90008, Los Angeles,",
+    "amount_due": 119.45,
+    "invoice_number": "40780",
+    "_source_file": "invoice_Alejandro Ballentine_40780.pdf"
+  },
+  {
+    "bill_to": "Anemone Ratner Tegucigalpa,",
+    "amount_due": 2442.62,
+    "invoice_number": "8876",
+    "_source_file": "invoice_Anemone Ratner_8876.pdf"
+  },
+  {
+    "bill_to": "Skye Norling Taubat\u00e9, S\u00e3o Paulo,",
+    "amount_due": 1619.09,
+    "invoice_number": "7298",
+    "_source_file": "invoice_Skye Norling_7298.pdf"
+  },
+  {
+    "bill_to": "Andrew Allen 6457, Middletown,",
+    "amount_due": 61.15,
+    "invoice_number": "32756",
+    "_source_file": "invoice_Andrew Allen_32756.pdf"
+  },
+  {
+    "bill_to": "Paul Prost Cologne, North",
+    "amount_due": 1346.54,
+    "invoice_number": "20272",
+    "_source_file": "invoice_Paul Prost_20272.pdf"
+  },
+  {
+    "bill_to": "Vivek Grady Le\u00f3n, Guanajuato,",
+    "amount_due": 9164.0,
+    "invoice_number": "5101",
+    "_source_file": "invoice_Vivek Grady_5101.pdf"
+  },
+  {
+    "bill_to": "Randy Bradley Bolton, England,",
+    "amount_due": 718.81,
+    "invoice_number": "17040",
+    "_source_file": "invoice_Randy Bradley_17040.pdf"
+  },
+  {
+    "bill_to": "Raymond Buch Cairns, Queensland,",
+    "amount_due": 16042.14,
+    "invoice_number": "24932",
+    "_source_file": "invoice_Raymond Buch_24932.pdf"
+  },
+  {
+    "bill_to": "Darrin Van Huff Mexico City, Distrito",
+    "amount_due": 9840.5,
+    "invoice_number": "749",
+    "_source_file": "invoice_Darrin Van Huff_749.pdf"
+  },
+  {
+    "bill_to": "Jennifer Ferguson Vryburg, North-West,",
+    "amount_due": 371.59,
+    "invoice_number": "41697",
+    "_source_file": "invoice_Jennifer Ferguson_41697.pdf"
+  },
+  {
+    "bill_to": "Darren Koutras Tijuana, Baja",
+    "amount_due": 2851.86,
+    "invoice_number": "1804",
+    "_source_file": "invoice_Darren Koutras_1804.pdf"
+  },
+  {
+    "bill_to": "Arianne Irving 94513, Brentwood,",
+    "amount_due": 540.7,
+    "invoice_number": "38989",
+    "_source_file": "invoice_Arianne Irving_38989.pdf"
+  },
+  {
+    "bill_to": "Benjamin Farhat Kanpur, Uttar",
+    "amount_due": 8589.05,
+    "invoice_number": "24938",
+    "_source_file": "invoice_Benjamin Farhat_24938.pdf"
+  },
+  {
+    "bill_to": "Annie Zypern 75217, Dallas, Texas,",
+    "amount_due": 8.25,
+    "invoice_number": "36397",
+    "_source_file": "invoice_Annie Zypern_36397.pdf"
+  },
+  {
+    "bill_to": "Liz Pelletier Melbourne, Victoria,",
+    "amount_due": 6089.86,
+    "invoice_number": "26879",
+    "_source_file": "invoice_Liz Pelletier_26879.pdf"
+  },
+  {
+    "bill_to": "Anna Andreadi 19013, Chester,",
+    "amount_due": 157.37,
+    "invoice_number": "35318",
+    "_source_file": "invoice_Anna Andreadi_35318.pdf"
+  },
+  {
+    "bill_to": "Robert Dilbeck Kawasaki, Kanagawa,",
+    "amount_due": 4309.97,
+    "invoice_number": "30038",
+    "_source_file": "invoice_Robert Dilbeck_30038.pdf"
+  },
+  {
+    "bill_to": "Arianne Irving 98031, Kent,",
+    "amount_due": 175.79,
+    "invoice_number": "36494",
+    "_source_file": "invoice_Arianne Irving_36494.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins 90004, Los Angeles,",
+    "amount_due": 1353.08,
+    "invoice_number": "36651",
+    "_source_file": "invoice_Aaron Hawkins_36651.pdf"
+  },
+  {
+    "bill_to": "Doug O'Connell Brindisi, Apulia, Italy",
+    "amount_due": 2303.93,
+    "invoice_number": "18233",
+    "_source_file": "invoice_Doug O'Connell_18233.pdf"
+  },
+  {
+    "bill_to": "Seth Vernon Hefei, Anhui, China",
+    "amount_due": 10072.85,
+    "invoice_number": "21252",
+    "_source_file": "invoice_Seth Vernon_21252.pdf"
+  },
+  {
+    "bill_to": "Alan Haines 18018, Bethlehem,",
+    "amount_due": 58.35,
+    "invoice_number": "36552",
+    "_source_file": "invoice_Alan Haines_36552.pdf"
+  },
+  {
+    "bill_to": "Andrew Roberts 19134, Philadelphia,",
+    "amount_due": 3.17,
+    "invoice_number": "31904",
+    "_source_file": "invoice_Andrew Roberts_31904.pdf"
+  },
+  {
+    "bill_to": "Julia West Nuevo Laredo,",
+    "amount_due": 10774.42,
+    "invoice_number": "4785",
+    "_source_file": "invoice_Julia West_4785.pdf"
+  },
+  {
+    "bill_to": "Art Ferguson Ghent, East Flanders,",
+    "amount_due": 33846.11,
+    "invoice_number": "20228",
+    "_source_file": "invoice_Art Ferguson_20228.pdf"
+  },
+  {
+    "bill_to": "Steve Carroll Ninghai, Shandong,",
+    "amount_due": 1614.39,
+    "invoice_number": "22489",
+    "_source_file": "invoice_Steve Carroll_22489.pdf"
+  },
+  {
+    "bill_to": "Eric Murdock Lower Hutt,",
+    "amount_due": 2984.09,
+    "invoice_number": "30440",
+    "_source_file": "invoice_Eric Murdock_30440.pdf"
+  },
+  {
+    "bill_to": "Elpida Rittenbach Lugo, Galicia, Spain",
+    "amount_due": 3803.66,
+    "invoice_number": "13561",
+    "_source_file": "invoice_Elpida Rittenbach_13561.pdf"
+  },
+  {
+    "bill_to": "Jim Sink Managua, Managua,",
+    "amount_due": 7580.78,
+    "invoice_number": "7215",
+    "_source_file": "invoice_Jim Sink_7215.pdf"
+  },
+  {
+    "bill_to": "Katherine Nockton Blackpool, England,",
+    "amount_due": 22073.41,
+    "invoice_number": "12230",
+    "_source_file": "invoice_Katherine Nockton_12230.pdf"
+  },
+  {
+    "bill_to": "Anne Pryor 10035, New York City,",
+    "amount_due": 323.98,
+    "invoice_number": "32460",
+    "_source_file": "invoice_Anne Pryor_32460.pdf"
+  },
+  {
+    "bill_to": "Todd Boyes Toowoomba,",
+    "amount_due": 6878.18,
+    "invoice_number": "23926",
+    "_source_file": "invoice_Todd Boyes_23926.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 90045, Los Angeles,",
+    "amount_due": 1179.89,
+    "invoice_number": "32441",
+    "_source_file": "invoice_Arthur Prichep_32441.pdf"
+  },
+  {
+    "bill_to": "Cynthia Voltz Maseru, Maseru,",
+    "amount_due": 10561.41,
+    "invoice_number": "50000",
+    "_source_file": "invoice_Cynthia Voltz_50000.pdf"
+  },
+  {
+    "bill_to": "Arianne Irving 94122, San",
+    "amount_due": 6895.0,
+    "invoice_number": "39748",
+    "_source_file": "invoice_Arianne Irving_39748.pdf"
+  },
+  {
+    "bill_to": "Dennis Bolton Kitwe, Copperbelt,",
+    "amount_due": 731.65,
+    "invoice_number": "48564",
+    "_source_file": "invoice_Dennis Bolton_48564.pdf"
+  },
+  {
+    "bill_to": "Art Foster 19134, Philadelphia,",
+    "amount_due": 90.75,
+    "invoice_number": "38852",
+    "_source_file": "invoice_Art Foster_38852.pdf"
+  },
+  {
+    "bill_to": "Tamara Willingham Carcassonne,",
+    "amount_due": 4173.35,
+    "invoice_number": "13223",
+    "_source_file": "invoice_Tamara Willingham_13223.pdf"
+  },
+  {
+    "bill_to": "Mick Brown San Luis Potos\u00ed, San",
+    "amount_due": 1668.29,
+    "invoice_number": "7142",
+    "_source_file": "invoice_Mick Brown_7142.pdf"
+  },
+  {
+    "bill_to": "Erica Hernandez Nueva Gerona, Isla",
+    "amount_due": 1854.77,
+    "invoice_number": "6094",
+    "_source_file": "invoice_Erica Hernandez_6094.pdf"
+  },
+  {
+    "bill_to": "Jack O'Briant Gera, Thuringia,",
+    "amount_due": 6549.49,
+    "invoice_number": "14556",
+    "_source_file": "invoice_Jack O'Briant_14556.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins 10035, New York City,",
+    "amount_due": 112.53,
+    "invoice_number": "40100",
+    "_source_file": "invoice_Aaron Hawkins_40100.pdf"
+  },
+  {
+    "bill_to": "John Lucas Auckland, Auckland,",
+    "amount_due": 2322.91,
+    "invoice_number": "30385",
+    "_source_file": "invoice_John Lucas_30385.pdf"
+  },
+  {
+    "bill_to": "Erica Hackney Pune, Maharashtra,",
+    "amount_due": 6866.12,
+    "invoice_number": "27071",
+    "_source_file": "invoice_Erica Hackney_27071.pdf"
+  },
+  {
+    "bill_to": "Corey Catlett Ninghai, Shandong,",
+    "amount_due": 24372.29,
+    "invoice_number": "23720",
+    "_source_file": "invoice_Corey Catlett_23720.pdf"
+  },
+  {
+    "bill_to": "Jason Klamczynski Suzhou, Anhui,",
+    "amount_due": 1084.33,
+    "invoice_number": "21582",
+    "_source_file": "invoice_Jason Klamczynski_21582.pdf"
+  },
+  {
+    "bill_to": "Zuschuss Carroll Berlin, Berlin,",
+    "amount_due": 17560.21,
+    "invoice_number": "15953",
+    "_source_file": "invoice_Zuschuss Carroll_15953.pdf"
+  },
+  {
+    "bill_to": "Tom Boeckenhauer Berlin, Berlin,",
+    "amount_due": 2412.93,
+    "invoice_number": "15218",
+    "_source_file": "invoice_Tom Boeckenhauer_15218.pdf"
+  },
+  {
+    "bill_to": "Theone Pippenger Ho Chi Minh City, Ho",
+    "amount_due": 773.98,
+    "invoice_number": "23252",
+    "_source_file": "invoice_Theone Pippenger_23252.pdf"
+  },
+  {
+    "bill_to": "Melanie Seite London, England,",
+    "amount_due": 4189.36,
+    "invoice_number": "14388",
+    "_source_file": "invoice_Melanie Seite_14388.pdf"
+  },
+  {
+    "bill_to": "Dave Poirier Monterrey, Nuevo",
+    "amount_due": 8304.6,
+    "invoice_number": "4062",
+    "_source_file": "invoice_Dave Poirier_4062.pdf"
+  },
+  {
+    "bill_to": "Daniel Raglin Townsville,",
+    "amount_due": 37884.21,
+    "invoice_number": "20861",
+    "_source_file": "invoice_Daniel Raglin_20861.pdf"
+  },
+  {
+    "bill_to": "Beth Fritzler La Romana, La",
+    "amount_due": 1985.54,
+    "invoice_number": "3924",
+    "_source_file": "invoice_Beth Fritzler_3924.pdf"
+  },
+  {
+    "bill_to": "Dave Brooks Bochum, North",
+    "amount_due": 3967.11,
+    "invoice_number": "18898",
+    "_source_file": "invoice_Dave Brooks_18898.pdf"
+  },
+  {
+    "bill_to": "Mike Vittorini Nellore, Andhra",
+    "amount_due": 4772.09,
+    "invoice_number": "24650",
+    "_source_file": "invoice_Mike Vittorini_24650.pdf"
+  },
+  {
+    "bill_to": "Muhammed Yedwab Istanbul, Istanbul,",
+    "amount_due": 1043.23,
+    "invoice_number": "41346",
+    "_source_file": "invoice_Muhammed Yedwab_41346.pdf"
+  },
+  {
+    "bill_to": "Laura Armstrong S\u00e3o Gon\u00e7alo, Rio de",
+    "amount_due": 3446.16,
+    "invoice_number": "9185",
+    "_source_file": "invoice_Laura Armstrong_9185.pdf"
+  },
+  {
+    "bill_to": "Jessica Myrick Saga, Saga, Japan",
+    "amount_due": 5464.37,
+    "invoice_number": "21672",
+    "_source_file": "invoice_Jessica Myrick_21672.pdf"
+  },
+  {
+    "bill_to": "Anthony Johnson 94110, San",
+    "amount_due": 3781.53,
+    "invoice_number": "35336",
+    "_source_file": "invoice_Anthony Johnson_35336.pdf"
+  },
+  {
+    "bill_to": "Andy Gerbode 77095, Houston,",
+    "amount_due": 1052.2,
+    "invoice_number": "38585",
+    "_source_file": "invoice_Andy Gerbode_38585.pdf"
+  },
+  {
+    "bill_to": "David Philippe Pulheim, North",
+    "amount_due": 2643.16,
+    "invoice_number": "11221",
+    "_source_file": "invoice_David Philippe_11221.pdf"
+  },
+  {
+    "bill_to": "Brendan Dodson Leipzig, Saxony,",
+    "amount_due": 3496.72,
+    "invoice_number": "16305",
+    "_source_file": "invoice_Brendan Dodson_16305.pdf"
+  },
+  {
+    "bill_to": "Gene McClure Managua, Managua,",
+    "amount_due": 2456.26,
+    "invoice_number": "9383",
+    "_source_file": "invoice_Gene McClure_9383.pdf"
+  },
+  {
+    "bill_to": "Andrew Roberts 19134, Philadelphia,",
+    "amount_due": 71.11,
+    "invoice_number": "31906",
+    "_source_file": "invoice_Andrew Roberts_31906.pdf"
+  },
+  {
+    "bill_to": "Ritsa Hightower Riyadh, Ar Riyad,",
+    "amount_due": 24705.41,
+    "invoice_number": "50732",
+    "_source_file": "invoice_Ritsa Hightower_50732.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 90045, Los Angeles,",
+    "amount_due": 67.85,
+    "invoice_number": "32442",
+    "_source_file": "invoice_Arthur Prichep_32442.pdf"
+  },
+  {
+    "bill_to": "Nicole Hansen Wellington,",
+    "amount_due": 15161.49,
+    "invoice_number": "30934",
+    "_source_file": "invoice_Nicole Hansen_30934.pdf"
+  },
+  {
+    "bill_to": "Paul Stevenson Prato, Tuscany, Italy",
+    "amount_due": 1727.8,
+    "invoice_number": "18062",
+    "_source_file": "invoice_Paul Stevenson_18062.pdf"
+  },
+  {
+    "bill_to": "Ralph Arnett Puertollano, Castile-",
+    "amount_due": 23303.25,
+    "invoice_number": "11000",
+    "_source_file": "invoice_Ralph Arnett_11000.pdf"
+  },
+  {
+    "bill_to": "Sandra Flanagan Worcester, England,",
+    "amount_due": 7051.88,
+    "invoice_number": "14500",
+    "_source_file": "invoice_Sandra Flanagan_14500.pdf"
+  },
+  {
+    "bill_to": "Tonja Turnell Nancy, Alsace-",
+    "amount_due": 6298.03,
+    "invoice_number": "12100",
+    "_source_file": "invoice_Tonja Turnell_12100.pdf"
+  },
+  {
+    "bill_to": "Anna Chung 44134, Parma, Ohio,",
+    "amount_due": 16.57,
+    "invoice_number": "36195",
+    "_source_file": "invoice_Anna Chung_36195.pdf"
+  },
+  {
+    "bill_to": "Harold Engle Cuernavaca, Morelos,",
+    "amount_due": 3303.51,
+    "invoice_number": "3943",
+    "_source_file": "invoice_Harold Engle_3943.pdf"
+  },
+  {
+    "bill_to": "Annie Zypern Le\u00f3n, Le\u00f3n,",
+    "amount_due": 19649.94,
+    "invoice_number": "767",
+    "_source_file": "invoice_Annie Zypern_767.pdf"
+  },
+  {
+    "bill_to": "Lauren Leatherbury Glasgow, Scotland,",
+    "amount_due": 1346.01,
+    "invoice_number": "13570",
+    "_source_file": "invoice_Lauren Leatherbury_13570.pdf"
+  },
+  {
+    "bill_to": "Tamara Chand Chengdu, Sichuan,",
+    "amount_due": 3469.66,
+    "invoice_number": "25931",
+    "_source_file": "invoice_Tamara Chand_25931.pdf"
+  },
+  {
+    "bill_to": "Ken Brennan Ichalkaranji,",
+    "amount_due": 2465.43,
+    "invoice_number": "23576",
+    "_source_file": "invoice_Ken Brennan_23576.pdf"
+  },
+  {
+    "bill_to": "Carl Jackson Cabo de Santo",
+    "amount_due": 7046.81,
+    "invoice_number": "2027",
+    "_source_file": "invoice_Carl Jackson_2027.pdf"
+  },
+  {
+    "bill_to": "Eric Murdock Liverpool, England,",
+    "amount_due": 5081.95,
+    "invoice_number": "18577",
+    "_source_file": "invoice_Eric Murdock_18577.pdf"
+  },
+  {
+    "bill_to": "Annie Zypern 10009, New York City,",
+    "amount_due": 2341.18,
+    "invoice_number": "33729",
+    "_source_file": "invoice_Annie Zypern_33729.pdf"
+  },
+  {
+    "bill_to": "Ryan Crowe Ashford, England,",
+    "amount_due": 3186.5,
+    "invoice_number": "18913",
+    "_source_file": "invoice_Ryan Crowe_18913.pdf"
+  },
+  {
+    "bill_to": "Heather Jas Samarinda,",
+    "amount_due": 3506.0,
+    "invoice_number": "22218",
+    "_source_file": "invoice_Heather Jas_22218.pdf"
+  },
+  {
+    "bill_to": "Michael Dominguez Jakarta, Jakarta,",
+    "amount_due": 797.37,
+    "invoice_number": "22559",
+    "_source_file": "invoice_Michael Dominguez_22559.pdf"
+  },
+  {
+    "bill_to": "Philip Fox San Pablo de las",
+    "amount_due": 13331.84,
+    "invoice_number": "2637",
+    "_source_file": "invoice_Philip Fox_2637.pdf"
+  },
+  {
+    "bill_to": "Michael Nguyen Hefei, Anhui, China",
+    "amount_due": 4707.41,
+    "invoice_number": "27371",
+    "_source_file": "invoice_Michael Nguyen_27371.pdf"
+  },
+  {
+    "bill_to": "Vivek Sundaresam Perth, Western",
+    "amount_due": 9118.21,
+    "invoice_number": "22902",
+    "_source_file": "invoice_Vivek Sundaresam_22902.pdf"
+  },
+  {
+    "bill_to": "Mike Pelletier Bordeaux, Aquitaine-",
+    "amount_due": 1022.07,
+    "invoice_number": "14954",
+    "_source_file": "invoice_Mike Pelletier_14954.pdf"
+  },
+  {
+    "bill_to": "Tony Molinari Surabaya, Jawa",
+    "amount_due": 4368.45,
+    "invoice_number": "25881",
+    "_source_file": "invoice_Tony Molinari_25881.pdf"
+  },
+  {
+    "bill_to": "Sean Braxton Ho Chi Minh City, Ho",
+    "amount_due": 6118.37,
+    "invoice_number": "25891",
+    "_source_file": "invoice_Sean Braxton_25891.pdf"
+  },
+  {
+    "bill_to": "Larry Tron Managua, Managua,",
+    "amount_due": 4554.44,
+    "invoice_number": "5902",
+    "_source_file": "invoice_Larry Tron_5902.pdf"
+  },
+  {
+    "bill_to": "Christy Brittain Drancy, Ile-de-",
+    "amount_due": 5146.03,
+    "invoice_number": "11911",
+    "_source_file": "invoice_Christy Brittain_11911.pdf"
+  },
+  {
+    "bill_to": "Steven Cartwright Bangui, Bangui,",
+    "amount_due": 4121.94,
+    "invoice_number": "42735",
+    "_source_file": "invoice_Steven Cartwright_42735.pdf"
+  },
+  {
+    "bill_to": "John Murray Morelia, Michoac\u00e1n,",
+    "amount_due": 3247.57,
+    "invoice_number": "6916",
+    "_source_file": "invoice_John Murray_6916.pdf"
+  },
+  {
+    "bill_to": "Sara Luxemburg Valencia, Valenciana,",
+    "amount_due": 9550.74,
+    "invoice_number": "17043",
+    "_source_file": "invoice_Sara Luxemburg_17043.pdf"
+  },
+  {
+    "bill_to": "Katharine Harms Bijie, Guizhou, China",
+    "amount_due": 3940.2,
+    "invoice_number": "24095",
+    "_source_file": "invoice_Katharine Harms_24095.pdf"
+  },
+  {
+    "bill_to": "Stuart Calhoun Cergy, Ile-de-France,",
+    "amount_due": 9482.3,
+    "invoice_number": "11014",
+    "_source_file": "invoice_Stuart Calhoun_11014.pdf"
+  },
+  {
+    "bill_to": "Andy Reiter Jodhpur, Rajasthan,",
+    "amount_due": 1314.84,
+    "invoice_number": "24876",
+    "_source_file": "invoice_Andy Reiter_24876.pdf"
+  },
+  {
+    "bill_to": "Adam Hart 92646, Huntington",
+    "amount_due": 11.95,
+    "invoice_number": "36279",
+    "_source_file": "invoice_Adam Hart_36279.pdf"
+  },
+  {
+    "bill_to": "Sean O'Donnell Vienna, Vienna,",
+    "amount_due": 6823.0,
+    "invoice_number": "10370",
+    "_source_file": "invoice_Sean O'Donnell_10370.pdf"
+  },
+  {
+    "bill_to": "Jamie Kunitz Alice Springs,",
+    "amount_due": 3612.31,
+    "invoice_number": "23581",
+    "_source_file": "invoice_Jamie Kunitz_23581.pdf"
+  },
+  {
+    "bill_to": "Sean O'Donnell Vienna, Vienna,",
+    "amount_due": 6438.4,
+    "invoice_number": "10372",
+    "_source_file": "invoice_Sean O'Donnell_10372.pdf"
+  },
+  {
+    "bill_to": "Tamara Manning Quer\u00e9taro,",
+    "amount_due": 6532.95,
+    "invoice_number": "7898",
+    "_source_file": "invoice_Tamara Manning_7898.pdf"
+  },
+  {
+    "bill_to": "David Philippe Bordeaux, Aquitaine-",
+    "amount_due": 9127.02,
+    "invoice_number": "15531",
+    "_source_file": "invoice_David Philippe_15531.pdf"
+  },
+  {
+    "bill_to": "Hunter Lopez Managua, Managua,",
+    "amount_due": 13747.17,
+    "invoice_number": "6826",
+    "_source_file": "invoice_Hunter Lopez_6826.pdf"
+  },
+  {
+    "bill_to": "Stefania Perrino Chittagong,",
+    "amount_due": 11533.2,
+    "invoice_number": "26375",
+    "_source_file": "invoice_Stefania Perrino_26375.pdf"
+  },
+  {
+    "bill_to": "Trudy Brown Yangon, Yangon,",
+    "amount_due": 448.71,
+    "invoice_number": "26186",
+    "_source_file": "invoice_Trudy Brown_26186.pdf"
+  },
+  {
+    "bill_to": "Joy Smith Jakarta, Jakarta,",
+    "amount_due": 6202.26,
+    "invoice_number": "27564",
+    "_source_file": "invoice_Joy Smith_27564.pdf"
+  },
+  {
+    "bill_to": "Arthur Gainer 85705, Tucson,",
+    "amount_due": 3920.78,
+    "invoice_number": "31672",
+    "_source_file": "invoice_Arthur Gainer_31672.pdf"
+  },
+  {
+    "bill_to": "Darrin Sayre Managua, Managua,",
+    "amount_due": 15351.31,
+    "invoice_number": "7386",
+    "_source_file": "invoice_Darrin Sayre_7386.pdf"
+  },
+  {
+    "bill_to": "Maya Herman Soweto, Gauteng,",
+    "amount_due": 2723.64,
+    "invoice_number": "42343",
+    "_source_file": "invoice_Maya Herman_42343.pdf"
+  },
+  {
+    "bill_to": "Jesus Ocampo Arbil, Arbil, Iraq",
+    "amount_due": 6162.79,
+    "invoice_number": "42205",
+    "_source_file": "invoice_Jesus Ocampo_42205.pdf"
+  },
+  {
+    "bill_to": "Jill Matthias Tulancingo, Hidalgo,",
+    "amount_due": 11070.16,
+    "invoice_number": "58",
+    "_source_file": "invoice_Jill Matthias_58.pdf"
+  },
+  {
+    "bill_to": "Allen Armold 68104, Omaha,",
+    "amount_due": 71.74,
+    "invoice_number": "32104",
+    "_source_file": "invoice_Allen Armold_32104.pdf"
+  },
+  {
+    "bill_to": "Maribeth Dona Medell\u00edn, Antioquia,",
+    "amount_due": 28949.11,
+    "invoice_number": "2080",
+    "_source_file": "invoice_Maribeth Dona_2080.pdf"
+  },
+  {
+    "bill_to": "Shirley Daniels Mexico City, Distrito",
+    "amount_due": 1844.28,
+    "invoice_number": "9012",
+    "_source_file": "invoice_Shirley Daniels_9012.pdf"
+  },
+  {
+    "bill_to": "Barry Weirich Cologne, North",
+    "amount_due": 4861.46,
+    "invoice_number": "12169",
+    "_source_file": "invoice_Barry Weirich_12169.pdf"
+  },
+  {
+    "bill_to": "Sylvia Foulston Newcastle, New",
+    "amount_due": 922.97,
+    "invoice_number": "26495",
+    "_source_file": "invoice_Sylvia Foulston_26495.pdf"
+  },
+  {
+    "bill_to": "Christopher Martinez Manila, National",
+    "amount_due": 4936.25,
+    "invoice_number": "22699",
+    "_source_file": "invoice_Christopher Martinez_22699.pdf"
+  },
+  {
+    "bill_to": "Larry Blacks San Juan, San Juan,",
+    "amount_due": 1820.89,
+    "invoice_number": "4449",
+    "_source_file": "invoice_Larry Blacks_4449.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 80219, Denver,",
+    "amount_due": 1050.64,
+    "invoice_number": "38319",
+    "_source_file": "invoice_Arthur Prichep_38319.pdf"
+  },
+  {
+    "bill_to": "James Lanier Bangkok, Bangkok,",
+    "amount_due": 2303.3,
+    "invoice_number": "23609",
+    "_source_file": "invoice_James Lanier_23609.pdf"
+  },
+  {
+    "bill_to": "Adrian Hane 85705, Tucson,",
+    "amount_due": 860.38,
+    "invoice_number": "33399",
+    "_source_file": "invoice_Adrian Hane_33399.pdf"
+  },
+  {
+    "bill_to": "Roland Fjeld Yangon, Yangon,",
+    "amount_due": 938.14,
+    "invoice_number": "29288",
+    "_source_file": "invoice_Roland Fjeld_29288.pdf"
+  },
+  {
+    "bill_to": "Bruce Geld Kuala Lumpur, Kuala",
+    "amount_due": 10632.78,
+    "invoice_number": "27230",
+    "_source_file": "invoice_Bruce Geld_27230.pdf"
+  },
+  {
+    "bill_to": "Tracy Hopkins Melbourne, Victoria,",
+    "amount_due": 580.92,
+    "invoice_number": "21272",
+    "_source_file": "invoice_Tracy Hopkins_21272.pdf"
+  },
+  {
+    "bill_to": "Alan Hwang 94122, San",
+    "amount_due": 154.12,
+    "invoice_number": "35713",
+    "_source_file": "invoice_Alan Hwang_35713.pdf"
+  },
+  {
+    "bill_to": "Tom Ashbrook Silivri, Istanbul,",
+    "amount_due": 5640.75,
+    "invoice_number": "49660",
+    "_source_file": "invoice_Tom Ashbrook_49660.pdf"
+  },
+  {
+    "bill_to": "Meg O'Connel Istanbul, Istanbul,",
+    "amount_due": 317.44,
+    "invoice_number": "42986",
+    "_source_file": "invoice_Meg O'Connel_42986.pdf"
+  },
+  {
+    "bill_to": "Aimee Bixby 10701, Yonkers, New",
+    "amount_due": 1494.92,
+    "invoice_number": "39794",
+    "_source_file": "invoice_Aimee Bixby_39794.pdf"
+  },
+  {
+    "bill_to": "Jason Klamczynski Suzhou, Anhui,",
+    "amount_due": 17276.47,
+    "invoice_number": "21586",
+    "_source_file": "invoice_Jason Klamczynski_21586.pdf"
+  },
+  {
+    "bill_to": "Dennis Bolton Kitwe, Copperbelt,",
+    "amount_due": 8853.33,
+    "invoice_number": "48565",
+    "_source_file": "invoice_Dennis Bolton_48565.pdf"
+  },
+  {
+    "bill_to": "Joe Kamberova Vladimir, Vladimir,",
+    "amount_due": 7396.32,
+    "invoice_number": "48487",
+    "_source_file": "invoice_Joe Kamberova_48487.pdf"
+  },
+  {
+    "bill_to": "Rick Reed Santo Domingo,",
+    "amount_due": 3547.86,
+    "invoice_number": "219",
+    "_source_file": "invoice_Rick Reed_219.pdf"
+  },
+  {
+    "bill_to": "Denise Leinenbach The Hague, South",
+    "amount_due": 2418.31,
+    "invoice_number": "14984",
+    "_source_file": "invoice_Denise Leinenbach_14984.pdf"
+  },
+  {
+    "bill_to": "Bruce Stewart Cuenca, Azuay,",
+    "amount_due": 2139.03,
+    "invoice_number": "6183",
+    "_source_file": "invoice_Bruce Stewart_6183.pdf"
+  },
+  {
+    "bill_to": "Richard Eichhorn Ulm, Baden-",
+    "amount_due": 4154.64,
+    "invoice_number": "13599",
+    "_source_file": "invoice_Richard Eichhorn_13599.pdf"
+  },
+  {
+    "bill_to": "Eugene Hildebrand Manila, National",
+    "amount_due": 8706.14,
+    "invoice_number": "25237",
+    "_source_file": "invoice_Eugene Hildebrand_25237.pdf"
+  },
+  {
+    "bill_to": "Darren Powers Kuala Lumpur, Kuala",
+    "amount_due": 11200.85,
+    "invoice_number": "24911",
+    "_source_file": "invoice_Darren Powers_24911.pdf"
+  },
+  {
+    "bill_to": "Maria Etezadi Pulheim, North",
+    "amount_due": 2783.58,
+    "invoice_number": "15492",
+    "_source_file": "invoice_Maria Etezadi_15492.pdf"
+  },
+  {
+    "bill_to": "Cynthia Delaney La Seyne-sur-Mer,",
+    "amount_due": 8502.18,
+    "invoice_number": "13985",
+    "_source_file": "invoice_Cynthia Delaney_13985.pdf"
+  },
+  {
+    "bill_to": "Tom Zandusky Santo Domingo,",
+    "amount_due": 1741.99,
+    "invoice_number": "2964",
+    "_source_file": "invoice_Tom Zandusky_2964.pdf"
+  },
+  {
+    "bill_to": "Andy Reiter 2895, Woonsocket,",
+    "amount_due": 108.64,
+    "invoice_number": "35286",
+    "_source_file": "invoice_Andy Reiter_35286.pdf"
+  },
+  {
+    "bill_to": "Paul Van Hugh Yaounde, Centre,",
+    "amount_due": 19813.86,
+    "invoice_number": "49886",
+    "_source_file": "invoice_Paul Van Hugh_49886.pdf"
+  },
+  {
+    "bill_to": "Parhena Norris Le\u00f3n, Guanajuato,",
+    "amount_due": 3973.99,
+    "invoice_number": "5890",
+    "_source_file": "invoice_Parhena Norris_5890.pdf"
+  },
+  {
+    "bill_to": "Erica Bern Dakar, Dakar,",
+    "amount_due": 13421.28,
+    "invoice_number": "50041",
+    "_source_file": "invoice_Erica Bern_50041.pdf"
+  },
+  {
+    "bill_to": "Toby Ritter Jos\u00e9 Bonif\u00e1cio, S\u00e3o",
+    "amount_due": 925.51,
+    "invoice_number": "8265",
+    "_source_file": "invoice_Toby Ritter_8265.pdf"
+  },
+  {
+    "bill_to": "Helen Abelman Qingdao, Shandong,",
+    "amount_due": 1826.83,
+    "invoice_number": "29788",
+    "_source_file": "invoice_Helen Abelman_29788.pdf"
+  },
+  {
+    "bill_to": "Kunst Miller Kota Kinabalu,",
+    "amount_due": 1941.11,
+    "invoice_number": "22588",
+    "_source_file": "invoice_Kunst Miller_22588.pdf"
+  },
+  {
+    "bill_to": "Alan Dominguez 77041, Houston,",
+    "amount_due": 1319.71,
+    "invoice_number": "31421",
+    "_source_file": "invoice_Alan Dominguez_31421.pdf"
+  },
+  {
+    "bill_to": "Anna Chung 44134, Parma, Ohio,",
+    "amount_due": 309.48,
+    "invoice_number": "36194",
+    "_source_file": "invoice_Anna Chung_36194.pdf"
+  },
+  {
+    "bill_to": "Deirdre Greer Changshu, Jiangsu,",
+    "amount_due": 2334.94,
+    "invoice_number": "27591",
+    "_source_file": "invoice_Deirdre Greer_27591.pdf"
+  },
+  {
+    "bill_to": "Melanie Seite London, England,",
+    "amount_due": 3767.8,
+    "invoice_number": "14389",
+    "_source_file": "invoice_Melanie Seite_14389.pdf"
+  },
+  {
+    "bill_to": "Paul Stevenson Seoul, Seoul, South",
+    "amount_due": 3318.58,
+    "invoice_number": "25321",
+    "_source_file": "invoice_Paul Stevenson_25321.pdf"
+  },
+  {
+    "bill_to": "Todd Sumrall Farnborough,",
+    "amount_due": 4093.75,
+    "invoice_number": "13130",
+    "_source_file": "invoice_Todd Sumrall_13130.pdf"
+  },
+  {
+    "bill_to": "Anthony Jacobs 1915, Beverly,",
+    "amount_due": 10554.79,
+    "invoice_number": "37592",
+    "_source_file": "invoice_Anthony Jacobs_37592.pdf"
+  },
+  {
+    "bill_to": "Aaron Bergman 98103, Seattle,",
+    "amount_due": 58.11,
+    "invoice_number": "36259",
+    "_source_file": "invoice_Aaron Bergman_36259.pdf"
+  },
+  {
+    "bill_to": "Jason Klamczynski Suzhou, Anhui,",
+    "amount_due": 1066.58,
+    "invoice_number": "21585",
+    "_source_file": "invoice_Jason Klamczynski_21585.pdf"
+  },
+  {
+    "bill_to": "Nick Zandusky Hastings, England,",
+    "amount_due": 6225.12,
+    "invoice_number": "19014",
+    "_source_file": "invoice_Nick Zandusky_19014.pdf"
+  },
+  {
+    "bill_to": "Jennifer Patt Mashhad, Razavi",
+    "amount_due": 1549.26,
+    "invoice_number": "50219",
+    "_source_file": "invoice_Jennifer Patt_50219.pdf"
+  },
+  {
+    "bill_to": "Justin Hirsh Hamm, North Rhine-",
+    "amount_due": 753.36,
+    "invoice_number": "17794",
+    "_source_file": "invoice_Justin Hirsh_17794.pdf"
+  },
+  {
+    "bill_to": "Michelle Arnett Luanda, Luanda,",
+    "amount_due": 1739.69,
+    "invoice_number": "43317",
+    "_source_file": "invoice_Michelle Arnett_43317.pdf"
+  },
+  {
+    "bill_to": "Max Jones Newcastle, New",
+    "amount_due": 8164.75,
+    "invoice_number": "30900",
+    "_source_file": "invoice_Max Jones_30900.pdf"
+  },
+  {
+    "bill_to": "Tiffany House Caloundra,",
+    "amount_due": 1730.01,
+    "invoice_number": "28513",
+    "_source_file": "invoice_Tiffany House_28513.pdf"
+  },
+  {
+    "bill_to": "Carlos Soltero Pelotas, Rio Grande",
+    "amount_due": 1070.59,
+    "invoice_number": "3719",
+    "_source_file": "invoice_Carlos Soltero_3719.pdf"
+  },
+  {
+    "bill_to": "John Murray Givors, Auvergne-",
+    "amount_due": 1660.68,
+    "invoice_number": "18704",
+    "_source_file": "invoice_John Murray_18704.pdf"
+  },
+  {
+    "bill_to": "Sarah Brown Managua, Managua,",
+    "amount_due": 2015.09,
+    "invoice_number": "4375",
+    "_source_file": "invoice_Sarah Brown_4375.pdf"
+  },
+  {
+    "bill_to": "Anne McFarland 2920, Cranston,",
+    "amount_due": 69.53,
+    "invoice_number": "35503",
+    "_source_file": "invoice_Anne McFarland_35503.pdf"
+  },
+  {
+    "bill_to": "Duane Huffman Gorakhpur, Uttar",
+    "amount_due": 6011.16,
+    "invoice_number": "22472",
+    "_source_file": "invoice_Duane Huffman_22472.pdf"
+  },
+  {
+    "bill_to": "Phillip Breyer Taipei, Taipei City,",
+    "amount_due": 4155.89,
+    "invoice_number": "30191",
+    "_source_file": "invoice_Phillip Breyer_30191.pdf"
+  },
+  {
+    "bill_to": "Sam Craven Tokyo, Tokyo, Japan",
+    "amount_due": 4094.7,
+    "invoice_number": "28588",
+    "_source_file": "invoice_Sam Craven_28588.pdf"
+  },
+  {
+    "bill_to": "Emily Ducich Los Mochis, Sinaloa,",
+    "amount_due": 8757.78,
+    "invoice_number": "6440",
+    "_source_file": "invoice_Emily Ducich_6440.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 90045, Los Angeles,",
+    "amount_due": 423.89,
+    "invoice_number": "32438",
+    "_source_file": "invoice_Arthur Prichep_32438.pdf"
+  },
+  {
+    "bill_to": "Jason Gross Ulan Bator,",
+    "amount_due": 1904.53,
+    "invoice_number": "42056",
+    "_source_file": "invoice_Jason Gross_42056.pdf"
+  },
+  {
+    "bill_to": "Shui Tom Chinandega,",
+    "amount_due": 32354.53,
+    "invoice_number": "4960",
+    "_source_file": "invoice_Shui Tom_4960.pdf"
+  },
+  {
+    "bill_to": "Dan Lawera Kassala, Kassala,",
+    "amount_due": 3258.0,
+    "invoice_number": "43420",
+    "_source_file": "invoice_Dan Lawera_43420.pdf"
+  },
+  {
+    "bill_to": "Corey Roper S\u00e3o Paulo, S\u00e3o",
+    "amount_due": 1794.06,
+    "invoice_number": "6073",
+    "_source_file": "invoice_Corey Roper_6073.pdf"
+  },
+  {
+    "bill_to": "Jennifer Halladay Poza Rica de",
+    "amount_due": 24421.6,
+    "invoice_number": "6006",
+    "_source_file": "invoice_Jennifer Halladay_6006.pdf"
+  },
+  {
+    "bill_to": "Scot Coram Avadi, Tamil Nadu,",
+    "amount_due": 2662.21,
+    "invoice_number": "29688",
+    "_source_file": "invoice_Scot Coram_29688.pdf"
+  },
+  {
+    "bill_to": "Scot Wooten Duisburg, North",
+    "amount_due": 2666.25,
+    "invoice_number": "18978",
+    "_source_file": "invoice_Scot Wooten_18978.pdf"
+  },
+  {
+    "bill_to": "Cynthia Voltz Ludwigshafen am",
+    "amount_due": 1995.6,
+    "invoice_number": "13187",
+    "_source_file": "invoice_Cynthia Voltz_13187.pdf"
+  },
+  {
+    "bill_to": "Maureen Gastineau Mumbai,",
+    "amount_due": 842.74,
+    "invoice_number": "24811",
+    "_source_file": "invoice_Maureen Gastineau_24811.pdf"
+  },
+  {
+    "bill_to": "Annie Thurman 37211, Nashville,",
+    "amount_due": 1047.71,
+    "invoice_number": "37563",
+    "_source_file": "invoice_Annie Thurman_37563.pdf"
+  },
+  {
+    "bill_to": "Katrina Edelman Curitiba, Parana,",
+    "amount_due": 15223.28,
+    "invoice_number": "4855",
+    "_source_file": "invoice_Katrina Edelman_4855.pdf"
+  },
+  {
+    "bill_to": "Greg Guthrie Shanghai, Shanghai,",
+    "amount_due": 1354.77,
+    "invoice_number": "26455",
+    "_source_file": "invoice_Greg Guthrie_26455.pdf"
+  },
+  {
+    "bill_to": "Clay Rozendal Ho Chi Minh City, Ho",
+    "amount_due": 5326.84,
+    "invoice_number": "29578",
+    "_source_file": "invoice_Clay Rozendal_29578.pdf"
+  },
+  {
+    "bill_to": "Meg Tillman Shanghai, Shanghai,",
+    "amount_due": 1684.44,
+    "invoice_number": "22532",
+    "_source_file": "invoice_Meg Tillman_22532.pdf"
+  },
+  {
+    "bill_to": "Anne McFarland Trier, Rhineland-",
+    "amount_due": 8832.67,
+    "invoice_number": "19331",
+    "_source_file": "invoice_Anne McFarland_19331.pdf"
+  },
+  {
+    "bill_to": "Juliana Krohn Irapuato, Guanajuato,",
+    "amount_due": 7747.31,
+    "invoice_number": "2371",
+    "_source_file": "invoice_Juliana Krohn_2371.pdf"
+  },
+  {
+    "bill_to": "Aimee Bixby 10701, Yonkers, New",
+    "amount_due": 186.58,
+    "invoice_number": "39793",
+    "_source_file": "invoice_Aimee Bixby_39793.pdf"
+  },
+  {
+    "bill_to": "John Murray Givors, Auvergne-",
+    "amount_due": 1999.08,
+    "invoice_number": "18706",
+    "_source_file": "invoice_John Murray_18706.pdf"
+  },
+  {
+    "bill_to": "Barbara Fisher 28205, Charlotte,",
+    "amount_due": 44.03,
+    "invoice_number": "33134",
+    "_source_file": "invoice_Barbara Fisher_33134.pdf"
+  },
+  {
+    "bill_to": "Alyssa Crouse 94122, San",
+    "amount_due": 14.36,
+    "invoice_number": "31634",
+    "_source_file": "invoice_Alyssa Crouse_31634.pdf"
+  },
+  {
+    "bill_to": "Hunter Glantz Alexandria, Al",
+    "amount_due": 3341.58,
+    "invoice_number": "42416",
+    "_source_file": "invoice_Hunter Glantz_42416.pdf"
+  },
+  {
+    "bill_to": "Brendan Sweed Mejicanos, San",
+    "amount_due": 6449.69,
+    "invoice_number": "3187",
+    "_source_file": "invoice_Brendan Sweed_3187.pdf"
+  },
+  {
+    "bill_to": "Bill Eplett Ipoh, Perak, Malaysia",
+    "amount_due": 6585.13,
+    "invoice_number": "27119",
+    "_source_file": "invoice_Bill Eplett_27119.pdf"
+  },
+  {
+    "bill_to": "Paul Prost Wafangdian,",
+    "amount_due": 5767.71,
+    "invoice_number": "24673",
+    "_source_file": "invoice_Paul Prost_24673.pdf"
+  },
+  {
+    "bill_to": "Pete Armstrong Johannesburg,",
+    "amount_due": 39406.65,
+    "invoice_number": "48781",
+    "_source_file": "invoice_Pete Armstrong_48781.pdf"
+  },
+  {
+    "bill_to": "Sung Chung Monclova, Coahuila,",
+    "amount_due": 1821.71,
+    "invoice_number": "5917",
+    "_source_file": "invoice_Sung Chung_5917.pdf"
+  },
+  {
+    "bill_to": "Bill Stewart Matagalpa,",
+    "amount_due": 4201.03,
+    "invoice_number": "3527",
+    "_source_file": "invoice_Bill Stewart_3527.pdf"
+  },
+  {
+    "bill_to": "Michael Nguyen Hefei, Anhui, China",
+    "amount_due": 6693.03,
+    "invoice_number": "27372",
+    "_source_file": "invoice_Michael Nguyen_27372.pdf"
+  },
+  {
+    "bill_to": "Andrew Roberts Jining, Inner",
+    "amount_due": 16603.7,
+    "invoice_number": "21464",
+    "_source_file": "invoice_Andrew Roberts_21464.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins Kamina, Katanga,",
+    "amount_due": 23581.71,
+    "invoice_number": "47905",
+    "_source_file": "invoice_Aaron Hawkins_47905.pdf"
+  },
+  {
+    "bill_to": "Jill Stevenson Medan, Sumatera",
+    "amount_due": 7345.38,
+    "invoice_number": "29624",
+    "_source_file": "invoice_Jill Stevenson_29624.pdf"
+  },
+  {
+    "bill_to": "Ricardo Emerson Albany, Western",
+    "amount_due": 19214.37,
+    "invoice_number": "28676",
+    "_source_file": "invoice_Ricardo Emerson_28676.pdf"
+  },
+  {
+    "bill_to": "Kelly Lampkin Vienna, Vienna,",
+    "amount_due": 6078.41,
+    "invoice_number": "13242",
+    "_source_file": "invoice_Kelly Lampkin_13242.pdf"
+  },
+  {
+    "bill_to": "Randy Ferguson Jiangyan, Jiangsu,",
+    "amount_due": 2149.47,
+    "invoice_number": "24452",
+    "_source_file": "invoice_Randy Ferguson_24452.pdf"
+  },
+  {
+    "bill_to": "Ann Chong Nairobi, Nairobi,",
+    "amount_due": 4159.6,
+    "invoice_number": "42692",
+    "_source_file": "invoice_Ann Chong_42692.pdf"
+  },
+  {
+    "bill_to": "Allen Rosenblatt Wuhan, Hubei, China",
+    "amount_due": 1035.65,
+    "invoice_number": "27259",
+    "_source_file": "invoice_Allen Rosenblatt_27259.pdf"
+  },
+  {
+    "bill_to": "Roy Collins Woking, England,",
+    "amount_due": 4331.85,
+    "invoice_number": "18074",
+    "_source_file": "invoice_Roy Collins_18074.pdf"
+  },
+  {
+    "bill_to": "Arthur Wiediger 60505, Aurora,",
+    "amount_due": 124.5,
+    "invoice_number": "33504",
+    "_source_file": "invoice_Arthur Wiediger_33504.pdf"
+  },
+  {
+    "bill_to": "Bryan Spruell Cape Town, Western",
+    "amount_due": 7585.79,
+    "invoice_number": "41361",
+    "_source_file": "invoice_Bryan Spruell_41361.pdf"
+  },
+  {
+    "bill_to": "Russell Applegate Itamaraju, Bahia,",
+    "amount_due": 3134.35,
+    "invoice_number": "4993",
+    "_source_file": "invoice_Russell Applegate_4993.pdf"
+  },
+  {
+    "bill_to": "Logan Currie Ponferrada, Castile",
+    "amount_due": 769.42,
+    "invoice_number": "14466",
+    "_source_file": "invoice_Logan Currie_14466.pdf"
+  },
+  {
+    "bill_to": "Scot Coram Elbasan, Elbasan,",
+    "amount_due": 16492.73,
+    "invoice_number": "42964",
+    "_source_file": "invoice_Scot Coram_42964.pdf"
+  },
+  {
+    "bill_to": "Benjamin Patterson Treviso, Veneto, Italy",
+    "amount_due": 1846.74,
+    "invoice_number": "11954",
+    "_source_file": "invoice_Benjamin Patterson_11954.pdf"
+  },
+  {
+    "bill_to": "Randy Bradley Dijon, Bourgogne-",
+    "amount_due": 6507.62,
+    "invoice_number": "13998",
+    "_source_file": "invoice_Randy Bradley_13998.pdf"
+  },
+  {
+    "bill_to": "Debra Catini Minden, North Rhine-",
+    "amount_due": 4431.53,
+    "invoice_number": "13957",
+    "_source_file": "invoice_Debra Catini_13957.pdf"
+  },
+  {
+    "bill_to": "Greg Tran San Salvador, San",
+    "amount_due": 25841.94,
+    "invoice_number": "6712",
+    "_source_file": "invoice_Greg Tran_6712.pdf"
+  },
+  {
+    "bill_to": "Joe Kamberova Vladimir, Vladimir,",
+    "amount_due": 678.49,
+    "invoice_number": "48482",
+    "_source_file": "invoice_Joe Kamberova_48482.pdf"
+  },
+  {
+    "bill_to": "Sarah Foster London, England,",
+    "amount_due": 6522.28,
+    "invoice_number": "12798",
+    "_source_file": "invoice_Sarah Foster_12798.pdf"
+  },
+  {
+    "bill_to": "Art Foster 19134, Philadelphia,",
+    "amount_due": 1264.35,
+    "invoice_number": "38851",
+    "_source_file": "invoice_Art Foster_38851.pdf"
+  },
+  {
+    "bill_to": "Chuck Sachs Wad Madani, Gezira,",
+    "amount_due": 1914.82,
+    "invoice_number": "42196",
+    "_source_file": "invoice_Chuck Sachs_42196.pdf"
+  },
+  {
+    "bill_to": "Zuschuss Carroll Berlin, Berlin,",
+    "amount_due": 5039.0,
+    "invoice_number": "15951",
+    "_source_file": "invoice_Zuschuss Carroll_15951.pdf"
+  },
+  {
+    "bill_to": "Nathan Gelder Chelyabinsk,",
+    "amount_due": 1848.53,
+    "invoice_number": "41883",
+    "_source_file": "invoice_Nathan Gelder_41883.pdf"
+  },
+  {
+    "bill_to": "Scot Coram Dos Hermanas,",
+    "amount_due": 4781.98,
+    "invoice_number": "16066",
+    "_source_file": "invoice_Scot Coram_16066.pdf"
+  },
+  {
+    "bill_to": "Xylona Preis Copenhagen,",
+    "amount_due": 1717.28,
+    "invoice_number": "15577",
+    "_source_file": "invoice_Xylona Preis_15577.pdf"
+  },
+  {
+    "bill_to": "Barry Gonzalez 23666, Hampton,",
+    "amount_due": 764.76,
+    "invoice_number": "41083",
+    "_source_file": "invoice_Barry Gonzalez_41083.pdf"
+  },
+  {
+    "bill_to": "Jason Klamczynski Suzhou, Anhui,",
+    "amount_due": 2276.84,
+    "invoice_number": "21580",
+    "_source_file": "invoice_Jason Klamczynski_21580.pdf"
+  },
+  {
+    "bill_to": "Anna Andreadi 19013, Chester,",
+    "amount_due": 376.18,
+    "invoice_number": "35317",
+    "_source_file": "invoice_Anna Andreadi_35317.pdf"
+  },
+  {
+    "bill_to": "Bruce Degenhardt Soyapango, San",
+    "amount_due": 4708.28,
+    "invoice_number": "9931",
+    "_source_file": "invoice_Bruce Degenhardt_9931.pdf"
+  },
+  {
+    "bill_to": "Brendan Dodson Cuajimalpa, Distrito",
+    "amount_due": 1970.23,
+    "invoice_number": "7694",
+    "_source_file": "invoice_Brendan Dodson_7694.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 80219, Denver,",
+    "amount_due": 7.03,
+    "invoice_number": "38317",
+    "_source_file": "invoice_Arthur Prichep_38317.pdf"
+  },
+  {
+    "bill_to": "Nathan Gelder Shanghai, Shanghai,",
+    "amount_due": 10784.39,
+    "invoice_number": "24566",
+    "_source_file": "invoice_Nathan Gelder_24566.pdf"
+  },
+  {
+    "bill_to": "Jeremy Pistek Villa Canales,",
+    "amount_due": 1312.01,
+    "invoice_number": "9878",
+    "_source_file": "invoice_Jeremy Pistek_9878.pdf"
+  },
+  {
+    "bill_to": "Seth Vernon Hefei, Anhui, China",
+    "amount_due": 7186.83,
+    "invoice_number": "21253",
+    "_source_file": "invoice_Seth Vernon_21253.pdf"
+  },
+  {
+    "bill_to": "Kristen Hastings Perth, Western",
+    "amount_due": 1361.07,
+    "invoice_number": "29114",
+    "_source_file": "invoice_Kristen Hastings_29114.pdf"
+  },
+  {
+    "bill_to": "Trudy Schmidt London, England,",
+    "amount_due": 12725.04,
+    "invoice_number": "14380",
+    "_source_file": "invoice_Trudy Schmidt_14380.pdf"
+  },
+  {
+    "bill_to": "Michelle Arnett Medan, Sumatera",
+    "amount_due": 7666.41,
+    "invoice_number": "22561",
+    "_source_file": "invoice_Michelle Arnett_22561.pdf"
+  },
+  {
+    "bill_to": "Paul Lucas Huainan, Anhui,",
+    "amount_due": 2415.66,
+    "invoice_number": "29182",
+    "_source_file": "invoice_Paul Lucas_29182.pdf"
+  },
+  {
+    "bill_to": "Ralph Arnett Puertollano, Castile-",
+    "amount_due": 2268.74,
+    "invoice_number": "11001",
+    "_source_file": "invoice_Ralph Arnett_11001.pdf"
+  },
+  {
+    "bill_to": "Thomas Boland Kendari, Sulawesi",
+    "amount_due": 6102.72,
+    "invoice_number": "23122",
+    "_source_file": "invoice_Thomas Boland_23122.pdf"
+  },
+  {
+    "bill_to": "Alyssa Crouse 94122, San",
+    "amount_due": 1766.86,
+    "invoice_number": "31635",
+    "_source_file": "invoice_Alyssa Crouse_31635.pdf"
+  },
+  {
+    "bill_to": "Aaron Bergman 98103, Seattle,",
+    "amount_due": 50.1,
+    "invoice_number": "36258",
+    "_source_file": "invoice_Aaron Bergman_36258.pdf"
+  },
+  {
+    "bill_to": "Barbara Fisher 28205, Charlotte,",
+    "amount_due": 55.96,
+    "invoice_number": "33136",
+    "_source_file": "invoice_Barbara Fisher_33136.pdf"
+  },
+  {
+    "bill_to": "Henry MacAllister La Ceiba, Atl\u00e1ntida,",
+    "amount_due": 1461.75,
+    "invoice_number": "6659",
+    "_source_file": "invoice_Henry MacAllister_6659.pdf"
+  },
+  {
+    "bill_to": "Laura Armstrong Le Havre, Normandy,",
+    "amount_due": 27300.91,
+    "invoice_number": "17476",
+    "_source_file": "invoice_Laura Armstrong_17476.pdf"
+  },
+  {
+    "bill_to": "Greg Matthias Amsterdam, North",
+    "amount_due": 7414.24,
+    "invoice_number": "15376",
+    "_source_file": "invoice_Greg Matthias_15376.pdf"
+  },
+  {
+    "bill_to": "Aaron Smayling Rome, Lazio, Italy",
+    "amount_due": 1910.35,
+    "invoice_number": "15978",
+    "_source_file": "invoice_Aaron Smayling_15978.pdf"
+  },
+  {
+    "bill_to": "Rose O'Brian Dumai, Riau,",
+    "amount_due": 5740.01,
+    "invoice_number": "29569",
+    "_source_file": "invoice_Rose O'Brian_29569.pdf"
+  },
+  {
+    "bill_to": "Roland Schwarz Accra, Greater Accra,",
+    "amount_due": 2178.78,
+    "invoice_number": "49312",
+    "_source_file": "invoice_Roland Schwarz_49312.pdf"
+  },
+  {
+    "bill_to": "Ann Blume 60623, Chicago,",
+    "amount_due": 16.33,
+    "invoice_number": "35427",
+    "_source_file": "invoice_Ann Blume_35427.pdf"
+  },
+  {
+    "bill_to": "Stewart Carmichael Sydney, New South",
+    "amount_due": 1836.64,
+    "invoice_number": "28189",
+    "_source_file": "invoice_Stewart Carmichael_28189.pdf"
+  },
+  {
+    "bill_to": "Peter Fuller Sydney, New South",
+    "amount_due": 2829.78,
+    "invoice_number": "29257",
+    "_source_file": "invoice_Peter Fuller_29257.pdf"
+  },
+  {
+    "bill_to": "Annie Thurman 6010, Bristol,",
+    "amount_due": 296.36,
+    "invoice_number": "39758",
+    "_source_file": "invoice_Annie Thurman_39758.pdf"
+  },
+  {
+    "bill_to": "Dave Brooks Sydney, New South",
+    "amount_due": 7201.29,
+    "invoice_number": "28264",
+    "_source_file": "invoice_Dave Brooks_28264.pdf"
+  },
+  {
+    "bill_to": "Pauline Johnson London, England,",
+    "amount_due": 9134.93,
+    "invoice_number": "19775",
+    "_source_file": "invoice_Pauline Johnson_19775.pdf"
+  },
+  {
+    "bill_to": "Anthony Johnson 94110, San",
+    "amount_due": 86.98,
+    "invoice_number": "35335",
+    "_source_file": "invoice_Anthony Johnson_35335.pdf"
+  },
+  {
+    "bill_to": "Greg Tran Barcelona, Catalonia,",
+    "amount_due": 7678.17,
+    "invoice_number": "10404",
+    "_source_file": "invoice_Greg Tran_10404.pdf"
+  },
+  {
+    "bill_to": "Tracy Poddar Farnborough,",
+    "amount_due": 2631.48,
+    "invoice_number": "13856",
+    "_source_file": "invoice_Tracy Poddar_13856.pdf"
+  },
+  {
+    "bill_to": "Sung Chung Vienna, Vienna,",
+    "amount_due": 10652.75,
+    "invoice_number": "17380",
+    "_source_file": "invoice_Sung Chung_17380.pdf"
+  },
+  {
+    "bill_to": "Heather Kirkland Depok, Jawa Barat,",
+    "amount_due": 336.71,
+    "invoice_number": "20409",
+    "_source_file": "invoice_Heather Kirkland_20409.pdf"
+  },
+  {
+    "bill_to": "Alan Schoenberger 36116, Montgomery,",
+    "amount_due": 3305.18,
+    "invoice_number": "33274",
+    "_source_file": "invoice_Alan Schoenberger_33274.pdf"
+  },
+  {
+    "bill_to": "Darrin Van Huff Le\u00f3n, Guanajuato,",
+    "amount_due": 1924.87,
+    "invoice_number": "7890",
+    "_source_file": "invoice_Darrin Van Huff_7890.pdf"
+  },
+  {
+    "bill_to": "Eleni McCrary Dehra Dun,",
+    "amount_due": 21894.77,
+    "invoice_number": "21500",
+    "_source_file": "invoice_Eleni McCrary_21500.pdf"
+  },
+  {
+    "bill_to": "Mitch Gastineau Thane, Maharashtra,",
+    "amount_due": 10576.31,
+    "invoice_number": "26887",
+    "_source_file": "invoice_Mitch Gastineau_26887.pdf"
+  },
+  {
+    "bill_to": "Nathan Mautz Xi'an, Shaanxi, China",
+    "amount_due": 3316.95,
+    "invoice_number": "29557",
+    "_source_file": "invoice_Nathan Mautz_29557.pdf"
+  },
+  {
+    "bill_to": "Xylona Preis Mejicanos, San",
+    "amount_due": 22940.02,
+    "invoice_number": "3875",
+    "_source_file": "invoice_Xylona Preis_3875.pdf"
+  },
+  {
+    "bill_to": "Karl Braun Villa Nueva,",
+    "amount_due": 6315.35,
+    "invoice_number": "7612",
+    "_source_file": "invoice_Karl Braun_7612.pdf"
+  },
+  {
+    "bill_to": "Eric Murdock Casablanca, Grand",
+    "amount_due": 2928.42,
+    "invoice_number": "46049",
+    "_source_file": "invoice_Eric Murdock_46049.pdf"
+  },
+  {
+    "bill_to": "Trudy Glocke Kuantan, Pahang,",
+    "amount_due": 7325.56,
+    "invoice_number": "21435",
+    "_source_file": "invoice_Trudy Glocke_21435.pdf"
+  },
+  {
+    "bill_to": "Theresa Coyne Melbourne, Victoria,",
+    "amount_due": 1232.75,
+    "invoice_number": "22198",
+    "_source_file": "invoice_Theresa Coyne_22198.pdf"
+  },
+  {
+    "bill_to": "Chad Cunningham Guasave, Sinaloa,",
+    "amount_due": 1867.7,
+    "invoice_number": "1935",
+    "_source_file": "invoice_Chad Cunningham_1935.pdf"
+  },
+  {
+    "bill_to": "Patricia Hirasaki Iju\u00ed, Rio Grande do",
+    "amount_due": 6935.12,
+    "invoice_number": "379",
+    "_source_file": "invoice_Patricia Hirasaki_379.pdf"
+  },
+  {
+    "bill_to": "Lindsay Williams Mosul, Ninawa, Iraq",
+    "amount_due": 2748.62,
+    "invoice_number": "46681",
+    "_source_file": "invoice_Lindsay Williams_46681.pdf"
+  },
+  {
+    "bill_to": "Nicole Fjeld Kunming, Yunnan,",
+    "amount_due": 15490.02,
+    "invoice_number": "20626",
+    "_source_file": "invoice_Nicole Fjeld_20626.pdf"
+  },
+  {
+    "bill_to": "Eugene Hildebrand Bilaspur, Uttar",
+    "amount_due": 1245.46,
+    "invoice_number": "22290",
+    "_source_file": "invoice_Eugene Hildebrand_22290.pdf"
+  },
+  {
+    "bill_to": "Toby Swindell Porirua, Wellington,",
+    "amount_due": 8183.09,
+    "invoice_number": "30570",
+    "_source_file": "invoice_Toby Swindell_30570.pdf"
+  },
+  {
+    "bill_to": "Phillip Flathmann Reynosa,",
+    "amount_due": 15237.75,
+    "invoice_number": "5569",
+    "_source_file": "invoice_Phillip Flathmann_5569.pdf"
+  },
+  {
+    "bill_to": "Bradley Drucker Lisbon, Lisboa,",
+    "amount_due": 1723.81,
+    "invoice_number": "14229",
+    "_source_file": "invoice_Bradley Drucker_14229.pdf"
+  },
+  {
+    "bill_to": "Anne McFarland 2920, Cranston,",
+    "amount_due": 8314.32,
+    "invoice_number": "35505",
+    "_source_file": "invoice_Anne McFarland_35505.pdf"
+  },
+  {
+    "bill_to": "Sandra Flanagan Donets'k, Donetsk,",
+    "amount_due": 12343.63,
+    "invoice_number": "48389",
+    "_source_file": "invoice_Sandra Flanagan_48389.pdf"
+  },
+  {
+    "bill_to": "Barry Weirich 10035, New York City,",
+    "amount_due": 30.55,
+    "invoice_number": "40737",
+    "_source_file": "invoice_Barry Weirich_40737.pdf"
+  },
+  {
+    "bill_to": "Barry Gonzalez 38109, Memphis,",
+    "amount_due": 72.53,
+    "invoice_number": "39057",
+    "_source_file": "invoice_Barry Gonzalez_39057.pdf"
+  },
+  {
+    "bill_to": "Penelope Sewall Jieyang, Guangdong,",
+    "amount_due": 6324.9,
+    "invoice_number": "22108",
+    "_source_file": "invoice_Penelope Sewall_22108.pdf"
+  },
+  {
+    "bill_to": "Rick Wilson Sydney, New South",
+    "amount_due": 8014.03,
+    "invoice_number": "26904",
+    "_source_file": "invoice_Rick Wilson_26904.pdf"
+  },
+  {
+    "bill_to": "Jay Kimmel Sohag, Suhaj, Egypt",
+    "amount_due": 2128.62,
+    "invoice_number": "45592",
+    "_source_file": "invoice_Jay Kimmel_45592.pdf"
+  },
+  {
+    "bill_to": "Denny Joy Ho Chi Minh City, Ho",
+    "amount_due": 17419.83,
+    "invoice_number": "24509",
+    "_source_file": "invoice_Denny Joy_24509.pdf"
+  },
+  {
+    "bill_to": "Anthony Jacobs 44052, Lorain, Ohio,",
+    "amount_due": 7101.65,
+    "invoice_number": "37936",
+    "_source_file": "invoice_Anthony Jacobs_37936.pdf"
+  },
+  {
+    "bill_to": "Nicole Hansen Wellington,",
+    "amount_due": 1150.85,
+    "invoice_number": "30935",
+    "_source_file": "invoice_Nicole Hansen_30935.pdf"
+  },
+  {
+    "bill_to": "Sean O'Donnell Monterrey, Nuevo",
+    "amount_due": 2123.84,
+    "invoice_number": "8439",
+    "_source_file": "invoice_Sean O'Donnell_8439.pdf"
+  },
+  {
+    "bill_to": "Astrea Jones 14609, Rochester,",
+    "amount_due": 34.76,
+    "invoice_number": "31789",
+    "_source_file": "invoice_Astrea Jones_31789.pdf"
+  },
+  {
+    "bill_to": "Frank Preis Brisbane,",
+    "amount_due": 5733.21,
+    "invoice_number": "24071",
+    "_source_file": "invoice_Frank Preis_24071.pdf"
+  },
+  {
+    "bill_to": "Candace McMahon Fontainebleau, Ile-de-",
+    "amount_due": 15589.28,
+    "invoice_number": "16144",
+    "_source_file": "invoice_Candace McMahon_16144.pdf"
+  },
+  {
+    "bill_to": "Ed Braxton Cuscatancingo, San",
+    "amount_due": 4703.66,
+    "invoice_number": "625",
+    "_source_file": "invoice_Ed Braxton_625.pdf"
+  },
+  {
+    "bill_to": "Corey Catlett Chapec\u00f3, Santa",
+    "amount_due": 3476.6,
+    "invoice_number": "6832",
+    "_source_file": "invoice_Corey Catlett_6832.pdf"
+  },
+  {
+    "bill_to": "Justin Deggeller Riyadh, Ar Riyad,",
+    "amount_due": 531.32,
+    "invoice_number": "45015",
+    "_source_file": "invoice_Justin Deggeller_45015.pdf"
+  },
+  {
+    "bill_to": "Jill Fjeld Munich, Bavaria,",
+    "amount_due": 12611.53,
+    "invoice_number": "19354",
+    "_source_file": "invoice_Jill Fjeld_19354.pdf"
+  },
+  {
+    "bill_to": "Lycoris Saunders Madrid, Madrid,",
+    "amount_due": 2648.55,
+    "invoice_number": "16506",
+    "_source_file": "invoice_Lycoris Saunders_16506.pdf"
+  },
+  {
+    "bill_to": "Lisa DeCherney R\u00edo Bravo,",
+    "amount_due": 1687.14,
+    "invoice_number": "5694",
+    "_source_file": "invoice_Lisa DeCherney_5694.pdf"
+  },
+  {
+    "bill_to": "Jack Lebron Villeurbanne,",
+    "amount_due": 10118.68,
+    "invoice_number": "18296",
+    "_source_file": "invoice_Jack Lebron_18296.pdf"
+  },
+  {
+    "bill_to": "Anna Gayman Vienna, Vienna,",
+    "amount_due": 1205.04,
+    "invoice_number": "42837",
+    "_source_file": "invoice_Anna Gayman_42837.pdf"
+  },
+  {
+    "bill_to": "Patrick Bzostek Duisburg, North",
+    "amount_due": 1422.78,
+    "invoice_number": "17603",
+    "_source_file": "invoice_Patrick Bzostek_17603.pdf"
+  },
+  {
+    "bill_to": "Andrew Gjertsen Saint-Priest,",
+    "amount_due": 1967.23,
+    "invoice_number": "12447",
+    "_source_file": "invoice_Andrew Gjertsen_12447.pdf"
+  },
+  {
+    "bill_to": "Cari Sayre Luoyang, Fujian,",
+    "amount_due": 11913.91,
+    "invoice_number": "21620",
+    "_source_file": "invoice_Cari Sayre_21620.pdf"
+  },
+  {
+    "bill_to": "Emily Phan Jakarta, Jakarta,",
+    "amount_due": 16928.18,
+    "invoice_number": "28110",
+    "_source_file": "invoice_Emily Phan_28110.pdf"
+  },
+  {
+    "bill_to": "Lindsay Castell Rajkot, Gujarat, India",
+    "amount_due": 5164.98,
+    "invoice_number": "26292",
+    "_source_file": "invoice_Lindsay Castell_26292.pdf"
+  },
+  {
+    "bill_to": "Emily Ducich Palermo, Sicily, Italy",
+    "amount_due": 3645.49,
+    "invoice_number": "17283",
+    "_source_file": "invoice_Emily Ducich_17283.pdf"
+  },
+  {
+    "bill_to": "Bobby Elias Kindia, Kindia,",
+    "amount_due": 621.93,
+    "invoice_number": "49218",
+    "_source_file": "invoice_Bobby Elias_49218.pdf"
+  },
+  {
+    "bill_to": "Ivan Gibson Alexandria, Al",
+    "amount_due": 2267.19,
+    "invoice_number": "50253",
+    "_source_file": "invoice_Ivan Gibson_50253.pdf"
+  },
+  {
+    "bill_to": "Barry Franz\u00f6sisch 98105, Seattle,",
+    "amount_due": 87.85,
+    "invoice_number": "38734",
+    "_source_file": "invoice_Barry Franz\u00f6sisch_38734.pdf"
+  },
+  {
+    "bill_to": "Adrian Barton 46203, Indianapolis,",
+    "amount_due": 3375.73,
+    "invoice_number": "35580",
+    "_source_file": "invoice_Adrian Barton_35580.pdf"
+  },
+  {
+    "bill_to": "Jill Matthias Whangarei,",
+    "amount_due": 7520.37,
+    "invoice_number": "30303",
+    "_source_file": "invoice_Jill Matthias_30303.pdf"
+  },
+  {
+    "bill_to": "Adrian Barton Kochi, Kerala, India",
+    "amount_due": 3583.72,
+    "invoice_number": "25445",
+    "_source_file": "invoice_Adrian Barton_25445.pdf"
+  },
+  {
+    "bill_to": "Larry Hughes Santo Domingo,",
+    "amount_due": 8981.34,
+    "invoice_number": "2642",
+    "_source_file": "invoice_Larry Hughes_2642.pdf"
+  },
+  {
+    "bill_to": "Fred Wasserman Dhaka, Dhaka,",
+    "amount_due": 2956.97,
+    "invoice_number": "27932",
+    "_source_file": "invoice_Fred Wasserman_27932.pdf"
+  },
+  {
+    "bill_to": "Patrick Jones Geelong, Victoria,",
+    "amount_due": 4795.36,
+    "invoice_number": "28726",
+    "_source_file": "invoice_Patrick Jones_28726.pdf"
+  },
+  {
+    "bill_to": "Hallie Redmond Jeddah, Makkah,",
+    "amount_due": 7190.77,
+    "invoice_number": "48321",
+    "_source_file": "invoice_Hallie Redmond_48321.pdf"
+  },
+  {
+    "bill_to": "Corey Roper Seoul, Seoul, South",
+    "amount_due": 1945.35,
+    "invoice_number": "23213",
+    "_source_file": "invoice_Corey Roper_23213.pdf"
+  },
+  {
+    "bill_to": "Anne McFarland 2920, Cranston,",
+    "amount_due": 54.54,
+    "invoice_number": "35504",
+    "_source_file": "invoice_Anne McFarland_35504.pdf"
+  },
+  {
+    "bill_to": "Don Weiss San Salvador, San",
+    "amount_due": 3805.82,
+    "invoice_number": "6148",
+    "_source_file": "invoice_Don Weiss_6148.pdf"
+  },
+  {
+    "bill_to": "Michael Granlund Tegucigalpa,",
+    "amount_due": 7696.58,
+    "invoice_number": "4853",
+    "_source_file": "invoice_Michael Granlund_4853.pdf"
+  },
+  {
+    "bill_to": "Muhammed Ufa, Bashkortostan,",
+    "amount_due": 1981.21,
+    "invoice_number": "50543",
+    "_source_file": "invoice_Muhammed MacIntyre_50543.pdf"
+  },
+  {
+    "bill_to": "Ted Trevino Santo Domingo,",
+    "amount_due": 925.25,
+    "invoice_number": "9226",
+    "_source_file": "invoice_Ted Trevino_9226.pdf"
+  },
+  {
+    "bill_to": "Alice McCarthy Choluteca,",
+    "amount_due": 2923.13,
+    "invoice_number": "8673",
+    "_source_file": "invoice_Alice McCarthy_8673.pdf"
+  },
+  {
+    "bill_to": "Alejandro Savely Kanpur, Uttar",
+    "amount_due": 634.89,
+    "invoice_number": "20581",
+    "_source_file": "invoice_Alejandro Savely_20581.pdf"
+  },
+  {
+    "bill_to": "Greg Guthrie Shanghai, Shanghai,",
+    "amount_due": 468.49,
+    "invoice_number": "26456",
+    "_source_file": "invoice_Greg Guthrie_26456.pdf"
+  },
+  {
+    "bill_to": "George Bell Sydney, New South",
+    "amount_due": 17501.85,
+    "invoice_number": "22091",
+    "_source_file": "invoice_George Bell_22091.pdf"
+  },
+  {
+    "bill_to": "Paul Lucas Xinyi, Guangdong,",
+    "amount_due": 10533.99,
+    "invoice_number": "25630",
+    "_source_file": "invoice_Paul Lucas_25630.pdf"
+  },
+  {
+    "bill_to": "Sean O'Donnell Dudley, England,",
+    "amount_due": 2316.87,
+    "invoice_number": "17569",
+    "_source_file": "invoice_Sean O'Donnell_17569.pdf"
+  },
+  {
+    "bill_to": "Erica Hernandez Dakar, Dakar,",
+    "amount_due": 1383.47,
+    "invoice_number": "49650",
+    "_source_file": "invoice_Erica Hernandez_49650.pdf"
+  },
+  {
+    "bill_to": "Richard Eichhorn Ulm, Baden-",
+    "amount_due": 3970.15,
+    "invoice_number": "13603",
+    "_source_file": "invoice_Richard Eichhorn_13603.pdf"
+  },
+  {
+    "bill_to": "Mark Cousins Lima, Lima (city),",
+    "amount_due": 878.89,
+    "invoice_number": "6646",
+    "_source_file": "invoice_Mark Cousins_6646.pdf"
+  },
+  {
+    "bill_to": "Adam Shillingsburg 10035, New York City,",
+    "amount_due": 2150.86,
+    "invoice_number": "40955",
+    "_source_file": "invoice_Adam Shillingsburg_40955.pdf"
+  },
+  {
+    "bill_to": "Stefania Perrino Chittagong,",
+    "amount_due": 12273.59,
+    "invoice_number": "26376",
+    "_source_file": "invoice_Stefania Perrino_26376.pdf"
+  },
+  {
+    "bill_to": "Hunter Lopez Hobart, Tasmania,",
+    "amount_due": 5984.43,
+    "invoice_number": "23537",
+    "_source_file": "invoice_Hunter Lopez_23537.pdf"
+  },
+  {
+    "bill_to": "Annie Thurman 6010, Bristol,",
+    "amount_due": 128.51,
+    "invoice_number": "39757",
+    "_source_file": "invoice_Annie Thurman_39757.pdf"
+  },
+  {
+    "bill_to": "Nicole Hansen Wellington,",
+    "amount_due": 7322.06,
+    "invoice_number": "30936",
+    "_source_file": "invoice_Nicole Hansen_30936.pdf"
+  },
+  {
+    "bill_to": "Aaron Hawkins Saltillo, Coahuila,",
+    "amount_due": 2724.57,
+    "invoice_number": "4820",
+    "_source_file": "invoice_Aaron Hawkins_4820.pdf"
+  },
+  {
+    "bill_to": "Carl Weiss Beirut, Beirut,",
+    "amount_due": 539.6,
+    "invoice_number": "44270",
+    "_source_file": "invoice_Carl Weiss_44270.pdf"
+  },
+  {
+    "bill_to": "Carol Triggs Peterborough,",
+    "amount_due": 1916.48,
+    "invoice_number": "15981",
+    "_source_file": "invoice_Carol Triggs_15981.pdf"
+  },
+  {
+    "bill_to": "Nathan Gelder Chennai, Tamil Nadu,",
+    "amount_due": 1071.25,
+    "invoice_number": "23981",
+    "_source_file": "invoice_Nathan Gelder_23981.pdf"
+  },
+  {
+    "bill_to": "Rose O'Brian Gaoyou, Jiangsu,",
+    "amount_due": 4138.01,
+    "invoice_number": "25871",
+    "_source_file": "invoice_Rose O'Brian_25871.pdf"
+  },
+  {
+    "bill_to": "Elpida Rittenbach Budapest, Budapest,",
+    "amount_due": 497.98,
+    "invoice_number": "48225",
+    "_source_file": "invoice_Elpida Rittenbach_48225.pdf"
+  },
+  {
+    "bill_to": "Anne Pryor 10035, New York City,",
+    "amount_due": 11.98,
+    "invoice_number": "32459",
+    "_source_file": "invoice_Anne Pryor_32459.pdf"
+  },
+  {
+    "bill_to": "Fred Harton Woking, England,",
+    "amount_due": 8535.46,
+    "invoice_number": "11789",
+    "_source_file": "invoice_Fred Harton_11789.pdf"
+  },
+  {
+    "bill_to": "Valerie Takahito Handan, Hebei, China",
+    "amount_due": 6590.5,
+    "invoice_number": "22655",
+    "_source_file": "invoice_Valerie Takahito_22655.pdf"
+  },
+  {
+    "bill_to": "Andrew Roberts 43229, Columbus,",
+    "amount_due": 69.67,
+    "invoice_number": "37121",
+    "_source_file": "invoice_Andrew Roberts_37121.pdf"
+  },
+  {
+    "bill_to": "Berenike Kampe Bonn, North Rhine-",
+    "amount_due": 2506.76,
+    "invoice_number": "12204",
+    "_source_file": "invoice_Berenike Kampe_12204.pdf"
+  },
+  {
+    "bill_to": "Emily Burns Bekasi, Jawa Barat,",
+    "amount_due": 2960.85,
+    "invoice_number": "20798",
+    "_source_file": "invoice_Emily Burns_20798.pdf"
+  },
+  {
+    "bill_to": "Brooke Gillingham Celaya, Guanajuato,",
+    "amount_due": 5224.95,
+    "invoice_number": "5809",
+    "_source_file": "invoice_Brooke Gillingham_5809.pdf"
+  },
+  {
+    "bill_to": "Dan Lawera Brisbane,",
+    "amount_due": 13603.2,
+    "invoice_number": "28046",
+    "_source_file": "invoice_Dan Lawera_28046.pdf"
+  },
+  {
+    "bill_to": "Jay Kimmel Caracas, Distrito",
+    "amount_due": 983.36,
+    "invoice_number": "6474",
+    "_source_file": "invoice_Jay Kimmel_6474.pdf"
+  },
+  {
+    "bill_to": "Eric Murdock Dublin, Dublin,",
+    "amount_due": 3293.59,
+    "invoice_number": "13360",
+    "_source_file": "invoice_Eric Murdock_13360.pdf"
+  },
+  {
+    "bill_to": "Arianne Irving 94513, Brentwood,",
+    "amount_due": 1047.91,
+    "invoice_number": "38990",
+    "_source_file": "invoice_Arianne Irving_38990.pdf"
+  },
+  {
+    "bill_to": "Lisa Ryan Hamburg, Hamburg,",
+    "amount_due": 2812.57,
+    "invoice_number": "10411",
+    "_source_file": "invoice_Lisa Ryan_10411.pdf"
+  },
+  {
+    "bill_to": "Tom Zandusky Chongqing,",
+    "amount_due": 1314.72,
+    "invoice_number": "24694",
+    "_source_file": "invoice_Tom Zandusky_24694.pdf"
+  },
+  {
+    "bill_to": "Maureen Fritzler Marly-le-Roi, Ile-de-",
+    "amount_due": 1990.15,
+    "invoice_number": "19057",
+    "_source_file": "invoice_Maureen Fritzler_19057.pdf"
+  },
+  {
+    "bill_to": "Patrick O'Brill Mixco, Guatemala,",
+    "amount_due": 1282.03,
+    "invoice_number": "9063",
+    "_source_file": "invoice_Patrick O'Brill_9063.pdf"
+  },
+  {
+    "bill_to": "Benjamin Patterson Port Harcourt, Rivers,",
+    "amount_due": 249.85,
+    "invoice_number": "42921",
+    "_source_file": "invoice_Benjamin Patterson_42921.pdf"
+  },
+  {
+    "bill_to": "Alan Shonely Vaughan, Ontario,",
+    "amount_due": 6.15,
+    "invoice_number": "43048",
+    "_source_file": "invoice_Alan Shonely_43048.pdf"
+  },
+  {
+    "bill_to": "Brad Thomas Beauvais, Nord-Pas-",
+    "amount_due": 5791.12,
+    "invoice_number": "16669",
+    "_source_file": "invoice_Brad Thomas_16669.pdf"
+  },
+  {
+    "bill_to": "Alan Haines Delhi, Delhi, India",
+    "amount_due": 803.95,
+    "invoice_number": "22343",
+    "_source_file": "invoice_Alan Haines_22343.pdf"
+  },
+  {
+    "bill_to": "Cari Sayre Luoyang, Fujian,",
+    "amount_due": 7539.25,
+    "invoice_number": "21624",
+    "_source_file": "invoice_Cari Sayre_21624.pdf"
+  },
+  {
+    "bill_to": "Sung Shariari Kendari, Sulawesi",
+    "amount_due": 4984.8,
+    "invoice_number": "26597",
+    "_source_file": "invoice_Sung Shariari_26597.pdf"
+  },
+  {
+    "bill_to": "Ralph Arnett Barcelona, Catalonia,",
+    "amount_due": 1099.52,
+    "invoice_number": "17190",
+    "_source_file": "invoice_Ralph Arnett_17190.pdf"
+  },
+  {
+    "bill_to": "Paul MacIntyre Tasikmalaya, Jawa",
+    "amount_due": 34317.56,
+    "invoice_number": "23815",
+    "_source_file": "invoice_Paul MacIntyre_23815.pdf"
+  },
+  {
+    "bill_to": "Sarah Jordon Monclova, Coahuila,",
+    "amount_due": 1997.95,
+    "invoice_number": "523",
+    "_source_file": "invoice_Sarah Jordon_523.pdf"
+  },
+  {
+    "bill_to": "Ashley Jarboe Hermosillo, Sonora,",
+    "amount_due": 6286.92,
+    "invoice_number": "7804",
+    "_source_file": "invoice_Ashley Jarboe_7804.pdf"
+  },
+  {
+    "bill_to": "Erin Smith Ballarat, Victoria,",
+    "amount_due": 3094.46,
+    "invoice_number": "31022",
+    "_source_file": "invoice_Erin Smith_31022.pdf"
+  },
+  {
+    "bill_to": "Brendan Murry Brisbane,",
+    "amount_due": 11558.94,
+    "invoice_number": "26986",
+    "_source_file": "invoice_Brendan Murry_26986.pdf"
+  },
+  {
+    "bill_to": "Toby Carlisle Talence, Aquitaine-",
+    "amount_due": 10580.54,
+    "invoice_number": "10745",
+    "_source_file": "invoice_Toby Carlisle_10745.pdf"
+  },
+  {
+    "bill_to": "Cyma Kinney Guasave, Sinaloa,",
+    "amount_due": 5089.84,
+    "invoice_number": "2489",
+    "_source_file": "invoice_Cyma Kinney_2489.pdf"
+  },
+  {
+    "bill_to": "Harold Pawlan Atlixco, Puebla,",
+    "amount_due": 4005.94,
+    "invoice_number": "2536",
+    "_source_file": "invoice_Harold Pawlan_2536.pdf"
+  },
+  {
+    "bill_to": "Aimee Bixby 10701, Yonkers, New",
+    "amount_due": 245.75,
+    "invoice_number": "39796",
+    "_source_file": "invoice_Aimee Bixby_39796.pdf"
+  },
+  {
+    "bill_to": "Theone Pippenger Ho Chi Minh City, Ho",
+    "amount_due": 4744.22,
+    "invoice_number": "23251",
+    "_source_file": "invoice_Theone Pippenger_23251.pdf"
+  },
+  {
+    "bill_to": "Erica Hackney Pune, Maharashtra,",
+    "amount_due": 2759.9,
+    "invoice_number": "27069",
+    "_source_file": "invoice_Erica Hackney_27069.pdf"
+  },
+  {
+    "bill_to": "Russell D'Ascenzo Chinautla,",
+    "amount_due": 2573.17,
+    "invoice_number": "3774",
+    "_source_file": "invoice_Russell D'Ascenzo_3774.pdf"
+  },
+  {
+    "bill_to": "Natalie DeCherney London, England,",
+    "amount_due": 5198.64,
+    "invoice_number": "14655",
+    "_source_file": "invoice_Natalie DeCherney_14655.pdf"
+  },
+  {
+    "bill_to": "Frank Olsen Nice, Provence-",
+    "amount_due": 5888.94,
+    "invoice_number": "18517",
+    "_source_file": "invoice_Frank Olsen_18517.pdf"
+  },
+  {
+    "bill_to": "Alan Haines 18018, Bethlehem,",
+    "amount_due": 149.91,
+    "invoice_number": "36551",
+    "_source_file": "invoice_Alan Haines_36551.pdf"
+  },
+  {
+    "bill_to": "Adam Hart Melton, Victoria,",
+    "amount_due": 1866.95,
+    "invoice_number": "30845",
+    "_source_file": "invoice_Adam Hart_30845.pdf"
+  },
+  {
+    "bill_to": "Joy Bell- Le\u00f3n, Le\u00f3n,",
+    "amount_due": 4192.18,
+    "invoice_number": "4585",
+    "_source_file": "invoice_Joy Bell-_4585.pdf"
+  },
+  {
+    "bill_to": "Suzanne McNair S\u00e3o Paulo, S\u00e3o",
+    "amount_due": 1685.42,
+    "invoice_number": "2725",
+    "_source_file": "invoice_Suzanne McNair_2725.pdf"
+  },
+  {
+    "bill_to": "Dennis Bolton Kitwe, Copperbelt,",
+    "amount_due": 945.94,
+    "invoice_number": "48563",
+    "_source_file": "invoice_Dennis Bolton_48563.pdf"
+  },
+  {
+    "bill_to": "Jill Fjeld Bolton, England,",
+    "amount_due": 2460.3,
+    "invoice_number": "13089",
+    "_source_file": "invoice_Jill Fjeld_13089.pdf"
+  },
+  {
+    "bill_to": "Peter Fuller Sydney, New South",
+    "amount_due": 18341.07,
+    "invoice_number": "29256",
+    "_source_file": "invoice_Peter Fuller_29256.pdf"
+  },
+  {
+    "bill_to": "Arthur Prichep 90045, Los Angeles,",
+    "amount_due": 36.17,
+    "invoice_number": "32439",
+    "_source_file": "invoice_Arthur Prichep_32439.pdf"
+  },
+  {
+    "bill_to": "Alan Hwang Paris, Ile-de-France,",
+    "amount_due": 9546.21,
+    "invoice_number": "14266",
+    "_source_file": "invoice_Alan Hwang_14266.pdf"
+  },
+  {
+    "bill_to": "John Huston Hamburg, Hamburg,",
+    "amount_due": 7009.21,
+    "invoice_number": "15811",
+    "_source_file": "invoice_John Huston_15811.pdf"
+  },
+  {
+    "bill_to": "Todd Sumrall Visakhapatnam,",
+    "amount_due": 8579.17,
+    "invoice_number": "23466",
+    "_source_file": "invoice_Todd Sumrall_23466.pdf"
+  },
+  {
+    "bill_to": "Anthony Jacobs 1915, Beverly,",
+    "amount_due": 3574.15,
+    "invoice_number": "37593",
+    "_source_file": "invoice_Anthony Jacobs_37593.pdf"
+  },
+  {
+    "bill_to": "Thea Hendricks Kuching, Sarawak,",
+    "amount_due": 2845.85,
+    "invoice_number": "21104",
+    "_source_file": "invoice_Thea Hendricks_21104.pdf"
+  },
+  {
+    "bill_to": "Guy Armstrong Jiangdu, Jiangsu,",
+    "amount_due": 10612.05,
+    "invoice_number": "27347",
+    "_source_file": "invoice_Guy Armstrong_27347.pdf"
+  },
+  {
+    "bill_to": "Odella Nelson Brisbane,",
+    "amount_due": 2813.95,
+    "invoice_number": "21740",
+    "_source_file": "invoice_Odella Nelson_21740.pdf"
+  },
+  {
+    "bill_to": "Nat Gilpin Monrovia,",
+    "amount_due": 603.71,
+    "invoice_number": "42414",
+    "_source_file": "invoice_Nat Gilpin_42414.pdf"
+  },
+  {
+    "bill_to": "Astrea Jones 10035, New York City,",
+    "amount_due": 199.77,
+    "invoice_number": "39562",
+    "_source_file": "invoice_Astrea Jones_39562.pdf"
+  },
+  {
+    "bill_to": "Catherine Glotzbach Yuci, Shanxi, China",
+    "amount_due": 2499.74,
+    "invoice_number": "24210",
+    "_source_file": "invoice_Catherine Glotzbach_24210.pdf"
+  },
+  {
+    "bill_to": "Stuart Calhoun Bhilai, Chhattisgarh,",
+    "amount_due": 3916.43,
+    "invoice_number": "20954",
+    "_source_file": "invoice_Stuart Calhoun_20954.pdf"
+  },
+  {
+    "bill_to": "Anna Andreadi 1852, Lowell,",
+    "amount_due": 606.34,
+    "invoice_number": "39300",
+    "_source_file": "invoice_Anna Andreadi_39300.pdf"
+  },
+  {
+    "bill_to": "MaryBeth Skach Guacara, Carabobo,",
+    "amount_due": 554.69,
+    "invoice_number": "6793",
+    "_source_file": "invoice_MaryBeth Skach_6793.pdf"
+  },
+  {
+    "bill_to": "Denise Leinenbach Nagpur, Maharashtra,",
+    "amount_due": 16225.17,
+    "invoice_number": "22711",
+    "_source_file": "invoice_Denise Leinenbach_22711.pdf"
+  },
+  {
+    "bill_to": "Dean percer Suzhou, Gansu,",
+    "amount_due": 51830.76,
+    "invoice_number": "27407",
+    "_source_file": "invoice_Dean percer_27407.pdf"
+  },
+  {
+    "bill_to": "Muhammed Bremen, Bremen,",
+    "amount_due": 3845.05,
+    "invoice_number": "14005",
+    "_source_file": "invoice_Muhammed MacIntyre_14005.pdf"
+  },
+  {
+    "bill_to": "Adam Shillingsburg Breda, North Brabant,",
+    "amount_due": 1620.65,
+    "invoice_number": "12471",
+    "_source_file": "invoice_Adam Shillingsburg_12471.pdf"
+  },
+  {
+    "bill_to": "Cynthia Voltz Ludwigshafen am",
+    "amount_due": 3053.99,
+    "invoice_number": "13186",
+    "_source_file": "invoice_Cynthia Voltz_13186.pdf"
+  },
+  {
+    "bill_to": "Dianna Arnett Guwahati, Assam,",
+    "amount_due": 9351.97,
+    "invoice_number": "25097",
+    "_source_file": "invoice_Dianna Arnett_25097.pdf"
+  },
+  {
+    "bill_to": "Michelle Lonsdale Aix-en-Provence,",
+    "amount_due": 3609.36,
+    "invoice_number": "18564",
+    "_source_file": "invoice_Michelle Lonsdale_18564.pdf"
+  },
+  {
+    "bill_to": "Andrew Gjertsen La Seyne-sur-Mer,",
+    "amount_due": 12023.4,
+    "invoice_number": "15999",
+    "_source_file": "invoice_Andrew Gjertsen_15999.pdf"
+  },
+  {
+    "bill_to": "Maya Herman Bandung, Jawa",
+    "amount_due": 2403.47,
+    "invoice_number": "22665",
+    "_source_file": "invoice_Maya Herman_22665.pdf"
+  },
+  {
+    "bill_to": "Alan Haines Antipolo, Calabarzon,",
+    "amount_due": 9162.23,
+    "invoice_number": "29721",
+    "_source_file": "invoice_Alan Haines_29721.pdf"
+  },
+  {
+    "bill_to": "Neoma Murray Parbhani,",
+    "amount_due": 2234.16,
+    "invoice_number": "27921",
+    "_source_file": "invoice_Neoma Murray_27921.pdf"
+  },
+  {
+    "bill_to": "Roger Demir Aswan, Aswan, Egypt",
+    "amount_due": 3251.32,
+    "invoice_number": "46321",
+    "_source_file": "invoice_Roger Demir_46321.pdf"
+  },
+  {
+    "bill_to": "Bart Watters Beijing, Beijing,",
+    "amount_due": 11783.25,
+    "invoice_number": "20674",
+    "_source_file": "invoice_Bart Watters_20674.pdf"
+  },
+  {
+    "bill_to": "Annie Thurman Brisbane,",
+    "amount_due": 7868.63,
+    "invoice_number": "29368",
+    "_source_file": "invoice_Annie Thurman_29368.pdf"
+  },
+  {
+    "bill_to": "Dave Poirier Gold Coast,",
+    "amount_due": 14106.5,
+    "invoice_number": "21287",
+    "_source_file": "invoice_Dave Poirier_21287.pdf"
+  },
+  {
+    "bill_to": "Sally Hughsby Ulan Bator,",
+    "amount_due": 7553.62,
+    "invoice_number": "48121",
+    "_source_file": "invoice_Sally Hughsby_48121.pdf"
+  },
+  {
+    "bill_to": "Sean O'Donnell Monterrey, Nuevo",
+    "amount_due": 925.49,
+    "invoice_number": "8440",
+    "_source_file": "invoice_Sean O'Donnell_8440.pdf"
+  },
+  {
+    "bill_to": "Steve Carroll Phnom Penh, Phnom",
+    "amount_due": 4069.53,
+    "invoice_number": "27639",
+    "_source_file": "invoice_Steve Carroll_27639.pdf"
+  },
+  {
+    "bill_to": "Ed Braxton Seville, Andalus\u00eda,",
+    "amount_due": 606.67,
+    "invoice_number": "14641",
+    "_source_file": "invoice_Ed Braxton_14641.pdf"
+  },
+  {
+    "bill_to": "Michael Grace Wagga Wagga, New",
+    "amount_due": 12156.9,
+    "invoice_number": "20876",
+    "_source_file": "invoice_Michael Grace_20876.pdf"
+  }
+]
